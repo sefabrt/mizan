@@ -1,0 +1,306 @@
+=== BOLUM A: YEREL DOSYADAN TUFE / MAL / CEKIRDEK ===
+
+--- bie_tukfiy2025 (genel / kisa kodlar) ---
+  TP.TUKFIY2025.GENEL | Genel Endeks | 01-01-2005 -> 01-11-2026
+
+--- bie_tukfiyarnd (TUM 25 seri) ---
+  TP.TUKFIYARND.OKTG01 | Tüketici Fiyat Endeksi - Genel (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG03 | B. İşlenmemiş gıda ürünleri, enerji, alkollü içkiler ve tütün ile altın hariç TÜFE (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG04 | C. Enerji, gıda ve alkolsüz içecekler, alkollü içkiler ile tütün ürünleri ve altın hariç TÜFE (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG08 | Mallar (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG09 | Enerji (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG10 | Gıda ve Alkolsüz İçecekler (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG11 | İşlenmemiş gıda (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG12 | Taze meyve ve sebze (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG13 | Diğer işlenmemiş gıda (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG14 | İşlenmiş gıda (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG15 | Ekmek ve tahıllar (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG16 | Diğer işlenmiş gıda (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG17 | Enerji ve gıda dışı mallar (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG18 | Temel Mallar (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG19 | Giyim ve Ayakkabı (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG20 | Dayanıklı Mallar (altın hariç) (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG21 | Diğer Temel Mallar (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG22 | Alkollü içecekler, tütün (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG29 | Altın (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG23 | Hizmet (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG24 | Kira (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG25 | Lokanta ve oteller (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG26 | Ulaştırma hizmetleri (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG27 | Haberleşme hizmetleri (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG28 | Diğer hizmetler (MA) | 01-01-2005 -> 01-11-2026
+
+--- bie_oktug2025 (TUM 27 seri) ---
+  TP.FE25.OKTG02 | A. Mevsimlik ürünler hariç TÜFE | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG03 | B. İşlenmemiş gıda ürünleri, enerji, alkollü içkiler ve tütün ile altın hariç TÜFE | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG04 | C. Enerji, gıda ve alkolsüz içecekler, alkollü içkiler ile tütün ürünleri ve altın hariç TÜFE | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG05 | D. İşlenmemiş gıda, alkollü içecekler ve tütün ürünleri hariç TÜFE | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG06 | E. Alkollü içecekler ve tütün hariç TÜFE | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG07 | F. Yönetilen yönlendirilen fiyatlar hariç TÜFE | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG08 | 2.Mallar | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG09 | 2.1.Enerji | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG10 | 2.2.Gıda ve Alkolsüz İçecekler | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG11 | 2.2.1.İşlenmemiş gıda | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG12 | 2.2.1.1.Taze meyve ve sebze | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG13 | 2.2.1.2.Diğer işlenmemiş gıda | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG14 | 2.2.2.İşlenmiş gıda | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG15 | 2.2.2.1.Ekmek ve tahıllar | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG16 | 2.2.2.2.Diğer işlenmiş gıda | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG17 | 2.3.Enerji ve gıda dışı mallar | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG18 | 2.3.1.Temel Mallar | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG19 | 2.3.1.1.Giyim ve Ayakkabı | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG20 | 2.3.1.2.Dayanıklı Mallar (altın hariç) | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG21 | 2.3.1.3.Diğer Temel Mallar | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG22 | 2.3.2.Alkollü içecekler, tütün ve altın | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG23 | 3.Hizmet | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG24 | 3.1.Kira | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG25 | 3.2.Lokanta ve oteller | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG26 | 3.3.Ulaştırma hizmetleri | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG27 | 3.4.Haberleşme hizmetleri | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG28 | 3.5.Diğer hizmetler | 01-01-2005 -> 01-11-2026
+
+=== BOLUM B: EK 10 GRUBUN SERI KODLARI ===
+
+--- bie_bispolfaiz (toplam 49 seri) ---
+  TP.BISPOLFAIZ.TUR | Türkiye (TUR) Merkez Bankası Politika Faiz Oranı | 01-02-2002 -> 01-11-2026
+  ... (48 seri daha extra_series_full.csv icinde)
+
+--- bie_tukfiy2003 (toplam 1 seri) ---
+  TP.GENENDEKS.T1 | Genel Endeks (2003=100) | 01-01-2003 -> 01-11-2026
+
+--- bie_bekodtufeyeni (toplam 100 seri) ---
+  TP.BEKODTUFEYENI.BT1 | (Gözlem Sayısı) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentilerinin Olasılık Dağılımı | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT2 | (0.00-2.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT3 | (3.00-3.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT4 | (4.00-4.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT5 | (5.00-5.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT6 | (6.00-6.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT7 | (7.00-7.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT8 | (8.00-8.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT9 | (9.00-9.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT10 | (10.00-10.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT11 | (11.00-11.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT12 | (12.00-12.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT13 | (13.00-13.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT14 | (14.00-14.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT15 | (15.00-15.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT16 | (16.00-16.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT17 | (17.00-17.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT18 | (18.00-18.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT19 | (19.00-19.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT20 | (20.00-20.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT21 | (21.00-21.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT22 | (22.00-22.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT23 | (23.00-23.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT24 | (24.00-24.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT25 | (25.00-25.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT26 | (26.00-26.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT27 | (27.00-27.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT28 | (28.00-28.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT29 | (29.00-29.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT30 | (30.00-30.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT31 | (31.00-31.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT32 | (32.00-32.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT33 | (33.00-33.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT34 | (34.00-34.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  TP.BEKODTUFEYENI.BT35 | (35.00-35.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%) | 01-01-2022 -> 01-12-2026
+  ... (65 seri daha extra_series_full.csv icinde)
+
+--- bie_hpbitablo3 (toplam 26 seri) ---
+  TP.HPBITABLO3.1 | 1.TOPLAM TL MEVDUAT | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.2 | 1.1.Yurt İçi Yerleşikler | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.3 | 1.1.1.Gerçek Kişiler | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.4 | 1.1.1.a.Vadesiz | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.5 | 1.1.1.b.Vadeli | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.6 | 1.1.2.Ticari Kuruluşlar | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.7 | 1.1.2.a.Vadesiz | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.8 | 1.1.2.b.Vadeli | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.9 | 1.1.3.Resmi Kuruluşlar | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.10 | 1.1.3.a.Vadesiz | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.11 | 1.1.3.b.Vadeli | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.12 | 1.1.4.Hanehalkına Hizmet Veren Kar Amacı Olmayan Kuruluşlar | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.13 | 1.1.4.a.Vadesiz | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.14 | 1.1.4.b.Vadeli | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.15 | 1.1.5.Banka Dışı Finansal Kuruluşlar | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.16 | 1.1.5.a.Vadesiz | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.17 | 1.1.5.b.Vadeli | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.18 | 1.2.Yurt İçi Yerleşik Bankalar | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.19 | 1.2.1.Vadesiz | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.20 | 1.2.2.Vadeli | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.21 | 1.3.Yurt Dışı Yerleşikler | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.22 | 1.3.1.Vadesiz | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.23 | 1.3.2.Vadeli | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.24 | 1.4.Yurt Dışı Yerleşik Bankalar | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.25 | 1.4.1.Vadesiz | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO3.26 | 1.4.2.Vadeli | 28-06-2024 -> 11-12-2026
+
+--- bie_hpbitablo6 (toplam 60 seri) ---
+  TP.HPBITABLO6.1 | 1.YURT İÇİ YERLEŞİKLER | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.2 | 1.1.TÜKETİCİ KREDİLERİ | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.3 | 1.1.1.Konut (TL + YP) | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.4 | 1.1.1.a.1 Yıla Kadar | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.5 | 1.1.1.b.1 Yıldan Uzun - 5 Yıla Kadar | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.6 | 1.1.1.c.5 Yıldan Uzun | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.7 | 1.1.2.Taşıt (TL + YP) | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.8 | 1.1.2.a.1 Yıla Kadar | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.9 | 1.1.2.b.1 Yıldan Uzun - 5 Yıla Kadar | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.10 | 1.1.2.c.5 Yıldan Uzun | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.11 | 1.1.3.İhtiyaç (TL + YP) | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.12 | 1.1.3.a.1 Yıla Kadar | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.13 | 1.1.3.a.i.Bilgi İçin: Kredili Mevduat Hesabı (KMH) | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.14 | 1.1.3.b.1 Yıldan Uzun - 5 Yıla Kadar | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.15 | 1.1.3.c.5 Yıldan Uzun | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.16 | 1.1.4.Bireysel Kredi Kartları | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.17 | 1.1.4.a.TL | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.18 | 1.1.4.b.YP | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.19 | 1.2.FİNANSAL KESİM DIŞI KURULUŞLARA KULLANDIRILAN KREDİLER | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.20 | 1.2.1.Ticari Krediler | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.21 | 1.2.1.a.TL | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.24 | 1.2.1.a.i.Bilgi İçin: Kredili Mevduat Hesabı (KMH) | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.25 | 1.2.1.a.ii.Bilgi İçin: KOBİ Kredileri | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.26 | 1.2.1.b.YP | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.29 | 1.2.1.b.i.Bilgi İçin: KOBİ Kredileri | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.30 | 1.2.2.Diğer Krediler | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.31 | 1.2.2.a.TL | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.32 | 1.2.2.b.YP | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.33 | 1.2.3.Kurumsal Kredi Kartları | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.34 | 1.2.3.a.TL | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.35 | 1.2.3.b.YP | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.36 | 1.3.FİNANSAL KURULUŞLARA KULLANDIRILAN KREDİLER | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.37 | 1.3.1.Bankalar | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.38 | 1.3.1.a.TL | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO6.39 | 1.3.1.b.YP | 28-06-2024 -> 11-12-2026
+  ... (25 seri daha extra_series_full.csv icinde)
+
+--- bie_krehacbs (toplam 32 seri) ---
+  TP.KREHACBS.A1 | 1. TOPLAM YURT İÇİ KREDİ HACMİ | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A2 | 1.1.MEVDUAT BANKALARI | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A3 | 1.1.1. Genel Yönetim | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A4 | 1.1.1.1. Merkezi Yönetim | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A5 | 1.1.1.2. Yerel Yönetimler | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A6 | 1.1.1.3. Sosyal Güvenlik Kurumları | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A7 | 1.1.2. Mali Olmayan Kamu Girişimleri | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A8 | 1.1.3. Mali Olmayan Şirketler | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A9 | 1.1.4. Hanehalkı | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A10 | 1.1.5. Bankadışı Mali Kuruluşlar | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A11 | 1.2.KALKINMA VE YATIRIM BANKALARI | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A12 | 1.2.1. Genel Yönetim | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A13 | 1.2.1.1. Merkezi Yönetim | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A14 | 1.2.1.2. Yerel Yönetimler | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A15 | 1.2.1.3. Sosyal Güvenlik Kurumları | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A16 | 1.2.2. Mali Olmayan Kamu Girişimleri | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A17 | 1.2.3. Mali Olmayan Şirketler | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A18 | 1.2.4. Hanehalkı | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A19 | 1.2.5. Bankadışı Mali Kuruluşlar | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A20 | 1.3.KATILIM BANKALARI | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A21 | 1.3.1. Genel Yönetim | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A22 | 1.3.1.1. Merkezi Yönetim | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A23 | 1.3.1.2. Yerel Yönetimler | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A24 | 1.3.1.3. Sosyal Güvenlik Kurumları | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A25 | 1.3.2. Mali Olmayan Kamu Girişimleri | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A26 | 1.3.3. Mali Olmayan Şirketler | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A27 | 1.3.4. Hanehalkı | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A28 | 1.3.5. Bankadışı Mali Kuruluşlar | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A29 | 2. TOPLAM YURT DIŞI KREDİ HACMİ | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A30 | 2.1. MEVDUAT BANKALARI | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A31 | 2.2. KALKINMA VE YATIRIM BANKALARI | 01-10-2007 -> 01-10-2026
+  TP.KREHACBS.A32 | 2.3. KATILIM BANKALARI | 01-10-2007 -> 01-10-2026
+
+--- bie_kmmbtmv (toplam 36 seri) ---
+  TP.KM.F01 | 1. TASARRUF MEVDUATI | 01-01-1986 -> 01-10-2026
+  TP.KM.F04 | 2. TİCARİ KURUMLAR MEVDUATI | 01-01-1986 -> 01-10-2026
+  TP.KM.F07 | 3. DİĞER KURUMLAR MEVDUATI | 01-01-1986 -> 01-10-2026
+  TP.KM.F13 | 4. RESMİ KURUMLAR MEVDUATI | 01-01-1986 -> 01-10-2026
+  TP.KM.F16 | 5. MEVDUAT SERTİFİKALARI | 01-01-1986 -> 01-03-2024
+  TP.KM.F25 | 8. BANKALARARASI MEVDUAT | 01-01-1986 -> 01-10-2026
+  TP.KM.F27 | 8.2. Kamu Mevduat Bankaları | 01-01-1986 -> 01-10-2026
+  TP.KM.F28 | 8.3. Özel Mevduat Bankaları | 01-01-1986 -> 01-10-2026
+  TP.KM.F29 | 8.4. Yabancı Mevduat Bankaları | 01-01-1986 -> 01-10-2026
+  TP.KM.F33 | 8.8. Özel Kanunla Mevduat Kabulüne Yetkili Kuruluşlar | 01-01-1986 -> 01-10-2026
+  TP.KM.F35 | 9. TOPLAM | 01-01-1986 -> 01-10-2026
+  ... (25 seri daha extra_series_full.csv icinde)
+
+--- bie_kmmbkmv (toplam 120 seri) ---
+  TP.KM.E017 | 1.1.2.3. Diğ.Kur. Mev., Devl.Me. İş. Emek. Konut Ed. Yard. Hes. | 01-01-1986 -> 01-10-2026
+  TP.KM.E022 | 1.2.1. Yerel Yönetimler Mevduatı (TL) | 01-01-1986 -> 01-10-2026
+  TP.KM.E023 | 1.2.2. Yerel Yönetimlerin Ticari İşletmeleri (TL) | 01-01-1986 -> 01-03-2024
+  TP.KM.E026 | 1.3.1. Sosyal Güvenlik Kurumları Mevduatı (TL) | 01-12-2005 -> 01-10-2026
+  TP.KM.E027 | 1.3.2. Sosyal Güvenlik Kurumları Mevduatı (YP) | 01-12-2005 -> 01-10-2026
+  TP.KM.E029 | 2.1. Ticari Kuruluşlar, KİT ile Bağlı Müessese ve Ortaklıklar (TL) | 01-01-1986 -> 01-10-2026
+  TP.KM.E031 | 2.3. Yerel Yönetimlerin Ticari İşletmeleri (TL) | 01-12-2005 -> 01-10-2026
+  TP.KM.E034 | 3.1. Mali Olmayan Şirketler (TL) | 01-01-1986 -> 01-10-2026
+  TP.KM.E035 | 3.1.1. Her Türlü Ortaklıklar (Sermaye Şirketleri) (Tic. Mev.) | 01-01-1986 -> 01-10-2026
+  TP.KM.E036 | 3.1.2. Vakıf, Dernek, Sendika ve Birliklerin Ticari İşlet. (Tic. Mev.) | 01-01-1986 -> 01-10-2026
+  TP.KM.E039 | 3.2.1. Gerçek Kişi Ticaret İşletmeleri (Tic.Mev.) | 01-01-1986 -> 01-10-2026
+  TP.KM.E040 | 3.3. Hanehalkı (TL) | 01-01-1986 -> 01-10-2026
+  TP.KM.E041 | 3.3.1. Tasarruf Mevduatı, Gerçek Kişiler | 01-01-1986 -> 01-10-2026
+  TP.KM.E042 | 3.3.2. Mevduat Sertifikaları | 01-01-1986 -> 01-03-2024
+  TP.KM.E043 | 3.4. Hanehalkına Hiz. Veren Kar Amacı Olmayan Kur. (TL) | 01-01-1986 -> 01-10-2026
+  TP.KM.E050 | 3.8.1. Hanehalkı, Yurt İçinde Yerleşik Gerçek Kişiler | 01-01-1986 -> 01-10-2026
+  TP.KM.E051 | 3.8.2. Yurt İçinde Yerleşik Tüzel Kişilerin Döviz Tevdiat Hesapları | 01-01-1986 -> 01-10-2026
+  TP.KM.E052 | 3.8.2.1. Mali Olmayan Şirketler | 01-12-2002 -> 01-10-2026
+  TP.KM.E056 | 3.9.1. Hanehalkı, Yurt İçinde Yerleşik Gerçek Kişiler | 01-01-1986 -> 01-10-2026
+  TP.KM.E057 | 3.9.2. Mali Olmayan Şirketler ve Bireysel İşletmeler | 01-11-2005 -> 01-10-2026
+  TP.KM.E058 | 4.YURT DIŞI YERLEŞİKLER MEVDUATI | 01-01-1986 -> 01-10-2026
+  TP.KM.E060 | 4.2. Yerleşik Olmayanların Mevduatı (TL) | 01-01-1986 -> 01-10-2026
+  TP.KM.E061 | 4.3. Döviz Tevdiat Hesabı,Yurt Dışında Yerleşik Gerçek Kişiler (YP) | 01-01-1986 -> 01-10-2026
+  TP.KM.E062 | 4.4. Döviz Tevdiat Hesabı,Yurt Dışında Yerleşik Tüzel Kişiler (YP) | 01-01-1986 -> 01-10-2026
+  TP.KM.E065 | 5.MALİ KURULUŞLAR MEVDUATI | 01-01-1986 -> 01-10-2026
+  TP.KM.E066 | 5.1. TL Mevduatı | 01-01-1986 -> 01-10-2026
+  TP.KM.E067 | 5.1.1. Bankalararası Mevduat | 01-01-1986 -> 01-10-2026
+  TP.KM.E071 | 5.1.1.3.1. Kamu Mevduat Bankaları | 01-01-1986 -> 01-10-2026
+  TP.KM.E072 | 5.1.1.3.2. Özel Mevduat Bankaları | 01-01-1986 -> 01-10-2026
+  TP.KM.E073 | 5.1.1.3.3. Yabancı Mevduat Bankaları | 01-01-1986 -> 01-10-2026
+  TP.KM.E076 | 5.1.2. Diğer Mali Kuruluşlar Mevduatı | 01-01-1986 -> 01-10-2026
+  TP.KM.E079 | 5.1.2.2.1. Sigorta Şirketleri ve Özel Emeklilik Fonları | 01-01-1986 -> 01-10-2026
+  TP.KM.E082 | 5.1.2.2.3.1. Finansal Kiralama Şirketleri | 01-12-2002 -> 01-10-2026
+  TP.KM.E083 | 5.1.2.2.3.2. Faktoring Şirketleri | 01-12-2002 -> 01-10-2026
+  TP.KM.E084 | 5.1.2.2.3.3. Tüketici Finansman Şirketleri | 01-12-2002 -> 01-10-2026
+  ... (85 seri daha extra_series_full.csv icinde)
+
+--- bie_pyintbnk (toplam 184 seri) ---
+  TP.PY.P01.1A | (1A) TCMB Kotasyonları ALIŞ (%) (1 Aylık İşlem) | 04-11-1996 -> 14-05-2025
+  TP.PY.P01.1H | (1H) TCMB Kotasyonları ALIŞ (%) (1 Haftalık İşlem) | 04-11-1996 -> 17-12-2026
+  TP.PY.P01.1HI | (1HI) TCMB Kotasyonları ALIŞ (%) (1 Haftalık Depo Alım İhalesi) | - -> -
+  TP.PY.P01.2A | (2A) TCMB Kotasyonları ALIŞ (%) (2 Aylık İşlem) | - -> -
+  TP.PY.P01.2H | (2H) TCMB Kotasyonları ALIŞ (%) (2 Haftalık İşlem) | 04-11-1996 -> 17-12-2026
+  TP.PY.P01.2HI | (2HI) TCMB Kotasyonları ALIŞ (%) (2 Haftalık Depo Alım İhalesi) | - -> -
+  TP.PY.P01.3A | (3A) TCMB Kotasyonları ALIŞ (%) (3 Aylık İşlem) | 04-11-1996 -> 14-05-2025
+  TP.PY.P01.3H | (3H) TCMB Kotasyonları ALIŞ (%) (3 Haftalık İşlem) | 04-11-1996 -> 17-12-2026
+  TP.PY.P01.4H | (4H) TCMB Kotasyonları ALIŞ (%) (4 Haftalık İşlem) | 27-08-2020 -> 17-12-2026
+  TP.PY.P01.4HI | (4HI) TCMB Kotasyonları ALIŞ (%) (4 Haftalık Depo Alım İhalesi) | - -> -
+  TP.PY.P01.8HI | (8HI) TCMB Kotasyonları ALIŞ (%) (8 Haftalık Depo Alım İhalesi) | - -> -
+  TP.PY.P01.GIL | (GIL) TCMB Kotasyonları ALIŞ (%) (Gün İçi Likidite İmkanı) | - -> -
+  TP.PY.P01.KV | (KV) TCMB Kotasyonları ALIŞ (%) (Kırık Vade) | 22-01-1998 -> 17-12-2026
+  TP.PY.P01.LON | (LON) TCMB Kotasyonları ALIŞ (%) (Geç Likidite Penceresi) | 01-07-2002 -> 17-12-2026
+  TP.PY.P01.ON | (ON) TCMB Kotasyonları ALIŞ (%) (1 Gecelik İşlem) | 04-11-1996 -> 17-12-2026
+  TP.PY.P01.T1W | (T1W) TCMB Kotasyonları ALIŞ (%) (1 İş Günü Sonrası Valörlü 1 Haftalık İşlem) | - -> -
+  TP.PY.P01.TKV | (TKV) TCMB Kotasyonları ALIŞ (%) (1 İş Günü Sonrası Valörlü Kırık Vade) | - -> -
+  TP.PY.P01.TN | (TN) TCMB Kotasyonları ALIŞ (%) (1 İş Günü Sonrası Valörlü 1 Gecelik İşlem) | - -> -
+  TP.PY.P02.1A | (1A) TCMB Kotasyonları SATIŞ (%) (1 Aylık İşlem) | 04-11-1996 -> 14-05-2025
+  TP.PY.P02.1H | (1H) TCMB Kotasyonları SATIŞ (%) (1 Haftalık İşlem) | 04-11-1996 -> 17-12-2026
+  TP.PY.P02.1HI | (1HI) TCMB Kotasyonları SATIŞ (%) (1 Haftalık Depo Alım İhalesi) | - -> -
+  TP.PY.P02.2A | (2A) TCMB Kotasyonları SATIŞ (%) (2 Aylık İşlem) | - -> -
+  TP.PY.P02.2H | (2H) TCMB Kotasyonları SATIŞ (%) (2 Haftalık İşlem) | 04-11-1996 -> 17-12-2026
+  TP.PY.P02.2HI | (2HI) TCMB Kotasyonları SATIŞ (%) (2 Haftalık Depo Alım İhalesi) | - -> -
+  TP.PY.P02.3A | (3A) TCMB Kotasyonları SATIŞ (%) (3 Aylık İşlem) | 04-11-1996 -> 14-05-2025
+  TP.PY.P02.3H | (3H) TCMB Kotasyonları SATIŞ (%) (3 Haftalık İşlem) | 04-11-1996 -> 17-12-2026
+  TP.PY.P02.4H | (4H) TCMB Kotasyonları SATIŞ (%) (4 Haftalık İşlem) | 27-08-2020 -> 17-12-2026
+  TP.PY.P02.4HI | (4HI) TCMB Kotasyonları SATIŞ (%) (4 Haftalık Depo Alım İhalesi) | - -> -
+  TP.PY.P02.8HI | (8HI) TCMB Kotasyonları SATIŞ (%) (8 Haftalık Depo Alım İhalesi) | - -> -
+  TP.PY.P02.GIL | (GIL) TCMB Kotasyonları SATIŞ (%) (Gün İçi Likidite İmkanı) | - -> -
+  TP.PY.P02.KV | (KV) TCMB Kotasyonları SATIŞ (%) (Kırık Vade) | 22-01-1998 -> 17-12-2026
+  TP.PY.P02.LON | (LON) TCMB Kotasyonları SATIŞ (%) (Geç Likidite Penceresi) | 01-07-2002 -> 17-12-2026
+  TP.PY.P02.ON | (ON) TCMB Kotasyonları SATIŞ (%) (1 Gecelik İşlem) | 04-11-1996 -> 17-12-2026
+  TP.PY.P02.T1W | (T1W) TCMB Kotasyonları SATIŞ (%) (1 İş Günü Sonrası Valörlü 1 Haftalık İşlem) | - -> -
+  TP.PY.P02.TKV | (TKV) TCMB Kotasyonları SATIŞ (%) (1 İş Günü Sonrası Valörlü Kırık Vade) | - -> -
+  ... (149 seri daha extra_series_full.csv icinde)
+
+--- bie_pbtablo2 (toplam 73 seri) ---
+  TP.PB.K40 | 30.TOPLAM VARLIKLAR | 01-01-1986 -> 01-10-2026
+  TP.PB.S01 | 31.TOPLAM MEVDUAT | 01-01-1986 -> 01-10-2026
+  TP.PB.S02 | 31.1.Vadesiz Mevduat | 01-01-1986 -> 01-10-2026
+  TP.PB.S03 | 31.2.Vadeli Mevduat | 01-01-1986 -> 01-10-2026
+  TP.PB.S42 | 50.TOPLAM YÜKÜMLÜLÜKLER | 01-01-1986 -> 01-10-2026
+  ... (68 seri daha extra_series_full.csv icinde)
+

@@ -1,0 +1,682 @@
+group_code,serie_code,serie_tr,freq,start_date,end_date
+bie_bispolfaiz,TP.BISPOLFAIZ.DEU,Almanya (DEU) Merkez Bankası Politika Faiz Oranı,AYLIK,01-07-1948,01-12-1998
+bie_bispolfaiz,TP.BISPOLFAIZ.USA,Amerika Birleşik Devletleri (USA) Merkez Bankası Politika Faiz Oranı,AYLIK,01-07-1954,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.ARG,Arjantin (ARG) Merkez Bankası Politika Faiz Oranı,AYLIK,01-04-1993,01-06-2025
+bie_bispolfaiz,TP.BISPOLFAIZ.AUT,Avusturya (AUT) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1945,01-12-1998
+bie_bispolfaiz,TP.BISPOLFAIZ.AUS,Avustralya (AUS) Merkez Bankası Politika Faiz Oranı,AYLIK,01-04-1976,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.GBR,Birleşik Krallık (GBR) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1946,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.BEL,Belçika (BEL) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1945,01-12-1998
+bie_bispolfaiz,TP.BISPOLFAIZ.BRA,Brezilya (BRA) Merkez Bankası Politika Faiz Oranı,AYLIK,01-06-1986,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.CZE,Çekya (CZE) Merkez Bankası Politika Faiz Oranı,AYLIK,01-12-1995,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.CHN,Çin (CHN) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1996,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.DNK,Danimarka (DNK) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1946,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.IDN,Endonezya (IDN) Merkez Bankası Politika Faiz Oranı,AYLIK,01-07-2005,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.XM,Euro Bölgesi (XM) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1999,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.FRA,Fransa (FRA) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1945,01-12-1998
+bie_bispolfaiz,TP.BISPOLFAIZ.MAR,Fas (MAR) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-2001,01-08-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.PHL,Filipinler (PHL) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1986,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.ZAF,Güney Afrika (ZAF) Merkez Bankası Politika Faiz Oranı,AYLIK,01-12-1980,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.KOR,Güney Kore (KOR) Merkez Bankası Politika Faiz Oranı,AYLIK,01-05-1999,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.HRV,Hırvatistan (HRV) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1993,01-12-2022
+bie_bispolfaiz,TP.BISPOLFAIZ.IND,Hindistan (IND) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1946,01-09-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.NLD,Hollanda (NLD) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1945,01-12-1998
+bie_bispolfaiz,TP.BISPOLFAIZ.HKG,Hong Kong (HKG) Merkez Bankası Politika Faiz Oranı,AYLIK,01-09-1998,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.ISR,İsrail (ISR) Merkez Bankası Politika Faiz Oranı,AYLIK,01-07-1993,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.ESP,İspanya (ESP) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1945,01-12-1998
+bie_bispolfaiz,TP.BISPOLFAIZ.SWE,İsveç (SWE) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1946,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.CHE,İsviçre (CHE) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1946,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.ITA,İtalya (ITA) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1945,01-12-1998
+bie_bispolfaiz,TP.BISPOLFAIZ.ISL,İzlanda (ISL) Merkez Bankası Politika Faiz Oranı,AYLIK,01-03-1998,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.JPN,Japonya (JPN) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1946,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.CAN,Kanada (CAN) Merkez Bankası Politika Faiz Oranı,AYLIK,01-07-1960,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.COL,Kolombiya (COL) Merkez Bankası Politika Faiz Oranı,AYLIK,01-04-1995,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.KWT,Kuveyt (KWT) Merkez Bankası Politika Faiz Oranı,AYLIK,01-06-2002,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.MKD,Kuzey Makedonya (MKD) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-2000,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.HUN,Macaristan (HUN) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1987,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.MYS,Malezya (MYS) Merkez Bankası Politika Faiz Oranı,AYLIK,01-11-1995,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.MEX,Meksika (MEX) Merkez Bankası Politika Faiz Oranı,AYLIK,01-11-1998,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.NOR,Norveç (NOR) Merkez Bankası Politika Faiz Oranı,AYLIK,01-03-1986,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.PER,Peru (PER) Merkez Bankası Politika Faiz Oranı,AYLIK,01-09-2003,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.POL,Polonya (POL) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1993,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.PRT,Portekiz (PRT) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1945,01-12-1998
+bie_bispolfaiz,TP.BISPOLFAIZ.ROU,Romanya (ROU) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-2003,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.RUS,Rusya (RUS) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1992,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.SRB,Sırbistan (SRB) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1997,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.SAU,Suudi Arabistan (SAU) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-2000,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.CHL,Şili (CHL) Merkez Bankası Politika Faiz Oranı,AYLIK,01-02-1997,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.THA,Tayland (THA) Merkez Bankası Politika Faiz Oranı,AYLIK,01-05-2000,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.TUR,Türkiye (TUR) Merkez Bankası Politika Faiz Oranı,AYLIK,01-02-2002,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.NZL,Yeni Zelanda (NZL) Merkez Bankası Politika Faiz Oranı,AYLIK,01-01-1985,01-11-2026
+bie_bispolfaiz,TP.BISPOLFAIZ.GRC,Yunanistan (GRC) Merkez Bankası Politika Faiz Oranı,AYLIK,01-05-1956,01-12-2000
+bie_tukfiy2003,TP.GENENDEKS.T1,Genel Endeks (2003=100),AYLIK,01-01-2003,01-11-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT1,(Gözlem Sayısı) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentilerinin Olasılık Dağılımı,AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT2,(0.00-2.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT3,(3.00-3.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT4,(4.00-4.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT5,(5.00-5.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT6,(6.00-6.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT7,(7.00-7.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT8,(8.00-8.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT9,(9.00-9.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT10,(10.00-10.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT11,(11.00-11.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT12,(12.00-12.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT13,(13.00-13.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT14,(14.00-14.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT15,(15.00-15.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT16,(16.00-16.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT17,(17.00-17.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT18,(18.00-18.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT19,(19.00-19.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT20,(20.00-20.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT21,(21.00-21.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT22,(22.00-22.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT23,(23.00-23.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT24,(24.00-24.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT25,(25.00-25.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT26,(26.00-26.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT27,(27.00-27.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT28,(28.00-28.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT29,(29.00-29.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT30,(30.00-30.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT31,(31.00-31.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT32,(32.00-32.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT33,(33.00-33.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT34,(34.00-34.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT35,(35.00-35.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT36,(36.00-36.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT37,(37.00-37.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT38,(38.00-38.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT39,(39.00-39.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT40,(40.00-40.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT41,(41.00-41.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT42,(42.00-42.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT43,(43.00-43.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT44,(44.00-44.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT45,(45.00-45.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT46,(46.00-46.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT47,(47.00-47.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT48,(48.00-48.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT49,(49.00-49.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT50,(50.00-50.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT51,(51.00-51.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT52,(52.00-52.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT53,(53.00-53.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT54,(54.00-54.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT55,(55.00-55.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT56,(56.00-56.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT57,(57.00-57.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT58,(58.00-58.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT59,(59.00-59.99) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT60,(>=60.00) 12 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT61,(Gözlem Sayısı) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentilerinin Olasılık Dağılımı,AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT62,(0.00-2.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT63,(3.00-3.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT64,(4.00-4.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT65,(5.00-5.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT66,(6.00-6.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT67,(7.00-7.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT68,(8.00-8.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT69,(9.00-9.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT70,(10.00-10.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT71,(11.00-11.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT72,(12.00-12.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT73,(13.00-13.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT74,(14.00-14.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT75,(15.00-15.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT76,(16.00-16.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT77,(17.00-17.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT78,(18.00-18.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT79,(19.00-19.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT80,(20.00-20.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT81,(21.00-21.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT82,(22.00-22.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT83,(23.00-23.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT84,(24.00-24.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT85,(25.00-25.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT86,(26.00-26.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT87,(27.00-27.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT88,(28.00-28.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT89,(29.00-29.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT90,(30.00-30.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT91,(31.00-31.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT92,(32.00-32.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT93,(33.00-33.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT94,(34.00-34.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT95,(35.00-35.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT96,(36.00-36.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT97,(37.00-37.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT98,(38.00-38.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT99,(39.00-39.99) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_bekodtufeyeni,TP.BEKODTUFEYENI.BT100,(>=40.00) 24 Ay Sonrası Yıllık Tüketici Enflasyonu Beklentisi Olasılığı (%),AYLIK,01-01-2022,01-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.1,1.TOPLAM TL MEVDUAT,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.2,1.1.Yurt İçi Yerleşikler,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.3,1.1.1.Gerçek Kişiler,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.4,1.1.1.a.Vadesiz,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.5,1.1.1.b.Vadeli,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.6,1.1.2.Ticari Kuruluşlar,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.7,1.1.2.a.Vadesiz,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.8,1.1.2.b.Vadeli,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.9,1.1.3.Resmi Kuruluşlar,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.10,1.1.3.a.Vadesiz,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.11,1.1.3.b.Vadeli,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.12,1.1.4.Hanehalkına Hizmet Veren Kar Amacı Olmayan Kuruluşlar,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.13,1.1.4.a.Vadesiz,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.14,1.1.4.b.Vadeli,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.15,1.1.5.Banka Dışı Finansal Kuruluşlar,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.16,1.1.5.a.Vadesiz,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.17,1.1.5.b.Vadeli,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.18,1.2.Yurt İçi Yerleşik Bankalar,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.19,1.2.1.Vadesiz,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.20,1.2.2.Vadeli,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.21,1.3.Yurt Dışı Yerleşikler,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.22,1.3.1.Vadesiz,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.23,1.3.2.Vadeli,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.24,1.4.Yurt Dışı Yerleşik Bankalar,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.25,1.4.1.Vadesiz,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo3,TP.HPBITABLO3.26,1.4.2.Vadeli,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.1,1.YURT İÇİ YERLEŞİKLER,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.2,1.1.TÜKETİCİ KREDİLERİ,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.3,1.1.1.Konut (TL + YP),HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.4,1.1.1.a.1 Yıla Kadar,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.5,1.1.1.b.1 Yıldan Uzun - 5 Yıla Kadar,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.6,1.1.1.c.5 Yıldan Uzun,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.7,1.1.2.Taşıt (TL + YP),HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.8,1.1.2.a.1 Yıla Kadar,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.9,1.1.2.b.1 Yıldan Uzun - 5 Yıla Kadar,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.10,1.1.2.c.5 Yıldan Uzun,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.11,1.1.3.İhtiyaç (TL + YP),HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.12,1.1.3.a.1 Yıla Kadar,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.13,1.1.3.a.i.Bilgi İçin: Kredili Mevduat Hesabı (KMH),HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.14,1.1.3.b.1 Yıldan Uzun - 5 Yıla Kadar,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.15,1.1.3.c.5 Yıldan Uzun,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.16,1.1.4.Bireysel Kredi Kartları,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.17,1.1.4.a.TL,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.18,1.1.4.b.YP,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.19,1.2.FİNANSAL KESİM DIŞI KURULUŞLARA KULLANDIRILAN KREDİLER,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.20,1.2.1.Ticari Krediler,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.21,1.2.1.a.TL,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.24,1.2.1.a.i.Bilgi İçin: Kredili Mevduat Hesabı (KMH),HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.25,1.2.1.a.ii.Bilgi İçin: KOBİ Kredileri,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.26,1.2.1.b.YP,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.29,1.2.1.b.i.Bilgi İçin: KOBİ Kredileri,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.30,1.2.2.Diğer Krediler,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.31,1.2.2.a.TL,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.32,1.2.2.b.YP,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.33,1.2.3.Kurumsal Kredi Kartları,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.34,1.2.3.a.TL,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.35,1.2.3.b.YP,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.36,1.3.FİNANSAL KURULUŞLARA KULLANDIRILAN KREDİLER,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.37,1.3.1.Bankalar,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.38,1.3.1.a.TL,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.39,1.3.1.b.YP,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.40,1.3.2.Banka Dışı Finansal Kuruluşlar,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.41,1.3.2.a.TL,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.42,1.3.2.b.YP,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.43,2.YURT DIŞI YERLEŞİKLER,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.44,2.1.FİNANSAL KESİM DIŞINA KULLANDIRILAN KREDİLER,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.45,2.1.1.TL,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.46,2.1.2.YP,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.47,2.2.FİNANSAL KESİME KULLANDIRILAN KREDİLER,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.48,2.2.1.TL,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.49,2.2.2.YP,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.50,3.TAKİPTEKİ TÜKETİCİ KREDİLERİ (TL + YP),HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.51,3.1.Konut,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.52,3.2.Taşıt,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.53,3.3.İhtiyaç,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.54,3.4.Bireysel Kredi Kartları,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.55,4.TAKİPTEKİ TİCARİ VE DİĞER KREDİLER,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.56,4.1.Krediler,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.57,4.1.1.TL,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.58,4.1.2.YP,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.59,4.2.Kurumsal Kredi Kartları,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.60,4.2.1.TL,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.61,4.2.2.YP,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.62,5.ÖZEL KARŞILIKLAR VE BEKLENEN ZARAR KARŞILIKLARI (-),HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.63,5.1.TL,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo6,TP.HPBITABLO6.64,5.2.YP,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_krehacbs,TP.KREHACBS.A1,1. TOPLAM YURT İÇİ KREDİ HACMİ,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A2,1.1.MEVDUAT BANKALARI,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A3,1.1.1. Genel Yönetim,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A4,1.1.1.1. Merkezi Yönetim,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A5,1.1.1.2. Yerel Yönetimler,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A6,1.1.1.3. Sosyal Güvenlik Kurumları,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A7,1.1.2. Mali Olmayan Kamu Girişimleri,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A8,1.1.3. Mali Olmayan Şirketler,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A9,1.1.4. Hanehalkı,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A10,1.1.5. Bankadışı Mali Kuruluşlar,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A11,1.2.KALKINMA VE YATIRIM BANKALARI,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A12,1.2.1. Genel Yönetim,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A13,1.2.1.1. Merkezi Yönetim,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A14,1.2.1.2. Yerel Yönetimler,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A15,1.2.1.3. Sosyal Güvenlik Kurumları,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A16,1.2.2. Mali Olmayan Kamu Girişimleri,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A17,1.2.3. Mali Olmayan Şirketler,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A18,1.2.4. Hanehalkı,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A19,1.2.5. Bankadışı Mali Kuruluşlar,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A20,1.3.KATILIM BANKALARI,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A21,1.3.1. Genel Yönetim,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A22,1.3.1.1. Merkezi Yönetim,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A23,1.3.1.2. Yerel Yönetimler,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A24,1.3.1.3. Sosyal Güvenlik Kurumları,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A25,1.3.2. Mali Olmayan Kamu Girişimleri,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A26,1.3.3. Mali Olmayan Şirketler,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A27,1.3.4. Hanehalkı,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A28,1.3.5. Bankadışı Mali Kuruluşlar,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A29,2. TOPLAM YURT DIŞI KREDİ HACMİ,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A30,2.1. MEVDUAT BANKALARI,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A31,2.2. KALKINMA VE YATIRIM BANKALARI,AYLIK,01-10-2007,01-10-2026
+bie_krehacbs,TP.KREHACBS.A32,2.3. KATILIM BANKALARI,AYLIK,01-10-2007,01-10-2026
+bie_kmmbtmv,TP.KM.F01,1. TASARRUF MEVDUATI,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F02,1.1. Vadesiz,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F03,1.2. Vadeli,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F04,2. TİCARİ KURUMLAR MEVDUATI,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F05,2.1. Vadesiz,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F06,2.2. Vadeli,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F07,3. DİĞER KURUMLAR MEVDUATI,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F08,3.1. Vadesiz,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F09,3.2. Vadeli,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F10,3.2.i. Bilgi İçin: Fonlar,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F11,3.2.i.1. Vadesiz,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F12,3.2.i.2. Vadeli,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F13,4. RESMİ KURUMLAR MEVDUATI,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F14,4.1. Vadesiz,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F15,4.2. Vadeli,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F16,5. MEVDUAT SERTİFİKALARI,AYLIK,01-01-1986,01-03-2024
+bie_kmmbtmv,TP.KM.F17,5.1. Vadesiz,AYLIK,01-01-1986,01-03-2024
+bie_kmmbtmv,TP.KM.F18,5.2. Vadeli,AYLIK,01-01-1986,01-03-2024
+bie_kmmbtmv,TP.KM.F19,6. DÖVİZ TEVDİAT HESAPLARI,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F20,6.1.Vadesiz,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F21,6.2.Vadeli,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F22,7.KIYMETLİ MADEN DEPO HESAPLARI (YP),AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F23,7.1.Vadesiz,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F24,7.2.Vadeli,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F25,8. BANKALARARASI MEVDUAT,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F26,8.1. T.C. Merkez Bankası,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F27,8.2. Kamu Mevduat Bankaları,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F28,8.3. Özel Mevduat Bankaları,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F29,8.4. Yabancı Mevduat Bankaları,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F30,8.5. Kamu ve Özel Kalkınma ve Yatırım Bankaları,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F31,8.6. Yabancı Kalkınma ve Yatırım Bankaları,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F32,8.7. Yurt Dışındaki Bankalar,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F33,8.8. Özel Kanunla Mevduat Kabulüne Yetkili Kuruluşlar,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F34,8.9. Katılım Bankaları,AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F341,8.10. Para Piyasası Fonları (B Tipi Likit Fonlar),AYLIK,01-01-1986,01-10-2026
+bie_kmmbtmv,TP.KM.F35,9. TOPLAM,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E001,1.GENEL YÖNETİM,AYLIK,01-12-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E002,1.1 Merkezi Yönetim,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E003,1.1.1. Bütçeye Ait Hesaplar (TL),AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E004,1.1.1.1. Resmi Kurumlar,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E005,1.1.1.1.1. Genel Bütçe Kapsamındaki Kamu İdareleri,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E006,1.1.1.1.2. Özel Bütçeli İdareler,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E007,1.1.1.1.3. Düzenleyici ve Denetleyici Kurumlar,AYLIK,01-12-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E008,"1.1.1.1.4. Mahkeme, Savclık, İcra İflas Daireleri, Tereke Hakimlikleri",AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E009,1.1.1.2. Kanunla Kurulan Sosyal Güvenlik Kurumları,AYLIK,01-01-1986,01-03-2024
+bie_kmmbkmv,TP.KM.E010,1.1.1.3. Diğer Kurumlar,AYLIK,01-01-1986,01-03-2024
+bie_kmmbkmv,TP.KM.E011,"1.1.1.3.1. Mahk., Savcılık, İcra İfl. Dai.,Tere.Hakim.Nezd.P.V.Noter Hes.",AYLIK,01-01-1986,01-03-2024
+bie_kmmbkmv,TP.KM.E012,1.1.1.3.2. Mahke. Tevdi Yeri Gösterilmek Üzere Yatırılan Para.,AYLIK,01-01-1986,01-03-2024
+bie_kmmbkmv,TP.KM.E013,"1.1.1.3.3. GKBKIYA Özel Kanunla Kur. Üst Kur.,Kur ve Kurumlar",AYLIK,01-12-2002,01-03-2024
+bie_kmmbkmv,TP.KM.E014,1.1.2. Bütçe Dışı Hesaplar (TL),AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E015,1.1.2.1. Fonlar,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E016,1.1.2.2. Döner Sermayeli Kurumlar,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E017,"1.1.2.3. Diğ.Kur. Mev., Devl.Me. İş. Emek. Konut Ed. Yard. Hes.",AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E018,1.1.3. Merkezi Yönetim Döviz Tevdiat Hesabı (YP),AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E019,1.1.3.1. Bütçeye Ait Hesaplar Döviz Tevdiat Hesabı,AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E020,1.1.3.2. Bütçe Dışı Hesaplar Döviz Tevdiat Hesabı,AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E021,1.2. Yerel Yönetimler,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E022,1.2.1. Yerel Yönetimler Mevduatı (TL),AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E023,1.2.2. Yerel Yönetimlerin Ticari İşletmeleri (TL),AYLIK,01-01-1986,01-03-2024
+bie_kmmbkmv,TP.KM.E024,1.2.3. Yerel Yönetimlerin Döviz Tevdiat Hesabı (YP),AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E025,1.3. Sosyal Güvenlik Kurumları,AYLIK,01-12-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E026,1.3.1. Sosyal Güvenlik Kurumları Mevduatı (TL),AYLIK,01-12-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E027,1.3.2. Sosyal Güvenlik Kurumları Mevduatı (YP),AYLIK,01-12-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E028,2.MALİ OLMAYAN KAMU GİRİŞİMLERİ,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E029,"2.1. Ticari Kuruluşlar, KİT ile Bağlı Müessese ve Ortaklıklar (TL)",AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E030,2.2. Döner Sermayeli Kurumlar (TRY),AYLIK,01-12-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E031,2.3. Yerel Yönetimlerin Ticari İşletmeleri (TL),AYLIK,01-12-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E032,2.4. Mali Olmayan Kamu Girişimleri Döviz Tevdiat Hesabı (YP),AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E033,3.ÖZEL SEKTÖR,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E034,3.1. Mali Olmayan Şirketler (TL),AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E035,3.1.1. Her Türlü Ortaklıklar (Sermaye Şirketleri) (Tic. Mev.),AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E036,"3.1.2. Vakıf, Dernek, Sendika ve Birliklerin Ticari İşlet. (Tic. Mev.)",AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E037,3.1.3. Kooperatifler (Tic. Mev.),AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E038,3.2. Bireysel İşletmeler (TL),AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E039,3.2.1. Gerçek Kişi Ticaret İşletmeleri (Tic.Mev.),AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E040,3.3. Hanehalkı (TL),AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E041,"3.3.1. Tasarruf Mevduatı, Gerçek Kişiler",AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E042,3.3.2. Mevduat Sertifikaları,AYLIK,01-01-1986,01-03-2024
+bie_kmmbkmv,TP.KM.E043,3.4. Hanehalkına Hiz. Veren Kar Amacı Olmayan Kur. (TL),AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E044,"3.4.1. Vakıf, Dernek, Sendika ve Birlikler (Diğ. Kur. Mev.)",AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E045,3.4.2. Apartman Yönetimi ile ilgili Acilan Hes. (Diğ. Kur. Mev.),AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E046,"3.5. Mahk., Savcılık, İcra İfl. Dai., Tere.Hakim.Nezd.P.V.Noter Hes (TL)",AYLIK,01-12-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E047,3.6. Mahke. Tevdi Yeri Gosterilmek Üzere Yatırılan Para. (TL),AYLIK,01-12-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E048,3.7. Diğer (Diğ. Kur. Mev.) (TL),AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E049,3.8. Yurt İçi Yerleşik Özel Sektorun Döviz Tevdiat Hes. (YP),AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E050,"3.8.1. Hanehalkı, Yurt İçinde Yerleşik Gerçek Kişiler",AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E051,3.8.2. Yurt İçinde Yerleşik Tüzel Kişilerin Döviz Tevdiat Hesapları,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E052,3.8.2.1. Mali Olmayan Şirketler,AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E053,3.8.2.2. Bireysel İşletmeler,AYLIK,01-12-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E054,3.8.2.3. Hane Halkına Hizmet Veren Kar Amacı Olmayan Kur.,AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E055,3.9. Kıymetli Maden Depo Hesabı (YP),AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E056,"3.9.1. Hanehalkı, Yurt İçinde Yerleşik Gerçek Kişiler",AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E057,3.9.2. Mali Olmayan Şirketler ve Bireysel İşletmeler,AYLIK,01-11-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E058,4.YURT DIŞI YERLEŞİKLER MEVDUATI,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E059,"4.1. Elçilikler, Konsolosluklar, Uluslararası Kuruluşlar (TL)",AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E060,4.2. Yerleşik Olmayanların Mevduatı (TL),AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E061,"4.3. Döviz Tevdiat Hesabı,Yurt Dışında Yerleşik Gerçek Kişiler (YP)",AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E062,"4.4. Döviz Tevdiat Hesabı,Yurt Dışında Yerleşik Tüzel Kişiler (YP)",AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E063,"4.5. Kiymetli Maden Depo Hesabı,Yurt Dışında Yerleşik Ger. Kişi. (YP)",AYLIK,01-11-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E064,"4.6. Kiymetli Maden Depo Hesabı,Yurt Dışında Yerleşik Tüz. Kişi. (YP)",AYLIK,01-11-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E065,5.MALİ KURULUŞLAR MEVDUATI,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E066,5.1. TL Mevduatı,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E067,5.1.1. Bankalararası Mevduat,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E068,5.1.1.1. Merkez Bankası,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E069,5.1.1.2. Yurt Dışı Bankalar,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E070,5.1.1.3. Yurt İçi Bankalar,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E071,5.1.1.3.1. Kamu Mevduat Bankaları,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E072,5.1.1.3.2. Özel Mevduat Bankaları,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E073,5.1.1.3.3. Yabancı Mevduat Bankaları,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E074,5.1.1.3.4. Katılım Bankaları,AYLIK,01-10-1999,01-10-2026
+bie_kmmbkmv,TP.KM.E075,5.1.1.3.5. Kalkınma ve Yatırım Bankaları,AYLIK,01-12-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E0751,5.1.1.3.6. Para Piyasasi Fonları (B Tipi Likit Fonlar),AYLIK,01-10-2007,01-10-2026
+bie_kmmbkmv,TP.KM.E076,5.1.2. Diğer Mali Kuruluşlar Mevduatı,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E077,5.1.2.1. Kalkınma ve Yatırım Bankaları,AYLIK,01-01-1986,01-03-2024
+bie_kmmbkmv,TP.KM.E078,5.1.2.2. Banka Dışı Diğer Mali Kuruluşlar,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E079,5.1.2.2.1. Sigorta Şirketleri ve Özel Emeklilik Fonları,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E080,5.1.2.2.2. Katılım Bankaları,AYLIK,01-01-1986,01-03-2024
+bie_kmmbkmv,TP.KM.E081,5.1.2.2.3. Mali Aracılar,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E082,5.1.2.2.3.1. Finansal Kiralama Şirketleri,AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E083,5.1.2.2.3.2. Faktoring Şirketleri,AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E084,5.1.2.2.3.3. Tüketici Finansman Şirketleri,AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E085,5.1.2.2.3.4. Yatırım Fonları (B Tipi Likit Fonlar Hariç),AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E086,5.1.2.2.3.5. Diğer Mali Aracılar (Tasarruf ve Yardım Sandıkları Dahil),AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E087,5.1.2.2.4. Mali Yardımcılar,AYLIK,01-01-1986,01-10-2026
+bie_kmmbkmv,TP.KM.E088,5.1.2.2.4.1. TMSF TL Mevduatı,AYLIK,01-12-1999,01-06-2025
+bie_kmmbkmv,TP.KM.E089,5.1.2.2.4.2. Özel Kanunla Mevduat Kabulüne Yetkili Kuruluşlar,AYLIK,01-01-1986,01-03-2024
+bie_kmmbkmv,TP.KM.E090,5.2. DÖVİZ TEVDİAT HESAPLARI,AYLIK,01-10-1999,01-10-2026
+bie_kmmbkmv,TP.KM.E091,5.2.1. Bankalararası Mevduat,AYLIK,01-10-1999,01-10-2026
+bie_kmmbkmv,TP.KM.E092,5.2.1.1. Merkez Bankası,AYLIK,01-10-1999,01-10-2026
+bie_kmmbkmv,TP.KM.E093,5.2.1.2. Yurt Dışı Bankalar,AYLIK,01-10-1999,01-10-2026
+bie_kmmbkmv,TP.KM.E094,5.2.1.3. Yurt İçi Bankalar,AYLIK,01-10-1999,01-10-2026
+bie_kmmbkmv,TP.KM.E095,5.2.1.3.1. Kamu Mevduat Bankaları,AYLIK,01-10-1999,01-10-2026
+bie_kmmbkmv,TP.KM.E096,5.2.1.3.2. Özel Mevduat Bankaları,AYLIK,01-10-1999,01-10-2026
+bie_kmmbkmv,TP.KM.E097,5.2.1.3.3. Yabancı Mevduat Bankaları,AYLIK,01-10-1999,01-10-2026
+bie_kmmbkmv,TP.KM.E098,5.2.1.3.4. Katılım Bankaları,AYLIK,01-10-1999,01-10-2026
+bie_kmmbkmv,TP.KM.E099,5.2.1.3.5. Kalkınma ve Yatırım Bankaları,AYLIK,01-12-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E0991,5.2.1.3.6. Para Piyasası Fonları (B Tipi Likit Fonlar),AYLIK,01-10-2007,01-10-2026
+bie_kmmbkmv,TP.KM.E100,5.2.2. Diğer Mali Kuruluşlar Mevduatı,AYLIK,01-10-1999,01-10-2026
+bie_kmmbkmv,TP.KM.E101,5.2.2.1. Kalkınma ve Yatırım Bankaları,AYLIK,01-10-1999,01-03-2024
+bie_kmmbkmv,TP.KM.E102,5.2.2.2. Banka Dışı Mali Kuruluşlar,AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E103,5.2.2.2.1. Sigorta Şirketleri ve Özel Emeklilik Fonları,AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E104,5.2.2.2.2. Katılım Bankaları,AYLIK,01-12-2002,01-03-2024
+bie_kmmbkmv,TP.KM.E105,5.2.2.2.3. Mali Aracılar,AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E106,5.2.2.2.3.1. Finansal Kiralama Şirketleri,AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E107,5.2.2.2.3.2. Faktoring Şirketleri,AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E108,5.2.2.2.3.3. Tüketici Finansman Şirketleri,AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E109,5.2.2.2.3.4. Yatırım Fonları (B Tipi Likit Fonlar Hariç),AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E110,5.2.2.2.3.5. Diğer Mali Aracılar,AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E111,5.2.2.2.4. Mali Yardımcılar,AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E112,5.2.2.2.4.1. TMSF YP Mevduatı,AYLIK,01-12-2002,01-06-2025
+bie_kmmbkmv,TP.KM.E113,5.2.2.2.4.2. Özel Kanunla Mevduat Kabulune Yetkili Kuruluşlar,AYLIK,01-12-2002,01-03-2024
+bie_kmmbkmv,TP.KM.E114,5.2.2.2.4.3. Diğer Mali Yardımcılar YP Mevduatı,AYLIK,01-12-2002,01-10-2026
+bie_kmmbkmv,TP.KM.E115,5.3. KIYMETLİ MADEN DEPO HESAPLARI (YP),AYLIK,01-11-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E116,5.3.1. Yurt İçinde Yerleşik Mali Kuruluşlar,AYLIK,01-12-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E117,5.3.2. Yurt Dışında Yerleşik Mali Kuruluşlar,AYLIK,01-12-2005,01-10-2026
+bie_kmmbkmv,TP.KM.E118,6.TOPLAM,AYLIK,01-01-1986,01-10-2026
+bie_pyintbnk,TP.PY.P01.1A,(1A) TCMB Kotasyonları ALIŞ (%) (1 Aylık İşlem),İŞ GÜNÜ,04-11-1996,14-05-2025
+bie_pyintbnk,TP.PY.P01.1H,(1H) TCMB Kotasyonları ALIŞ (%) (1 Haftalık İşlem),İŞ GÜNÜ,04-11-1996,17-12-2026
+bie_pyintbnk,TP.PY.P01.1HI,(1HI) TCMB Kotasyonları ALIŞ (%) (1 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P01.2A,(2A) TCMB Kotasyonları ALIŞ (%) (2 Aylık İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P01.2H,(2H) TCMB Kotasyonları ALIŞ (%) (2 Haftalık İşlem),İŞ GÜNÜ,04-11-1996,17-12-2026
+bie_pyintbnk,TP.PY.P01.2HI,(2HI) TCMB Kotasyonları ALIŞ (%) (2 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P01.3A,(3A) TCMB Kotasyonları ALIŞ (%) (3 Aylık İşlem),İŞ GÜNÜ,04-11-1996,14-05-2025
+bie_pyintbnk,TP.PY.P01.3H,(3H) TCMB Kotasyonları ALIŞ (%) (3 Haftalık İşlem),İŞ GÜNÜ,04-11-1996,17-12-2026
+bie_pyintbnk,TP.PY.P01.4H,(4H) TCMB Kotasyonları ALIŞ (%) (4 Haftalık İşlem),İŞ GÜNÜ,27-08-2020,17-12-2026
+bie_pyintbnk,TP.PY.P01.4HI,(4HI) TCMB Kotasyonları ALIŞ (%) (4 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P01.8HI,(8HI) TCMB Kotasyonları ALIŞ (%) (8 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P01.GIL,(GIL) TCMB Kotasyonları ALIŞ (%) (Gün İçi Likidite İmkanı),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P01.KV,(KV) TCMB Kotasyonları ALIŞ (%) (Kırık Vade),İŞ GÜNÜ,22-01-1998,17-12-2026
+bie_pyintbnk,TP.PY.P01.LON,(LON) TCMB Kotasyonları ALIŞ (%) (Geç Likidite Penceresi),İŞ GÜNÜ,01-07-2002,17-12-2026
+bie_pyintbnk,TP.PY.P01.ON,(ON) TCMB Kotasyonları ALIŞ (%) (1 Gecelik İşlem),İŞ GÜNÜ,04-11-1996,17-12-2026
+bie_pyintbnk,TP.PY.P01.T1W,(T1W) TCMB Kotasyonları ALIŞ (%) (1 İş Günü Sonrası Valörlü 1 Haftalık İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P01.TKV,(TKV) TCMB Kotasyonları ALIŞ (%) (1 İş Günü Sonrası Valörlü Kırık Vade),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P01.TN,(TN) TCMB Kotasyonları ALIŞ (%) (1 İş Günü Sonrası Valörlü 1 Gecelik İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P02.1A,(1A) TCMB Kotasyonları SATIŞ (%) (1 Aylık İşlem),İŞ GÜNÜ,04-11-1996,14-05-2025
+bie_pyintbnk,TP.PY.P02.1H,(1H) TCMB Kotasyonları SATIŞ (%) (1 Haftalık İşlem),İŞ GÜNÜ,04-11-1996,17-12-2026
+bie_pyintbnk,TP.PY.P02.1HI,(1HI) TCMB Kotasyonları SATIŞ (%) (1 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P02.2A,(2A) TCMB Kotasyonları SATIŞ (%) (2 Aylık İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P02.2H,(2H) TCMB Kotasyonları SATIŞ (%) (2 Haftalık İşlem),İŞ GÜNÜ,04-11-1996,17-12-2026
+bie_pyintbnk,TP.PY.P02.2HI,(2HI) TCMB Kotasyonları SATIŞ (%) (2 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P02.3A,(3A) TCMB Kotasyonları SATIŞ (%) (3 Aylık İşlem),İŞ GÜNÜ,04-11-1996,14-05-2025
+bie_pyintbnk,TP.PY.P02.3H,(3H) TCMB Kotasyonları SATIŞ (%) (3 Haftalık İşlem),İŞ GÜNÜ,04-11-1996,17-12-2026
+bie_pyintbnk,TP.PY.P02.4H,(4H) TCMB Kotasyonları SATIŞ (%) (4 Haftalık İşlem),İŞ GÜNÜ,27-08-2020,17-12-2026
+bie_pyintbnk,TP.PY.P02.4HI,(4HI) TCMB Kotasyonları SATIŞ (%) (4 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P02.8HI,(8HI) TCMB Kotasyonları SATIŞ (%) (8 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P02.GIL,(GIL) TCMB Kotasyonları SATIŞ (%) (Gün İçi Likidite İmkanı),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P02.KV,(KV) TCMB Kotasyonları SATIŞ (%) (Kırık Vade),İŞ GÜNÜ,22-01-1998,17-12-2026
+bie_pyintbnk,TP.PY.P02.LON,(LON) TCMB Kotasyonları SATIŞ (%) (Geç Likidite Penceresi),İŞ GÜNÜ,01-07-2002,17-12-2026
+bie_pyintbnk,TP.PY.P02.ON,(ON) TCMB Kotasyonları SATIŞ (%) (1 Gecelik İşlem),İŞ GÜNÜ,04-11-1996,17-12-2026
+bie_pyintbnk,TP.PY.P02.T1W,(T1W) TCMB Kotasyonları SATIŞ (%) (1 İş Günü Sonrası Valörlü 1 Haftalık İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P02.TKV,(TKV) TCMB Kotasyonları SATIŞ (%) (1 İş Günü Sonrası Valörlü Kırık Vade),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P02.TN,(TN) TCMB Kotasyonları SATIŞ (%) (1 İş Günü Sonrası Valörlü 1 Gecelik İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P03.1A,(1A) Çift Taraflı İşlem Hacmi (Bin TL) (1 Aylık İşlem),İŞ GÜNÜ,11-08-1999,24-08-2020
+bie_pyintbnk,TP.PY.P03.1H,(1H) Çift Taraflı İşlem Hacmi (Bin TL) (1 Haftalık İşlem),İŞ GÜNÜ,03-01-1990,17-10-2025
+bie_pyintbnk,TP.PY.P03.1HI,(1HI) Çift Taraflı İşlem Hacmi (Bin TL) (1 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,26-06-2006,17-12-2026
+bie_pyintbnk,TP.PY.P03.2A,(2A) Çift Taraflı İşlem Hacmi (Bin TL) (2 Aylık İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P03.2H,(2H) Çift Taraflı İşlem Hacmi (Bin TL) (2 Haftalık İşlem),İŞ GÜNÜ,02-01-1990,02-06-2025
+bie_pyintbnk,TP.PY.P03.2HI,(2HI) Çift Taraflı İşlem Hacmi (Bin TL) (2 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,20-05-1998,22-10-2024
+bie_pyintbnk,TP.PY.P03.3A,(3A) Çift Taraflı İşlem Hacmi (Bin TL) (3 Aylık İşlem),İŞ GÜNÜ,27-08-1998,14-07-2020
+bie_pyintbnk,TP.PY.P03.3H,(3H) Çift Taraflı İşlem Hacmi (Bin TL) (3 Haftalık İşlem),İŞ GÜNÜ,18-08-2020,08-07-2021
+bie_pyintbnk,TP.PY.P03.4H,(4H) Çift Taraflı İşlem Hacmi (Bin TL) (4 Haftalık İşlem),İŞ GÜNÜ,27-08-2020,19-11-2020
+bie_pyintbnk,TP.PY.P03.4HI,(4HI) Çift Taraflı İşlem Hacmi (Bin TL) (4 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,03-04-2002,17-12-2026
+bie_pyintbnk,TP.PY.P03.8HI,(8HI) Çift Taraflı İşlem Hacmi (Bin TL) (8 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,04-04-2025,07-04-2025
+bie_pyintbnk,TP.PY.P03.GIL,(GIL) Çift Taraflı İşlem Hacmi (Bin TL) (Gün İçi Likidite İmkanı),İŞ GÜNÜ,05-07-1999,17-12-2026
+bie_pyintbnk,TP.PY.P03.KV,(KV) Çift Taraflı İşlem Hacmi (Bin TL) (Kırık Vade),İŞ GÜNÜ,11-12-1991,12-09-2025
+bie_pyintbnk,TP.PY.P03.LON,(LON) Çift Taraflı İşlem Hacmi (Bin TL) (Geç Likidite Penceresi),İŞ GÜNÜ,24-10-2002,19-11-2020
+bie_pyintbnk,TP.PY.P03.ON,(ON) Çift Taraflı İşlem Hacmi (Bin TL) (1 Gecelik İşlem),İŞ GÜNÜ,02-01-1990,17-12-2026
+bie_pyintbnk,TP.PY.P03.T1W,(T1W) Çift Taraflı İşlem Hacmi (Bin TL) (1 İş Günü Sonrası Valörlü 1 Haftalık İşlem),İŞ GÜNÜ,02-01-1998,17-01-2001
+bie_pyintbnk,TP.PY.P03.TKV,(TKV) Çift Taraflı İşlem Hacmi (Bin TL) (1 İş Günü Sonrası Valörlü Kırık Vade),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P03.TN,(TN) Çift Taraflı İşlem Hacmi (Bin TL) (1 İş Günü Sonrası Valörlü 1 Gecelik İşlem),İŞ GÜNÜ,02-01-1998,04-05-2001
+bie_pyintbnk,TP.PY.P04.ONI,(ONI) Gecelik TL Depo Alım İhalesi - Gerçekleşen En Düşük Faiz (%),İŞ GÜNÜ,09-05-2024,17-12-2026
+bie_pyintbnk,TP.PY.P04.1A,(1A) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (1 Aylık İşlem),İŞ GÜNÜ,11-08-1999,24-08-2020
+bie_pyintbnk,TP.PY.P04.1H,(1H) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (1 Haftalık İşlem),İŞ GÜNÜ,03-01-1990,17-10-2025
+bie_pyintbnk,TP.PY.P04.1HI,(1HI) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (1 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,26-06-2006,17-12-2026
+bie_pyintbnk,TP.PY.P04.2A,(2A) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (2 Aylık İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P04.2H,(2H) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (2 Haftalık İşlem),İŞ GÜNÜ,02-01-1990,02-06-2025
+bie_pyintbnk,TP.PY.P04.2HI,(2HI) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (2 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,20-05-1998,22-10-2024
+bie_pyintbnk,TP.PY.P04.3A,(3A) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (3 Aylık İşlem),İŞ GÜNÜ,27-08-1998,14-07-2020
+bie_pyintbnk,TP.PY.P04.3H,(3H) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (3 Haftalık İşlem),İŞ GÜNÜ,18-08-2020,08-07-2021
+bie_pyintbnk,TP.PY.P04.4H,(4H) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (4 Haftalık İşlem),İŞ GÜNÜ,27-08-2020,19-11-2020
+bie_pyintbnk,TP.PY.P04.4HI,(4HI) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (4 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,03-04-2002,17-12-2026
+bie_pyintbnk,TP.PY.P04.8HI,(8HI) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (8 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,04-04-2025,07-04-2025
+bie_pyintbnk,TP.PY.P04.GIL,(GIL) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (Gün İçi Likidite İmkanı),İŞ GÜNÜ,05-07-1999,17-12-2026
+bie_pyintbnk,TP.PY.P04.KV,(KV) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (Kırık Vade),İŞ GÜNÜ,11-12-1991,12-09-2025
+bie_pyintbnk,TP.PY.P04.LON,(LON) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (Geç Likidite Penceresi),İŞ GÜNÜ,24-10-2002,19-11-2020
+bie_pyintbnk,TP.PY.P04.KVI,(KVI) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (Kırık Vade Depo Alım İhalesi),İŞ GÜNÜ,14-05-2024,04-12-2026
+bie_pyintbnk,TP.PY.P04.KV2,(KV2) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (İkinci Kırık Vade Depo Alım İhalesi),İŞ GÜNÜ,21-05-2024,26-03-2025
+bie_pyintbnk,TP.PY.P04.ON,(ON) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (1 Gecelik İşlem),İŞ GÜNÜ,02-01-1990,17-12-2026
+bie_pyintbnk,TP.PY.P04.T1W,(T1W) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (1 İş Günü Sonrası Valörlü 1 Haftalık İşlem),İŞ GÜNÜ,02-01-1998,17-01-2001
+bie_pyintbnk,TP.PY.P04.TKV,(TKV) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (1 İş Günü Sonrası Valörlü Kırık Vade),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P04.TN,(TN) Gerçekleşen En DÜŞÜK Basit Faiz Oranı (%) (1 İş Günü Sonrası Valörlü 1 Gecelik İşlem),İŞ GÜNÜ,02-01-1998,04-05-2001
+bie_pyintbnk,TP.PY.P05.ONI,(ONI) Gecelik TL Depo Alım İhalesi - Gerçekleşen En Yüksek Faiz (%),İŞ GÜNÜ,09-05-2024,17-12-2026
+bie_pyintbnk,TP.PY.P05.1A,(1A) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (1 Aylık İşlem),İŞ GÜNÜ,11-08-1999,24-08-2020
+bie_pyintbnk,TP.PY.P05.1H,(1H) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (1 Haftalık İşlem),İŞ GÜNÜ,03-01-1990,17-10-2025
+bie_pyintbnk,TP.PY.P05.1HI,(1HI) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (1 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,26-06-2006,17-12-2026
+bie_pyintbnk,TP.PY.P05.2A,(2A) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (2 Aylık İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P05.2H,(2H) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (2 Haftalık İşlem),İŞ GÜNÜ,02-01-1990,02-06-2025
+bie_pyintbnk,TP.PY.P05.2HI,(2HI) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (2 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,20-05-1998,22-10-2024
+bie_pyintbnk,TP.PY.P05.3A,(3A) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (3 Aylık İşlem),İŞ GÜNÜ,27-08-1998,14-07-2020
+bie_pyintbnk,TP.PY.P05.3H,(3H) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (3 Haftalık İşlem),İŞ GÜNÜ,18-08-2020,08-07-2021
+bie_pyintbnk,TP.PY.P05.4H,(4H) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (4 Haftalık İşlem),İŞ GÜNÜ,27-08-2020,19-11-2020
+bie_pyintbnk,TP.PY.P05.4HI,(4HI) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (4 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,03-04-2002,17-12-2026
+bie_pyintbnk,TP.PY.P05.8HI,(8HI) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (8 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,04-04-2025,07-04-2025
+bie_pyintbnk,TP.PY.P05.GIL,(GIL) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (Gün İçi Likidite İmkanı),İŞ GÜNÜ,05-07-1999,17-12-2026
+bie_pyintbnk,TP.PY.P05.KV,(KV) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (Kırık Vade),İŞ GÜNÜ,11-12-1991,12-09-2025
+bie_pyintbnk,TP.PY.P05.LON,(LON) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (Geç Likidite Penceresi),İŞ GÜNÜ,24-10-2002,19-11-2020
+bie_pyintbnk,TP.PY.P05.KVI,(KVI) Gerçekleşen En YÜKSEK Basit Faiz Oranı (%) (Kırık Vade Depo Alım İhalesi),İŞ GÜNÜ,14-05-2024,04-12-2026
+bie_pyintbnk,TP.PY.P05.KV2,(KV2) Gerçekleşen En YÜKSEK Basit Faiz Oranı (%) (İkinci Vade Depo Alım İhalesi),İŞ GÜNÜ,21-05-2024,26-03-2025
+bie_pyintbnk,TP.PY.P05.ON,(ON) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (1 Gecelik İşlem),İŞ GÜNÜ,02-01-1990,17-12-2026
+bie_pyintbnk,TP.PY.P05.T1W,(T1W) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (1 İş Günü Sonrası Valörlü 1 Haftalık İşlem),İŞ GÜNÜ,02-01-1998,17-01-2001
+bie_pyintbnk,TP.PY.P05.TKV,(TKV) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (1 İş Günü Sonrası Valörlü Kırık Vade),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P05.TN,(TN) Gerçekleşen En YUKSEK Basit Faiz Oranı (%) (1 İş Günü Sonrası Valörlü 1 Gecelik İşlem),İŞ GÜNÜ,02-01-1998,04-05-2001
+bie_pyintbnk,TP.PY.P06.ONI,(ONI) Gecelik TL Depo Alım İhalesi - Ağırlıklı Ortalama Faiz (%),İŞ GÜNÜ,09-05-2024,17-12-2026
+bie_pyintbnk,TP.PY.P06.1A,(1A) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (1 Aylık İşlem),İŞ GÜNÜ,11-08-1999,24-08-2020
+bie_pyintbnk,TP.PY.P06.1H,(1H) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (1 Haftalık İşlem),İŞ GÜNÜ,03-01-1990,17-10-2025
+bie_pyintbnk,TP.PY.P06.1HI,(1HI) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (1 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,26-06-2006,17-12-2026
+bie_pyintbnk,TP.PY.P06.2A,(2A) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (2 Aylık İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P06.2H,(2H) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (2 Haftalık İşlem),İŞ GÜNÜ,02-01-1990,02-06-2025
+bie_pyintbnk,TP.PY.P06.2HI,(2HI) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (2 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,20-05-1998,22-10-2024
+bie_pyintbnk,TP.PY.P06.3A,(3A) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (3 Aylık İşlem),İŞ GÜNÜ,27-08-1998,14-07-2020
+bie_pyintbnk,TP.PY.P06.3H,(3H) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (3 Haftalık İşlem),İŞ GÜNÜ,18-08-2020,08-07-2021
+bie_pyintbnk,TP.PY.P06.4H,(4H) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (4 Haftalık İşlem),İŞ GÜNÜ,27-08-2020,19-11-2020
+bie_pyintbnk,TP.PY.P06.4HI,(4HI) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (4 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,03-04-2002,17-12-2026
+bie_pyintbnk,TP.PY.P06.8HI,(8HI) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (8 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,04-04-2025,07-04-2025
+bie_pyintbnk,TP.PY.P06.GIL,(GIL) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (Gün İçi Likidite İmkanı),İŞ GÜNÜ,05-07-1999,17-12-2026
+bie_pyintbnk,TP.PY.P06.KV,(KV) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (Kırık Vade),İŞ GÜNÜ,11-12-1991,12-09-2025
+bie_pyintbnk,TP.PY.P06.LON,(LON) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (Geç Likidite Penceresi),İŞ GÜNÜ,24-10-2002,19-11-2020
+bie_pyintbnk,TP.PY.P06.KVI,(KVI) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (Kırık Vade Depo Alım İhalesi),İŞ GÜNÜ,14-05-2024,04-12-2026
+bie_pyintbnk,TP.PY.P06.KV2,(KV2) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (İkinci Vade Depo Alım İhalesi),İŞ GÜNÜ,21-05-2024,26-03-2025
+bie_pyintbnk,TP.PY.P06.ON,(ON) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (1 Gecelik İşlem),İŞ GÜNÜ,02-01-1990,17-12-2026
+bie_pyintbnk,TP.PY.P06.T1W,(T1W) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (1 İş Günü Sonrası Valörlü 1 Haftalık İşlem),İŞ GÜNÜ,02-01-1998,17-01-2001
+bie_pyintbnk,TP.PY.P06.TKV,(TKV) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (1 İş Günü Sonrası Valörlü Kırık Vade),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P06.TN,(TN) Gerçekleşen Basit Faiz Oranı AĞIRLIKLI ORTALAMA (%) (1 İş Günü Sonrası Valörlü 1 Gecelik İşlem),İŞ GÜNÜ,02-01-1998,04-05-2001
+bie_pyintbnk,TP.PY.P09.ONI,(ONI) Gecelik TL Depo Alım İhalesi - İhale Tutarı (Bin TL),İŞ GÜNÜ,09-05-2024,17-12-2026
+bie_pyintbnk,TP.PY.P09.1HI,(1HI) TCMB İşlemleri İhale İlan Tutarı (Bin TL) (1 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,26-12-2023,17-12-2026
+bie_pyintbnk,TP.PY.P09.2HI,(2HI) TCMB İşlemleri İhale İlan Tutarı (Bin TL) (2 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,22-12-2023,25-03-2025
+bie_pyintbnk,TP.PY.P09.4HI,(4HI) TCMB İşlemleri İhale İlan Tutarı (Bin TL) (4 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,24-01-2025,17-12-2026
+bie_pyintbnk,TP.PY.P09.8HI,(8HI) TCMB İşlemleri İhale İlan Tutarı (Bin TL) (8 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,27-03-2025,17-04-2025
+bie_pyintbnk,TP.PY.P09.KVI,(KVI) TCMB İşlemleri İhale İlan Tutarı (Bin TL) (Kırık Vade Depo Alım İhalesi),İŞ GÜNÜ,14-05-2024,04-12-2026
+bie_pyintbnk,TP.PY.P09.KV2,(KV2) TCMB İşlemleri İhale İlan Tutarı (Bin TL) (Kırık Vade Depo Alım İhalesi),İŞ GÜNÜ,21-05-2024,16-04-2026
+bie_pyintbnk,TP.PY.P07.ONI,(ONI) Gecelik TL Depo Alım İhalesi - Kabul Edilen Tutar (Bin TL),İŞ GÜNÜ,09-05-2024,17-12-2026
+bie_pyintbnk,TP.PY.P07.1A,(1A) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (1 Aylık İşlem),İŞ GÜNÜ,13-04-2001,24-10-2001
+bie_pyintbnk,TP.PY.P07.1H,(1H) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (1 Haftalık İşlem),İŞ GÜNÜ,05-06-1998,23-12-2005
+bie_pyintbnk,TP.PY.P07.1HI,(1HI) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (1 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,26-06-2006,17-12-2026
+bie_pyintbnk,TP.PY.P07.2A,(2A) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (2 Aylık İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P07.2H,(2H) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (2 Haftalık İşlem),İŞ GÜNÜ,08-05-1998,03-09-2001
+bie_pyintbnk,TP.PY.P07.2HI,(2HI) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (2 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,20-05-1998,22-10-2024
+bie_pyintbnk,TP.PY.P07.3A,(3A) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (3 Aylık İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P07.3H,(3H) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (3 Haftalık İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P07.4H,(4H) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (4 Haftalık İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P07.4HI,(4HI) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (4 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,03-04-2002,17-12-2026
+bie_pyintbnk,TP.PY.P07.8HI,(8HI) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (8 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,04-04-2025,07-04-2025
+bie_pyintbnk,TP.PY.P07.GIL,(GIL) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (Gün İçi Likidite İmkanı),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P07.KV,(KV) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (Kırık Vade),İŞ GÜNÜ,02-03-2001,02-03-2001
+bie_pyintbnk,TP.PY.P07.LON,(LON) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (Geç Likidite Penceresi),İŞ GÜNÜ,24-10-2002,28-10-2010
+bie_pyintbnk,TP.PY.P07.KVI,(KVI) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (Kırık Vade Depo Alım İhalesi),İŞ GÜNÜ,14-05-2024,04-12-2026
+bie_pyintbnk,TP.PY.P07.KV2,(KV2) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (Kırık Vade Depo Alım İhalesi),İŞ GÜNÜ,21-05-2024,26-03-2025
+bie_pyintbnk,TP.PY.P07.ON,(ON) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (1 Gecelik İşlem),İŞ GÜNÜ,02-01-1990,17-12-2026
+bie_pyintbnk,TP.PY.P07.T1W,(T1W) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (1 İş Günü Sonrası Valörlü 1 Haftalık İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P07.TKV,(TKV) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (1 İş Günü Sonrası Valörlü Kırık Vade),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P07.TN,(TN) TCMB İşlemleri ALIŞ Tutarı (Bin TL) (1 İş Günü Sonrası Valörlü 1 Gecelik İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P08.1A,(1A) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (1 Aylık İşlem),İŞ GÜNÜ,13-08-2020,24-08-2020
+bie_pyintbnk,TP.PY.P08.1H,(1H) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (1 Haftalık İşlem),İŞ GÜNÜ,06-12-1991,17-10-2025
+bie_pyintbnk,TP.PY.P08.1HI,(1HI) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (1 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P08.2A,(2A) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (2 Aylık İşlem),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P08.2H,(2H) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (2 Haftalık İşlem),İŞ GÜNÜ,15-02-1994,02-06-2025
+bie_pyintbnk,TP.PY.P08.2HI,(2HI) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (2 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P08.3A,(3A) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (3 Aylık İşlem),İŞ GÜNÜ,24-03-2020,14-07-2020
+bie_pyintbnk,TP.PY.P08.3H,(3H) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (3 Haftalık İşlem),İŞ GÜNÜ,18-08-2020,08-07-2021
+bie_pyintbnk,TP.PY.P08.4H,(4H) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (4 Haftalık İşlem),İŞ GÜNÜ,27-08-2020,19-11-2020
+bie_pyintbnk,TP.PY.P08.4HI,(4HI) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (4 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P08.8HI,(8HI) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (8 Haftalık Depo Alım İhalesi),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P08.GIL,(GIL) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (Gün İçi Likidite İmkanı),İŞ GÜNÜ,05-07-1999,17-12-2026
+bie_pyintbnk,TP.PY.P08.KV,(KV) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (Kırık Vade),İŞ GÜNÜ,06-02-1992,12-09-2025
+bie_pyintbnk,TP.PY.P08.LON,(LON) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (Geç Likidite Penceresi),İŞ GÜNÜ,20-11-2003,19-11-2020
+bie_pyintbnk,TP.PY.P08.ON,(ON) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (1 Gecelik İşlem),İŞ GÜNÜ,05-01-1990,17-12-2026
+bie_pyintbnk,TP.PY.P08.T1W,(T1W) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (1 İş Günü Sonrası Valörlü 1 Haftalık İşlem),İŞ GÜNÜ,02-01-1998,30-12-1999
+bie_pyintbnk,TP.PY.P08.TKV,(TKV) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (1 İş Günü Sonrası Valörlü Kırık Vade),İŞ GÜNÜ,NA,NA
+bie_pyintbnk,TP.PY.P08.TN,(TN) TCMB İşlemleri SATIŞ Tutarı (Bin TL) (1 İş Günü Sonrası Valörlü 1 Gecelik İşlem),İŞ GÜNÜ,02-01-1998,30-12-1999
+bie_pyintbnk,TP.PY.P10.ONI,(ONI) Gecelik TL Depo Alım İhalesi - Toplam Teklif Tutarı (Bin TL),İŞ GÜNÜ,09-05-2024,17-12-2026
+bie_pyintbnk,TP.PY.P10.1HI,(1HI) 1 Haftalık TL Depo Alım İhalesi - Toplam Teklif Tutarı (Bin TL),İŞ GÜNÜ,26-06-2006,17-12-2026
+bie_pyintbnk,TP.PY.P10.2HI,(2HI) 2 Haftalık TL Depo Alım İhalesi - Toplam Teklif Tutarı (Bin TL),İŞ GÜNÜ,20-05-1998,25-03-2025
+bie_pyintbnk,TP.PY.P10.4HI,(4HI) 4 Haftalık TL Depo Alım İhalesi - Toplam Teklif Tutarı (Bin TL),İŞ GÜNÜ,03-04-2002,17-12-2026
+bie_pyintbnk,TP.PY.P10.8HI,(8HI) 8 Haftalık TL Depo Alım İhalesi - Toplam Teklif Tutarı (Bin TL),İŞ GÜNÜ,04-04-2025,07-04-2025
+bie_pyintbnk,TP.PY.P10.KV2,(KV2) Kırık Vade-2 TL Depo Alım İhalesi - Toplam Teklif Tutarı (Bin TL),İŞ GÜNÜ,21-05-2024,16-04-2026
+bie_pyintbnk,TP.PY.P10.KVI,(KVI) Kırık Vade TL Depo Alım İhalesi - Toplam Teklif Tutarı (Bin TL),İŞ GÜNÜ,14-05-2024,04-12-2026
+bie_pyintbnk,TP.PY.P11.ONI,(ONI) Gecelik TL Depo Alım İhalesi - En Yüksek Teklif Faizi (%),İŞ GÜNÜ,09-05-2024,17-12-2026
+bie_pyintbnk,TP.PY.P11.1HI,(1HI) 1 Haftalık TL Depo Alım İhalesi - En Yüksek Teklif Faizi (%),İŞ GÜNÜ,26-06-2006,17-12-2026
+bie_pyintbnk,TP.PY.P11.2HI,(2HI) 2 Haftalık TL Depo Alım İhalesi - En Yüksek Teklif Faizi (%),İŞ GÜNÜ,20-05-1998,25-03-2025
+bie_pyintbnk,TP.PY.P11.4HI,(4HI) 4 Haftalık TL Depo Alım İhalesi - En Yüksek Teklif Faizi (%),İŞ GÜNÜ,03-04-2002,17-12-2026
+bie_pyintbnk,TP.PY.P11.8HI,(8HI) 8 Haftalık TL Depo Alım İhalesi - En Yüksek Teklif Faizi (%),İŞ GÜNÜ,04-04-2025,07-04-2025
+bie_pyintbnk,TP.PY.P11.KV2,(KV2) Kırık Vade-2 TL Depo Alım İhalesi - En Yüksek Teklif Faizi (%),İŞ GÜNÜ,21-05-2024,16-04-2026
+bie_pyintbnk,TP.PY.P11.KVI,(KVI) Kırık Vade TL Depo Alım İhalesi - En Yüksek Teklif Faizi (%),İŞ GÜNÜ,14-05-2024,04-12-2026
+bie_pyintbnk,TP.PY.P12.ONI,(ONI) Gecelik TL Depo Alım İhalesi - En Düşük Teklif Faizi (%),İŞ GÜNÜ,09-05-2024,17-12-2026
+bie_pyintbnk,TP.PY.P12.1HI,(1HI) 1 Haftalık TL Depo Alım İhalesi - En Düşük Teklif Faizi (%),İŞ GÜNÜ,26-06-2006,17-12-2026
+bie_pyintbnk,TP.PY.P12.2HI,(2HI) 2 Haftalık TL Depo Alım İhalesi - En Düşük Teklif Faizi (%),İŞ GÜNÜ,20-05-1998,25-03-2025
+bie_pyintbnk,TP.PY.P12.4HI,(4HI) 4 Haftalık TL Depo Alım İhalesi - En Düşük Teklif Faizi (%),İŞ GÜNÜ,03-04-2002,17-12-2026
+bie_pyintbnk,TP.PY.P12.8HI,(8HI) 8 Haftalık TL Depo Alım İhalesi - En Düşük Teklif Faizi (%),İŞ GÜNÜ,04-04-2025,07-04-2025
+bie_pyintbnk,TP.PY.P12.KV2,(KV2) Kırık Vade-2 TL Depo Alım İhalesi - En Düşük Teklif Faizi (%),İŞ GÜNÜ,21-05-2024,16-04-2026
+bie_pyintbnk,TP.PY.P12.KVI,(KVI) Kırık Vade TL Depo Alım İhalesi - En Düşük Teklif Faizi (%),İŞ GÜNÜ,14-05-2024,04-12-2026
+bie_pbtablo2,TP.PB.K01,1.KASA,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K02,2.EFEKTİF DEPOSU,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K03,3.YOLDAKİ PARALAR,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K04,4.SATIN ALINAN BANKA ÇEKLERİ,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K05,5.VADESİ GELMİŞ MENKUL DEĞERLER,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K06,6.KIYMETLİ MADENLER (YP),AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K07,7. MERKEZ BANKASI,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K08,7.1.Vadesiz Serbest Hesap,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K09,7.2.Vadeli Serbest ve Serbest Olmayan Hesap,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K07Y,7.3.Bloke Elektronik Para Fonları,AYLIK,01-10-2007,01-10-2026
+bie_pbtablo2,TP.PB.K10,8.BANKALAR,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K11,8.1.Yurt İçi,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K12,8.2.Yurt Dışı,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K13,9.PARA PİYASALARINDAN ALACAKLAR,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K14,10.KATILIM BANKALARI,AYLIK,01-01-1986,01-03-2024
+bie_pbtablo2,TP.PB.K15,11. MENKUL DEĞERLER (NET),AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K16,11.i. Bilgi için: Repoya Tabi Menkul Değerler,AYLIK,01-07-2002,01-10-2026
+bie_pbtablo2,TP.PB.K17,12.TERS REPO İŞLEMLERİNDEN ALACAKLAR,AYLIK,01-02-2002,01-10-2026
+bie_pbtablo2,TP.PB.K171,13.TÜREV FİNANSAL VARLIKLAR,AYLIK,01-10-2007,01-10-2026
+bie_pbtablo2,TP.PB.K18,14.KREDİLER,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K19,15.TASFİYE OLUNACAK ALACAKLAR (NET),AYLIK,01-01-1986,01-03-2024
+bie_pbtablo2,TP.PB.K20,15.1.Tahsil İmkanı Sınırlı ve Tahsili Şüpheli Krediler,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K21,15.2. (-)Beklenen Zarar Karşılıkları,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K22,16.KİRALAMA İŞLEMLERİNDEN ALACAKLAR (NET),AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K23,17.ZORUNLU KARŞILIKLAR,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K24,18.KREDİ VE DİĞER FAİZ GELİR TAHAKKUK VE REESKONTLARI,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K25,19.KANUNİ YEDEK AKÇE KARŞILIĞI DEVLET TAHVİLLERİ,AYLIK,01-01-1986,01-03-2024
+bie_pbtablo2,TP.PB.K26,"20.İŞTİRAKLER, BAĞLI VE BİRLİKTE KONTROL EDİLEN ORTAKLIKLAR (NET)",AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K29,21.SABİT DEĞERLER (NET),AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K30,22.ÖZEL MALİYET BEDELLERİ (NET),AYLIK,01-01-1986,01-03-2024
+bie_pbtablo2,TP.PB.K31,23.PEŞİN ÖDENMİŞ VERGİLER,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K311,24.ERTELENMİŞ VERGİ AKTİF HESABI,AYLIK,01-01-2004,01-10-2026
+bie_pbtablo2,TP.PB.K32,25.AYNİYAT MEVCUDU,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K33,"26.TAHSİLİ ŞÜPHELİ ÜCRET, KOMİSYON DİĞER ALACAKLAR",AYLIK,01-01-1986,01-03-2024
+bie_pbtablo2,TP.PB.K38,27.ELDEN ÇIKARILACAK KIYMETLER,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K34,28.AKTİFLERİMİZİN VADELİ SATIŞINDAN DOĞAN ALACAKLAR,AYLIK,01-12-2002,01-10-2026
+bie_pbtablo2,TP.PB.K39,29.DİĞER ALACAKLAR,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.K40,30.TOPLAM VARLIKLAR,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S01,31.TOPLAM MEVDUAT,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S02,31.1.Vadesiz Mevduat,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S03,31.2.Vadeli Mevduat,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S05,32.PARA PİYASALARINA BORÇLAR,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S06,33.MENKUL KIYMET ÖDÜNÇ PİYASASINA BORÇLAR,AYLIK,01-12-2002,01-10-2026
+bie_pbtablo2,TP.PB.S04,34.REPO İŞLEMLERİNDEN SAĞLANAN FONLAR,AYLIK,01-02-2002,01-10-2026
+bie_pbtablo2,TP.PB.S07,35.ALINAN KREDİLER,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S08,35.1. Merkez Bankası,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S09,35.2.Yurt İçi Bankalar,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S10,35.3.Yurt İçi Diğer Kuruluşlar,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S11,35.4.Yurt Dışı Bankalar,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S12,35.5.Yurt Dışı Fonlar ve Diğer Kuruluşlar,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S121,36.SERMAYE BENZERİ BORÇLAR,AYLIK,01-10-2007,01-10-2026
+bie_pbtablo2,TP.PB.S13,37.KARŞILIKLAR,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S131,38.TÜREV FİNANSAL YÜKÜMLÜLÜKLER,AYLIK,01-10-2007,01-10-2026
+bie_pbtablo2,TP.PB.S14,39.KİRALAMA İŞLEMLERİNDEN BORÇLAR (NET),AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S15,40.FAKTÖRİNG İŞLEMLERİNDEN BORÇLAR,AYLIK,01-12-2002,01-10-2026
+bie_pbtablo2,TP.PB.S16,41.FAİZ ve GİDER REESKONTLARI,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S18,42.İTHALAT VE TRANSFER EMİRLERİ,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S19,"43.ÖDENECEK VERGİ, RESİM, HARÇ ve PRİMLER",AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S20,44.İHRAÇ EDİLEN MENKUL DEĞERLER (NET),AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S21,45.BANKAMIZA TAHSİS EDİLEN FONLAR,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S22,46.ERTELENMİŞ VERGİLER,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S25,48.ÖDEME EMİRLERİ,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S27,47.DİĞER BORÇLAR,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S28,49.ÖZKAYNAKLAR,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S29,49.1.Ödenmiş Sermaye,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S30,49.1.1.Sermaye (Nominal),AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S31,49.1.2. (-)Sermaye Taahhütleri (Ödenmemiş Sermaye),AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S311,49.2.Ödenmiş Sermaye Enflasyon Düzeltme Farkı,AYLIK,01-07-2002,01-03-2024
+bie_pbtablo2,TP.PB.S32,49.3.Sermaye Yedekleri,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S39,49.4.Kar Yedekleri,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S40,49.5.Kar ve Zarar,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S41,49.6.Geçmiş Yıllar Karı ve Zararı,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo2,TP.PB.S42,50.TOPLAM YÜKÜMLÜLÜKLER,AYLIK,01-01-1986,01-10-2026

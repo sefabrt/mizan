@@ -1,0 +1,143 @@
+Toplam veri grubu: 711
+Sutunlar: group_code, name_tr, name_en, freq_hint, start_date, end_date, search_blob, blob
+
+=== 01_POLITIKA_FAIZ_AOFM (toplam 8 eslesme) ===
+  bie_apifon | TCMB Net Fonlaması ve TCMB Ağırlıklı Ortalama Fonlama Maliyeti | İŞ GÜNÜ | 03-01-2011 -> 17-12-2026
+  bie_bispolfaiz | Merkez Bankaları Politika Faiz Oranı | AYLIK | 01-01-1945 -> 01-11-2026
+  bie_bisttlref | Türk Lirası Gecelik Referans Faiz Oranı (BIST-TLREF) | İŞ GÜNÜ | 28-12-2018 -> 16-12-2026
+  bie_onrepof | Bankalararası Gecelik Repo Faizleri (Arşiv) | İŞ GÜNÜ | 07-01-2011 -> 08-02-2019
+  bie_onrepofbap | Borsa İstanbul Gecelik Repo Faiz Oranları | İŞ GÜNÜ | 27-12-2018 -> 16-12-2026
+  bie_pyintbnk | Bankalararası Para Piyasası İşlem Özetleri | İŞ GÜNÜ | 02-01-1990 -> 17-12-2026
+  bie_pyrepo | Açık Piyasa Repo ve Ters Repo İşlemleri | AYLIK | 01-03-1987 -> 01-11-2026
+  bie_rtrnr | Repo ve Ters Repo İşlemleri | İŞ GÜNÜ | 05-10-1999 -> 11-12-2026
+
+=== 02_MEVDUAT_FAIZI (toplam 7 eslesme) ===
+  bie_apifon | TCMB Net Fonlaması ve TCMB Ağırlıklı Ortalama Fonlama Maliyeti | İŞ GÜNÜ | 03-01-2011 -> 17-12-2026
+  bie_fadth | Bankalarca Uygulanabilecek Azami Faiz Oranları, Yabancı Para Mevduat (Arşiv) | AYLIK | 01-03-1990 -> 01-05-2014
+  bie_fafaiz | Bankalarca Uygulanabilecek Azami Faiz Oranları, TL Mevduat  (Arşiv) | AYLIK | 01-04-1984 -> 01-05-2014
+  bie_mt100h | Mevduat Faiz Oranları (Akım) | HAFTALIK(CUMA) | 04-01-2002 -> 11-12-2026
+  bie_mt210ags | Mevduat Faiz Oranları (Stok) | AYLIK | 01-06-2000 -> 01-10-2026
+  bie_mt210ak | Kamu Bankalarınca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları | AYLIK | 01-12-2000 -> 01-10-2026
+  bie_mt210as | Bankalarca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları | AYLIK | 01-12-2011 -> 01-10-2026
+
+=== 03_TUFE_CEKIRDEK (toplam 21 eslesme) ===
+  bie_bekodtufe | Piyasa Katılımcıları Anketi Tüketici Enflasyonu Beklentilerinin Olasılık Dağılımları (Arşiv) | AYLIK | 01-06-2013 -> 01-11-2023
+  bie_bekodtufeyeni | Tüketici Enflasyonu Beklentilerinin Olasılık Dağılımları | AYLIK | 01-01-2022 -> 01-12-2026
+  bie_feoktg | Özel Kapsamlı TÜFE Göstergeleri (2003=100) (Arşiv) | AYLIK | 01-01-2003 -> 01-12-2025
+  bie_fgtukfiy2 | Fiyat Endeksi (Tüketici) (1987=100) (Arşiv) | AYLIK | 01-01-1987 -> 01-12-2004
+  bie_fgtukfiy3 | Fiyat Endeksi (Tüketici) (1994=100) (Arşiv) | AYLIK | 01-01-1994 -> 01-12-2004
+  bie_imfcpind | IMF - Tüketici Fiyat Endeksi (2010=100) | AYLIK | 01-01-2010 -> 01-11-2026
+  bie_itouge2023 | İstanbul Tüketici Fiyat Endeksi | AYLIK | 01-01-2024 -> 01-11-2026
+  bie_oktug2025 | Özel Kapsamlı TÜFE Göstergeleri (2025=100) | AYLIK | 01-01-2005 -> 01-11-2026
+  bie_rktufey | Reel Efektif Döviz Kuru - TÜFE Bazlı | AYLIK | 01-01-1994 -> 01-11-2026
+  bie_toktg | Fiyat Endeksi-Özel Kapsamlı TÜFE Göstergeleri (2003=100) (Arşiv) | AYLIK | 01-01-2003 -> 01-12-2016
+  bie_tufe1 | Fiyat Endeksi (Üretici Fiyatları) (2003=100) (Arşiv) | AYLIK | 01-01-2003 -> 01-12-2013
+  bie_tufe1yi | Yurt İçi Üretici Fiyat Endeksi | AYLIK | 01-01-1982 -> 01-11-2026
+  bie_tukfiy1 | Fiyat Endeksi (Tüketici) (1978-1979=100) (Arşiv) | AYLIK | 01-01-1982 -> 01-12-2004
+  bie_tukfiy2003 | Tüketici Fiyat Endeksi (Genel) (2003=100) | AYLIK | 01-01-2003 -> 01-11-2026
+  bie_tukfiy2025 | Tüketici Fiyat Endeksi (2025=100) | AYLIK | 01-01-2005 -> 01-11-2026
+  bie_tukfiy4 | Tüketici Fiyat Endeksi (2003=100) (Arşiv) (Arşiv) | AYLIK | 01-01-2003 -> 01-01-2026
+  bie_tukfiyagrlk | Tüketici Fiyat Endeksi - Ana Grup Ağırlıkları (2025=100) | YILLIK | 01-01-2016 -> 01-01-2026
+  bie_tukfiyarnd | Tüketici Fiyat Endeksi - Mevsim Etkisinden Arındırılmış (2025=100) | AYLIK | 01-01-2005 -> 01-11-2026
+  bie_tuksehir | Fiyat Endeksi (Tüketici) (Bölge ve İllere Göre) (1994=100) (Arşiv) | AYLIK | 01-01-1995 -> 01-12-2004
+  bie_tuksehir2 | Fiyat Endeksi (Tüketici) (İstatistiki Bölgelere Göre) (2003=100) (Arşiv) | AYLIK | 01-01-2003 -> 01-01-2023
+  ... (1 grup daha var)
+
+=== 04_BEKLENTI_ANKETI (toplam 5 eslesme) ===
+  bie_bekodtufe | Piyasa Katılımcıları Anketi Tüketici Enflasyonu Beklentilerinin Olasılık Dağılımları (Arşiv) | AYLIK | 01-06-2013 -> 01-11-2023
+  bie_enfbek | Sektörel Enflasyon Beklentileri | AYLIK | 01-01-2015 -> 01-11-2026
+  bie_hanebekdag | Hanehalkı Enflasyon Beklentilerinin Dağılımları | AYLIK | 01-01-2026 -> 01-11-2026
+  bie_senfbek | Sektörel Enflasyon Beklentileri (Arşiv) | AYLIK | 01-01-2015 -> 01-01-2026
+  bie_urbeka | Piyasa Katılımcıları Anketi Tanımsal İstatistikleri (15/8/2001 - 31/12/2012 Tarihleri Arası 15 Günlük Veriler (Arşiv) | AYDA İKİ KEZ | 15-08-2001 -> 31-12-2012
+
+=== 05_KREDI_VE_PARASAL (toplam 33 eslesme) ===
+  bie_biskredigsyih | Finans Dışı Özel Sektörün Toplam Kredi Kullanımı (Kredi/GSYH Oranı) | ÜÇ AYLIK | 01-10-1947 -> 01-04-2026
+  bie_bistopkredi | Finans Dışı Sektörün Toplam Kredi Kullanımı | ÜÇ AYLIK | 01-10-1947 -> 01-04-2026
+  bie_brutdbalacaklitp | Brüt Dış Borç - Tüm Sektörler - Alacaklı Dağılımı | ÜÇ AYLIK | 01-10-1989 -> 01-07-2026
+  bie_brutdbalckamu | Brüt Dış Borç - Kamu Sektörü - Alacaklı Dağılımı | ÜÇ AYLIK | 01-10-1989 -> 01-07-2026
+  bie_brutdbalcozel | Brüt Dış Borç - Özel Sektör - Alacaklı Dağılımı | ÜÇ AYLIK | 01-10-1989 -> 01-07-2026
+  bie_brutdbalctcmb | Brüt Dış Borç - TCMB - Alacaklı Dağılımı | ÜÇ AYLIK | 01-10-1989 -> 01-07-2026
+  bie_finkre | Finansman Şirketleri Kredi Hacmi (Arşiv) | HAFTALIK(CUMA) | 26-12-2003 -> 18-01-2013
+  bie_kbtukkre | Katılım Bankaları Tüketici Kredileri (Orijinal Vadeye Göre) (TL+YP) (Arşiv) | HAFTALIK(CUMA) | 03-03-2006 -> 18-01-2013
+  bie_kkhartut | Banka Kartı ve Kredi Kartı Harcama Tutarı (Akım) | HAFTALIK(CUMA) | 07-03-2014 -> 11-12-2026
+  bie_kkislade | Banka Kartı ve Kredi Kartı İşlem Adedi (Akım) | HAFTALIK(CUMA) | 07-03-2014 -> 11-12-2026
+  bie_kmkart | Mevduat Bankaları Tüketici Kredileri, Taksitli Ticari Krediler ve Kredi Kartları (Arşiv) | HAFTALIK(CUMA) | 02-06-2000 -> 18-01-2013
+  bie_kmkhac | Bankacılık Sektörü Kredi Hacmi,Katılım Bankaları Hariç (Arşiv) | HAFTALIK(CUMA) | 05-07-1996 -> 18-01-2013
+  bie_kmyikrhc | Bankacılık Sektörü,Yurt İçi Kredi Hacmi (Arşiv) | AYLIK | 01-01-1986 -> 01-10-2021
+  bie_kvadealacakli | Alacaklıya Göre Dağılım | ÜÇ AYLIK | 01-01-2002 -> 01-07-2026
+  bie_kybtkov | Kalkınma ve Yatırım Bankaları Tüketici Kredileri (Orijinal Vadeye Göre) (TL+YP) (Arşiv) | HAFTALIK(CUMA) | 15-01-2010 -> 18-01-2013
+  bie_kybtkttk | Kalkınma ve Yatırım Bankaları Tüketici Kredileri ve Taksitli Ticari Krediler (Arşiv) | HAFTALIK(CUMA) | 15-01-2010 -> 18-01-2013
+  bie_oskvag | Kısa Vadeli Krediler - Alacaklıya Göre (Arşiv) | AYLIK | 01-01-2010 -> 01-12-2025
+  bie_osuvag | Uzun Vadeli Krediler - Alacaklıya Göre (Arşiv) | AYLIK | 01-01-2002 -> 01-12-2025
+  bie_pfvpbi08 | Bankacılık Sektörü,Yurt Dışı Kredi Hacmi (Arşiv) | AYLIK | 01-01-2012 -> 01-10-2021
+  bie_rkdrk | Reeskont Kredilerinin Döviz Rezervlerine Katkısı | AYLIK | 01-01-2009 -> 01-11-2026
+  ... (13 grup daha var)
+
+=== 06_MEVDUAT_KKM_DTH (toplam 8 eslesme) ===
+  bie_dovefdep | Döviz ve Efektif Piyasaları Karşılaşan Döviz Depo Piyasası İşlemleri (İşlem tarihi itibariyle) (Arşiv) | İŞ GÜNÜ | 17-02-1993 -> 11-12-2012
+  bie_fadth | Bankalarca Uygulanabilecek Azami Faiz Oranları, Yabancı Para Mevduat (Arşiv) | AYLIK | 01-03-1990 -> 01-05-2014
+  bie_fafaiz | Bankalarca Uygulanabilecek Azami Faiz Oranları, TL Mevduat  (Arşiv) | AYLIK | 01-04-1984 -> 01-05-2014
+  bie_hpbitablo4 | Bankacılık Sektörü Yabancı Para Mevduatı (Yurt İçi Şubeler) | HAFTALIK(CUMA) | 28-06-2024 -> 11-12-2026
+  bie_hpbitablo5 | Yabancı Para Mevduatta Haftalık Değişim ve Parite Etkisi (Yurt İçi Şubeler) | HAFTALIK(CUMA) | 28-02-2014 -> 11-12-2026
+  bie_kkm | Kur Korumalı Mevduat ve Katılma Hesapları (Stok) | AYLIK | 01-12-2021 -> 01-07-2026
+  bie_mvbdp | Mevduat Bankalar ve Katılım Bankaları Nezdindeki Yurt İçi Yerleşiklere Ait Döviz Mevduat Hesaplarının Döviz Kompozisyonu  (Arşiv) | HAFTALIK(CUMA) | 12-09-2003 -> 18-01-2013
+  bie_ypmevd | Yabancı Para Mevduatları - Bankacılık Sektörü (Arşiv) | HAFTALIK(CUMA) | 14-12-2012 -> 31-01-2025
+
+=== 07_REEL_EFEKTIF_KUR (toplam 7 eslesme) ===
+  bie_redkurigm | Reel Efektif Döviz Kuru-Birim İş Gücü Maliyeti Bazlı | YILLIK | 01-01-2003 -> 01-01-2025
+  bie_refkure | Kurlar-Reel Efektif Döviz Kuru Endeksleri (1995=100) (Arşiv) | AYLIK | 01-01-1980 -> 01-05-2010
+  bie_rkbigm | Kurlar- (Eski) Reel Efektif Döviz Kuru-Birim İş Gücü Maliyeti Bazlı (2003=100) (Arşiv) | ÜÇ AYLIK | 01-01-2003 -> 01-01-2012
+  bie_rkbigmy | Kurlar-Reel Efektif Döviz Kuru-Gelişmiş Ülkeler Birim İş Gücü Maliyeti Bazlı (2003=100) (Arşiv) | ÜÇ AYLIK | 01-01-2003 -> 01-04-2017
+  bie_rktufey | Reel Efektif Döviz Kuru - TÜFE Bazlı | AYLIK | 01-01-1994 -> 01-11-2026
+  bie_rkufey | Reel Efektif Döviz Kuru - Yİ - ÜFE Bazlı | AYLIK | 01-01-1994 -> 01-11-2026
+  bie_ulgrkur | Kurlar-Ülke Gruplarına Göre Reel Efektif Döviz Kuru-TÜFE Bazlı (2003=100) (Arşiv) | AYLIK | 01-01-2003 -> 01-02-2015
+
+=== 08_CARI_DENGE_ODEME (toplam 8 eslesme) ===
+  bie_hariccariacik | Cari İşlemler Hesabı, Parasal Olmayan Altın ve Enerji Dış Ticareti | AYLIK | 01-01-1996 -> 01-10-2026
+  bie_imfca | IMF - Cari İşlemler Dengesi Net (ABD doları) | ÜÇ AYLIK | 01-01-2010 -> 01-07-2026
+  bie_odana6 | Ödemeler Dengesi-Analitik Sunum | AYLIK | 01-12-1975 -> 01-10-2026
+  bie_odayr5 | Ödemeler Dengesi Ayrıntılı Sunum (5.El Kitabı) (Arşiv) | AYLIK | 01-12-1984 -> 01-02-2015
+  bie_odeayrsunum6 | Ödemeler Dengesi-Ayrıntılı Sunum | AYLIK | 30-11-1984 -> 01-10-2026
+  bie_odeayrsunumarsv | Ödemeler Dengesi Ayrıntılı Sunum (6. El Kitabı) (Arşiv) | AYLIK | 01-12-1984 -> 01-06-2021
+  bie_odod3 | Ödemeler Dengesi Ayrıntılı Sunum (Arşiv) | AYLIK | 01-12-1984 -> 01-08-2014
+  bie_odoz3 | Ödemeler Dengesi Analitik Sunum (5.El Kitabı) (Arşiv) | AYLIK | 01-12-1984 -> 01-02-2015
+
+=== 09_KKO_VE_RKGE (toplam 9 eslesme) ===
+  bie_iskko | Kapasite Kullanım Oranı-İmalat Sanayi (Ağırlıklı-NACE REV.1.1) (Arşiv) | AYLIK | 01-01-2007 -> 01-12-2010
+  bie_kko2 | İmalat Sanayi Kapasite Kullanım Oranı | AYLIK | 01-01-2007 -> 01-11-2026
+  bie_kkoisma | İmalat Sanayi Kapasite Kullanım Oranı - Mevsimsellikten Arındırılmış | AYLIK | 01-01-2007 -> 01-11-2026
+  bie_mbrkge | Güven Endeksi-Reel Kesim (MBRKGE) (Arşiv) | AYLIK | 01-12-1987 -> 01-12-2006
+  bie_mbrkgey | Güven Endeksi-Reel Kesim (MBRKGE) Ağırlıklı-NACE REV.1.1 (Arşiv) | AYLIK | 01-01-2007 -> 01-12-2010
+  bie_rkgema | Reel Kesim Güven Endeksi Mevsimsellikten Arındırılmış | AYLIK | 01-01-2007 -> 01-11-2026
+  bie_rkgey2 | Reel Kesim Güven Endeksi | AYLIK | 01-01-2007 -> 01-11-2026
+  bie_urimkap | Kapasite Kullanım Oranı-İmalat Sanayi-Üretim Değeri Ağırlıklı ISIC REV.3 (Arşiv) | AYLIK | 01-02-1991 -> 01-12-2009
+  bie_ururet2 | KKO İmalat Sanayi-Üretim Değeri Ağırlıklı ISIC REV.3  1987 _ 2004 (Arşiv) | ÜÇ AYLIK | 01-01-1987 -> 01-10-2004
+
+=== 10_KART_HARCAMALARI (toplam 3 eslesme) ===
+  bie_kkhartut | Banka Kartı ve Kredi Kartı Harcama Tutarı (Akım) | HAFTALIK(CUMA) | 07-03-2014 -> 11-12-2026
+  bie_kkislade | Banka Kartı ve Kredi Kartı İşlem Adedi (Akım) | HAFTALIK(CUMA) | 07-03-2014 -> 11-12-2026
+  bie_kmkart | Mevduat Bankaları Tüketici Kredileri, Taksitli Ticari Krediler ve Kredi Kartları (Arşiv) | HAFTALIK(CUMA) | 02-06-2000 -> 18-01-2013
+
+=== 11_GSYH_BUYUME (toplam 31 eslesme) ===
+  bie_biskredigsyih | Finans Dışı Özel Sektörün Toplam Kredi Kullanımı (Kredi/GSYH Oranı) | ÜÇ AYLIK | 01-10-1947 -> 01-04-2026
+  bie_bistopvgdp | Merkez Bankaları Toplam Varlıkları / GSYİH | ÜÇ AYLIK | 01-10-1947 -> 01-07-2026
+  bie_gelirmea | Gayrisafi Yurt İçi Hasıla - Gelir Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla | ÜÇ AYLIK | 01-01-1995 -> 01-07-2026
+  bie_gsyhcrarnd | Gayrisafi Yurt İçi Hasıla - Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla | ÜÇ AYLIK | 01-01-1995 -> 01-07-2026
+  bie_gsyhendex | Gayrisafi Yurt İçi Hasıla - Harcama Yöntemiyle, Zincirlenmiş Endeks (2009=100) | ÜÇ AYLIK | 01-01-1995 -> 01-07-2026
+  bie_gsyhgelrcar | Gayrisafi Yurt İçi Hasıla - Gelir Yöntemiyle, Cari Fiyatlarla | ÜÇ AYLIK | 01-01-1995 -> 01-07-2026
+  bie_gsyhhrccar | Gayrisafi Yurt İçi Hasıla - Harcama Yöntemiyle, Cari Fiyatlarla | ÜÇ AYLIK | 01-01-1995 -> 01-07-2026
+  bie_gsyhhrczinc | Gayrisafi Yurt İçi Hasıla - Harcama Yöntemiyle, Zincirlenmiş Hacim | ÜÇ AYLIK | 01-01-1995 -> 01-07-2026
+  bie_gsyhmevset | Gayrisafi Yurt İçi Hasıla - Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi (2009=100) | ÜÇ AYLIK | 01-01-1995 -> 01-07-2026
+  bie_gsyhnihayil | Gayrisafi Yurt İçi Hasıla - Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Zincirlenmiş Hacim Endeksi (2009=100) | YILLIK | 01-01-2009 -> 01-01-2025
+  bie_gsyhnihayilcr | Gayrisafi Yurt İçi Hasıla - Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Cari Fiyatlarla | YILLIK | 01-01-2009 -> 01-01-2025
+  bie_gsyhuretcar | Gayrisafi Yurt İçi Hasıla - Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Cari Fiyatlarla | ÜÇ AYLIK | 01-01-1995 -> 01-07-2026
+  bie_gsyhuretzinc | Gayrisafi Yurt İçi Hasıla - Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Zincirlenmiş Hacim | ÜÇ AYLIK | 01-01-1995 -> 01-07-2026
+  bie_gsyzhend | Gayrisafi Yurt İçi Hasıla - Harcama Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi (2009=100) | ÜÇ AYLIK | 01-01-1995 -> 01-07-2026
+  bie_gsyzhtaken | Gayrisafi Yurt İçi Hasıla - Harcama Yöntemiyle, Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi (2009=100) | ÜÇ AYLIK | 01-01-1995 -> 01-07-2026
+  bie_imfgdpn | IMF - GSYH, Nominal (Ulusal Para Birimi) | ÜÇ AYLIK | 01-01-2010 -> 01-07-2026
+  bie_imfgdpr | IMF - GSYH, Reel (Ulusal Para Birimi) | ÜÇ AYLIK | 01-01-2010 -> 01-07-2026
+  bie_imfgdpusdn | IMF - GSYH, Nominal (Milyar ABD doları) | YILLIK | 01-01-2010 -> 01-01-2025
+  bie_imfgdpusdpc | IMF - GSYH, Nominal, Kişi Başı (ABD doları) | YILLIK | 01-01-2010 -> 01-01-2025
+  bie_nihaitukh | Gayrisafi Yurt İçi Hasıla - Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Dayanıklılık Türüne Göre, Cari Fiyatlarla | ÜÇ AYLIK | 01-01-2009 -> 01-07-2026
+  ... (11 grup daha var)
+

@@ -1,0 +1,21 @@
+# Gizli anahtarlar ve yerel R ayarlari (GitHub'a ASLA gitmez)
+.Renviron
+.Renviron.*
+.env
+.env.*
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Yerel ham onbellek ve denetim dosyalari
+data/raw/
+pipeline/fetch_audit.txt
+
+# Node / Next.js derleme ciktilari
+web/node_modules/
+web/.next/
+web/out/
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,456 @@
+{
+  "as_of_date": "2026-12-17",
+  "built_at": "2026-12-17T19:46:06+0300",
+  "live_snapshot": {
+    "wafc": {
+      "date": "2026-12-17",
+      "value": 39
+    },
+    "corridor_bid": {
+      "date": "2026-12-17",
+      "value": 34.5
+    },
+    "corridor_ask": {
+      "date": "2026-12-17",
+      "value": 39
+    },
+    "tlref": {
+      "date": "2026-12-16",
+      "value": 38.99
+    },
+    "deposit_try_3m": {
+      "date": "2026-12-11",
+      "value": 44.04
+    },
+    "deposit_try_total": {
+      "date": "2026-12-11",
+      "value": 43.61
+    },
+    "usdtry": {
+      "date": "2026-12-01",
+      "value": 51.21
+    }
+  },
+  "headline_kpis": [
+    {
+      "id": "policy_rate_vs_cpi",
+      "latest_date": "2026-11-01",
+      "kpis": [
+        {
+          "key": "policy_rate",
+          "label": {
+            "tr": "Politika Faizi",
+            "en": "Policy Rate"
+          },
+          "value": 36,
+          "unit": "%",
+          "date": "2026-11-01",
+          "delta": 0,
+          "delta_unit": "pp"
+        },
+        {
+          "key": "wafc",
+          "label": {
+            "tr": "AOFM (Aylık Ort.)",
+            "en": "WAFC (Monthly Avg.)"
+          },
+          "value": 36.23,
+          "unit": "%",
+          "date": "2026-11-01",
+          "delta": -0.53,
+          "delta_unit": "pp"
+        },
+        {
+          "key": "cpi_yoy",
+          "label": {
+            "tr": "Yıllık TÜFE",
+            "en": "Annual CPI"
+          },
+          "value": 30.08,
+          "unit": "%",
+          "date": "2026-11-01",
+          "delta": 0.31,
+          "delta_unit": "pp"
+        }
+      ]
+    },
+    {
+      "id": "real_rates_spread",
+      "latest_date": "2026-11-01",
+      "kpis": [
+        {
+          "key": "real_policy_ex_ante",
+          "label": {
+            "tr": "Ex-Ante Reel Faiz",
+            "en": "Ex-Ante Real Rate"
+          },
+          "value": 9.64,
+          "unit": "%",
+          "date": "2026-11-01",
+          "delta": -0.13,
+          "delta_unit": "pp"
+        },
+        {
+          "key": "real_policy_ex_post",
+          "label": {
+            "tr": "Ex-Post Reel Faiz",
+            "en": "Ex-Post Real Rate"
+          },
+          "value": 4.55,
+          "unit": "%",
+          "date": "2026-11-01",
+          "delta": -0.25,
+          "delta_unit": "pp"
+        },
+        {
+          "key": "real_deposit_ex_ante",
+          "label": {
+            "tr": "Reel Mevduat (≤3A)",
+            "en": "Real Deposit (≤3M)"
+          },
+          "value": 14.7,
+          "unit": "%",
+          "date": "2026-11-01",
+          "delta": -0.84,
+          "delta_unit": "pp"
+        }
+      ]
+    },
+    {
+      "id": "cpi_yoy_vs_sa_mom",
+      "latest_date": "2026-11-01",
+      "kpis": [
+        {
+          "key": "cpi_yoy",
+          "label": {
+            "tr": "Yıllık TÜFE",
+            "en": "Headline YoY"
+          },
+          "value": 30.08,
+          "unit": "%",
+          "date": "2026-11-01",
+          "delta": 0.31,
+          "delta_unit": "pp"
+        },
+        {
+          "key": "cpi_sa_mom",
+          "label": {
+            "tr": "Aylık TÜFE (MA)",
+            "en": "CPI MoM (SA)"
+          },
+          "value": 1.71,
+          "unit": "%",
+          "date": "2026-11-01",
+          "delta": -0.46,
+          "delta_unit": "pp"
+        },
+        {
+          "key": "cpi_sa_3m_ann",
+          "label": {
+            "tr": "3A Yıllıkland. İvme",
+            "en": "3M Ann. Trend"
+          },
+          "value": 24.45,
+          "unit": "%",
+          "date": "2026-11-01",
+          "delta": -2.52,
+          "delta_unit": "pp"
+        }
+      ]
+    },
+    {
+      "id": "goods_vs_services_inflation",
+      "latest_date": "2026-11-01",
+      "kpis": [
+        {
+          "key": "services_yoy",
+          "label": {
+            "tr": "Hizmet (YoY)",
+            "en": "Services (YoY)"
+          },
+          "value": 36.21,
+          "unit": "%",
+          "date": "2026-11-01",
+          "delta": -0.35,
+          "delta_unit": "pp"
+        },
+        {
+          "key": "goods_yoy",
+          "label": {
+            "tr": "Mallar (YoY)",
+            "en": "Goods (YoY)"
+          },
+          "value": 26.27,
+          "unit": "%",
+          "date": "2026-11-01",
+          "delta": 0.62,
+          "delta_unit": "pp"
+        },
+        {
+          "key": "spread_svc_goods",
+          "label": {
+            "tr": "Hizmet − Mal",
+            "en": "Services − Goods"
+          },
+          "value": 9.94,
+          "unit": "pp",
+          "date": "2026-11-01",
+          "delta": -0.98,
+          "delta_unit": "pp"
+        }
+      ]
+    },
+    {
+      "id": "credit_growth",
+      "latest_date": "2026-10-01",
+      "kpis": [
+        {
+          "key": "total_real_yoy",
+          "label": {
+            "tr": "Reel Kredi (YoY)",
+            "en": "Real Credit (YoY)"
+          },
+          "value": 3.8,
+          "unit": "%",
+          "date": "2026-10-01",
+          "delta": -0.72,
+          "delta_unit": "pp"
+        },
+        {
+          "key": "total_13w_ann",
+          "label": {
+            "tr": "13H Nominal İvme",
+            "en": "13W Nom. Momentum"
+          },
+          "value": 24.73,
+          "unit": "%",
+          "date": "2026-12-11",
+          "delta": -0.63,
+          "delta_unit": "pp"
+        },
+        {
+          "key": "cons_13w_ann",
+          "label": {
+            "tr": "Tüketici (13H)",
+            "en": "Consumer (13W)"
+          },
+          "value": 17.95,
+          "unit": "%",
+          "date": "2026-12-11",
+          "delta": -2.36,
+          "delta_unit": "pp"
+        }
+      ]
+    },
+    {
+      "id": "dollarization_composition",
+      "latest_date": "2026-10-01",
+      "kpis": [
+        {
+          "key": "fx_share_total",
+          "label": {
+            "tr": "Toplam DTH Payı",
+            "en": "Total FX Share"
+          },
+          "value": 28.5,
+          "unit": "%",
+          "date": "2026-10-01",
+          "delta": 0.02,
+          "delta_unit": "pp"
+        },
+        {
+          "key": "fx_share_hh",
+          "label": {
+            "tr": "Gerçek Kişi DTH",
+            "en": "Household FX"
+          },
+          "value": 22.68,
+          "unit": "%",
+          "date": "2026-10-01",
+          "delta": -0.02,
+          "delta_unit": "pp"
+        },
+        {
+          "key": "flow_total_4w",
+          "label": {
+            "tr": "4H DTH Akımı",
+            "en": "4W FX Flow"
+          },
+          "value": 238.21,
+          "unit": "M$",
+          "date": "2026-12-11",
+          "delta": -4760.38,
+          "delta_unit": "M$"
+        }
+      ]
+    },
+    {
+      "id": "reer_zscore",
+      "latest_date": "2026-11-01",
+      "kpis": [
+        {
+          "key": "reer_cpi",
+          "label": {
+            "tr": "TÜFE REER (2025=100)",
+            "en": "CPI REER (2025=100)"
+          },
+          "value": 107.34,
+          "unit": "idx",
+          "date": "2026-11-01",
+          "delta": -0.33,
+          "delta_unit": "puan"
+        },
+        {
+          "key": "z_cpi",
+          "label": {
+            "tr": "TÜFE Z-Skoru",
+            "en": "CPI Z-Score"
+          },
+          "value": -0.77,
+          "unit": "σ",
+          "date": "2026-11-01",
+          "delta": -0.01,
+          "delta_unit": "σ"
+        },
+        {
+          "key": "reer_ppi",
+          "label": {
+            "tr": "ÜFE REER (2025=100)",
+            "en": "PPI REER (2025=100)"
+          },
+          "value": 101.42,
+          "unit": "idx",
+          "date": "2026-11-01",
+          "delta": 0.03,
+          "delta_unit": "puan"
+        }
+      ]
+    },
+    {
+      "id": "core_current_account_12m",
+      "latest_date": "2026-10-01",
+      "kpis": [
+        {
+          "key": "ca_total_12m",
+          "label": {
+            "tr": "Toplam Cari (12A)",
+            "en": "Total CA (12M)"
+          },
+          "value": -38.44,
+          "unit": "B$",
+          "date": "2026-10-01",
+          "delta": 0.59,
+          "delta_unit": "B$"
+        },
+        {
+          "key": "ca_ex_gold_energy_12m",
+          "label": {
+            "tr": "Çekirdek Cari (12A)",
+            "en": "Core CA (12M)"
+          },
+          "value": 29.14,
+          "unit": "B$",
+          "date": "2026-10-01",
+          "delta": 1.15,
+          "delta_unit": "B$"
+        },
+        {
+          "key": "ca_total_m",
+          "label": {
+            "tr": "Son Ay Cari",
+            "en": "Latest Monthly"
+          },
+          "value": 1.04,
+          "unit": "B$",
+          "date": "2026-10-01",
+          "delta": -1.66,
+          "delta_unit": "B$"
+        }
+      ]
+    },
+    {
+      "id": "supply_vs_demand_gap",
+      "latest_date": "2026-11-01",
+      "kpis": [
+        {
+          "key": "kko_sa",
+          "label": {
+            "tr": "KKO (MA)",
+            "en": "CUR (SA)"
+          },
+          "value": 74.1,
+          "unit": "%",
+          "date": "2026-11-01",
+          "delta": -0.2,
+          "delta_unit": "pp"
+        },
+        {
+          "key": "rkge_sa",
+          "label": {
+            "tr": "RKGE (MA)",
+            "en": "RSCI (SA)"
+          },
+          "value": 101.3,
+          "unit": "idx",
+          "date": "2026-11-01",
+          "delta": 0.2,
+          "delta_unit": "puan"
+        },
+        {
+          "key": "real_card_yoy",
+          "label": {
+            "tr": "Reel Kart (YoY)",
+            "en": "Real Card (YoY)"
+          },
+          "value": -1.62,
+          "unit": "%",
+          "date": "2026-11-01",
+          "delta": -3.12,
+          "delta_unit": "pp"
+        }
+      ]
+    },
+    {
+      "id": "gdp_growth_contributions",
+      "latest_date": "2026-07-01",
+      "kpis": [
+        {
+          "key": "gdp_yoy",
+          "label": {
+            "tr": "GSYH Büyüme",
+            "en": "GDP Growth"
+          },
+          "value": 2.95,
+          "unit": "%",
+          "date": "2026-07-01",
+          "delta": 0.71,
+          "delta_unit": "pp"
+        },
+        {
+          "key": "priv_cons_pp",
+          "label": {
+            "tr": "Özel Tüketim Katkısı",
+            "en": "Priv. Cons. Contrib."
+          },
+          "value": 1.52,
+          "unit": "pp",
+          "date": "2026-07-01",
+          "delta": -0.25,
+          "delta_unit": "pp"
+        },
+        {
+          "key": "net_exports_pp",
+          "label": {
+            "tr": "Net İhracat Katkısı",
+            "en": "Net Exp. Contrib."
+          },
+          "value": 0.94,
+          "unit": "pp",
+          "date": "2026-07-01",
+          "delta": 0.18,
+          "delta_unit": "pp"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+=== BOLUM A: EKSIK AKTIF GRUPLAR (2026) ===
+
+--- EKSIK_1_POLITIKA_VE_FAIZ (13 grup) ---
+  bie_apifon | TCMB Net Fonlaması ve TCMB Ağırlıklı Ortalama Fonlama Maliyeti | İŞ GÜNÜ | 03-01-2011 -> 17-12-2026
+  bie_dbafod | Dış Borç Anapara ve Faiz Ödemeleri ile Diğer Transferler | HAFTALIK(ÇARŞAMBA) | 26-12-2012 -> 09-12-2026
+  bie_kt210aisl | Bankalarca İşletme Kredilerine Fiilen Uygulanan Azami Faiz Oranları | AYLIK | 01-07-2012 -> 01-10-2026
+  bie_mt100h | Mevduat Faiz Oranları (Akım) | HAFTALIK(CUMA) | 04-01-2002 -> 11-12-2026
+  bie_mt210ags | Mevduat Faiz Oranları (Stok) | AYLIK | 01-06-2000 -> 01-10-2026
+  bie_mt210ak | Kamu Bankalarınca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları | AYLIK | 01-12-2000 -> 01-10-2026
+  bie_mt210as | Bankalarca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları | AYLIK | 01-12-2011 -> 01-10-2026
+  bie_onrepofbap | Borsa İstanbul Gecelik Repo Faiz Oranları | İŞ GÜNÜ | 27-12-2018 -> 16-12-2026
+  bie_pyrepo | Açık Piyasa Repo ve Ters Repo İşlemleri | AYLIK | 01-03-1987 -> 01-11-2026
+  bie_reesavans | Reeskont ve Avans Faiz Oranları | GÜNLÜK | 01-01-1990 -> 17-12-2026
+  bie_rkdrk | Reeskont Kredilerinin Döviz Rezervlerine Katkısı | AYLIK | 01-01-2009 -> 01-11-2026
+  bie_rtrnr | Repo ve Ters Repo İşlemleri | İŞ GÜNÜ | 05-10-1999 -> 11-12-2026
+  bie_todedfaiz | Kredi Geri Ödemeleri - Faiz | AYLIK | 01-12-1998 -> 01-10-2026
+
+--- EKSIK_2_ANKET_VE_BEKLENTI (7 grup) ---
+  bie_bekodtufeyeni | Tüketici Enflasyonu Beklentilerinin Olasılık Dağılımları | AYLIK | 01-01-2022 -> 01-12-2026
+  bie_bkea | Banka Kredileri Eğilim Anketi | ÜÇ AYLIK | 01-10-2005 -> 01-07-2026
+  bie_enfbek | Sektörel Enflasyon Beklentileri | AYLIK | 01-01-2015 -> 01-11-2026
+  bie_hanebek | Hanehalkı Beklenti İstatistikleri | AYLIK | 01-01-2026 -> 01-11-2026
+  bie_hanebekdag | Hanehalkı Enflasyon Beklentilerinin Dağılımları | AYLIK | 01-01-2026 -> 01-11-2026
+  bie_pbpanal1 | Parasal Durum | AYLIK | 01-01-1986 -> 01-10-2026
+  bie_senfbek | Sektörel Enflasyon Beklentileri (Arşiv) | AYLIK | 01-01-2015 -> 01-01-2026
+
+--- EKSIK_3_HPBI_KREDI_MEVDUAT (43 grup) ---
+  bie_auihrulke | Parasal Olmayan Altın İhracatı - Ülke Dağılımı | AYLIK | 01-01-2017 -> 01-10-2026
+  bie_auithulke | Parasal Olmayan Altın İthalatı - Ülke Dağılımı | AYLIK | 01-01-2017 -> 01-10-2026
+  bie_bkea | Banka Kredileri Eğilim Anketi | ÜÇ AYLIK | 01-10-2005 -> 01-07-2026
+  bie_finhestnks122 | S.122 Mevduat Kabul Eden Kuruluşlar (Konsolide Olmayan, Stok) | ÜÇ AYLIK | 01-10-2010 -> 01-04-2026
+  bie_finhestnks12t | S.121 + S.122 + S.123 Parasal ve Finansal Kuruluşlar (Konsolide Olmayan, Stok) | ÜÇ AYLIK | 01-10-2010 -> 01-04-2026
+  bie_finhestnks610122 | S.122 Mevduat Kabul Eden Kuruluşlar (Konsolide Akım) | ÜÇ AYLIK | 01-10-2010 -> 01-04-2026
+  bie_finhestnks61012t | S.121 + S.122 + S.123 Parasal ve Finansal Kuruluşlar (Konsolide Akım) | ÜÇ AYLIK | 01-10-2010 -> 01-04-2026
+  bie_finhestnks620122 | S.122 Mevduat Kabul Eden Kuruluşlar (Konsolide Olmayan, Akım) | ÜÇ AYLIK | 01-10-2010 -> 01-04-2026
+  bie_finhestnks62012t | S.121 + S.122 + S.123 Parasal ve Finansal Kuruluşlar (Konsolide Olmayan, Akım) | ÜÇ AYLIK | 01-10-2010 -> 01-04-2026
+  bie_finhestnks710122 | S.122 Mevduat Kabul Eden Kuruluşlar (Konsolide Stok) | ÜÇ AYLIK | 01-10-2010 -> 01-04-2026
+  bie_finhestnks71012t | S.121 + S.122 + S.123 Parasal ve Finansal Kuruluşlar (Konsolide Stok) | ÜÇ AYLIK | 01-10-2010 -> 01-04-2026
+  bie_hariccariacik | Cari İşlemler Hesabı, Parasal Olmayan Altın ve Enerji Dış Ticareti | AYLIK | 01-01-1996 -> 01-10-2026
+  bie_hpbitablo1 | Para Arzı | HAFTALIK(CUMA) | 30-12-2005 -> 11-12-2026
+  bie_hpbitablo2 | Bankacılık Sektörü Seçilmiş Bilanço Büyüklükleri (Yurt İçi Şubeler) | HAFTALIK(CUMA) | 28-06-2024 -> 11-12-2026
+  bie_hpbitablo3 | Bankacılık Sektörü Türk Lirası Mevduatı (Yurt İçi Şubeler) | HAFTALIK(CUMA) | 28-06-2024 -> 11-12-2026
+  bie_hpbitablo4 | Bankacılık Sektörü Yabancı Para Mevduatı (Yurt İçi Şubeler) | HAFTALIK(CUMA) | 28-06-2024 -> 11-12-2026
+  bie_hpbitablo5 | Yabancı Para Mevduatta Haftalık Değişim ve Parite Etkisi (Yurt İçi Şubeler) | HAFTALIK(CUMA) | 28-02-2014 -> 11-12-2026
+  bie_hpbitablo6 | Bankacılık Sektörü Seçilmiş Kredi Büyüklükleri (Yurt İçi Şubeler) | HAFTALIK(CUMA) | 28-06-2024 -> 11-12-2026
+  bie_hpbitablo7 | Finansman Şirketleri Seçilmiş Kredi Büyüklükleri | HAFTALIK(CUMA) | 28-06-2024 -> 11-12-2026
+  bie_hpbitablo8 | Bankaların Yurt Dışı Şubelerinin Seçilmiş Bilanço Büyüklükleri | HAFTALIK(CUMA) | 28-06-2024 -> 11-12-2026
+  bie_kavramsal | Para Arzı Endeksi (30.12.2005=100) | HAFTALIK(CUMA) | 30-12-2005 -> 11-12-2026
+  bie_kbkmkre | Krediler - Katılım Bankaları | AYLIK | 01-12-2005 -> 01-10-2026
+  bie_kkm | Kur Korumalı Mevduat ve Katılma Hesapları (Stok) | AYLIK | 01-12-2021 -> 01-07-2026
+  bie_kmkykre | Krediler - Kalkınma ve Yatırım Bankaları | AYLIK | 01-01-1986 -> 01-10-2026
+  bie_kmmbgmv | Mevduat (Vade Gruplarına Göre) - Mevduat Bankaları | AYLIK | 01-01-1986 -> 01-10-2026
+  bie_kmmbkcz | Menkul Değerler (Kurumsal Sektörlere Göre) - Mevduat Bankaları | AYLIK | 01-01-1986 -> 01-10-2026
+  bie_kmmbkmv | Mevduat (Kurumsal Sektörlere Göre) - Mevduat Bankaları | AYLIK | 01-01-1986 -> 01-10-2026
+  bie_kmmbkre | Krediler - Mevduat Bankaları | AYLIK | 01-01-1986 -> 01-10-2026
+  bie_kmmbtmv | Mevduat (Türlerine Göre) - Mevduat Bankaları | AYLIK | 01-01-1986 -> 01-10-2026
+  bie_krehacbs | Krediler - Bankacılık Sektörü | AYLIK | 01-10-2007 -> 01-10-2026
+  bie_kt200h | Kredi Kâr Oranları (Akım) | HAFTALIK(CUMA) | 05-01-2018 -> 11-12-2026
+  bie_kt210aks | Kredi Kâr Oranları (Stok) | AYLIK | 01-01-2018 -> 01-10-2026
+  bie_mbdvdy | Dış Varlık Yükümlülükler - Mevduat Bankaları | AYLIK | 01-01-1986 -> 01-10-2026
+  bie_pbpanal1 | Parasal Durum | AYLIK | 01-01-1986 -> 01-10-2026
+  bie_pbpanal2 | Para Arzı ve Karşılık Kalemleri | AYLIK | 01-01-1986 -> 01-10-2026
+  bie_pbtablo2 | Mevduat Bankaları Bilançosu | AYLIK | 01-01-1986 -> 01-10-2026
+  bie_pbtablo5 | Mevduat Bankaları Sektörel Bilançosu | AYLIK | 01-01-1986 -> 01-10-2026
+  bie_ppibsm | Bankalar Serbest Mevduatı ve Gün Başı Toplam Likidite | İŞ GÜNÜ | 04-01-2007 -> 17-12-2026
+  bie_pyamevd | Yurt Dışı Yerleşik Kişilerin Mevduat Hesapları | ÜÇ AYLIK | 01-10-1984 -> 01-07-2026
+  bie_tevdsuv | Uzun Vadeli Kredi Kullanımları-Borçluya Göre | AYLIK | 01-12-1984 -> 01-10-2026
+
+=== BOLUM B: SECILI 21 GRUBUN SERI KODLARI ===
+
+--- bie_apifon (toplam 12 seri) ---
+  TP.APIFON1.TOP | A.Toplam Fonlama (A1+A2) | 03-01-2011 -> 17-12-2026
+  TP.APIFON1.IHA | A1.İhale Yoluyla Fonlama | 03-01-2011 -> 17-12-2026
+  TP.APIFON1.KOT.T | A2.Toplam Kotasyon Yoluyla Fonlama | 08-04-2011 -> 17-12-2026
+  TP.APIFON1.KOT.A | A2a.BİST O/N Repo, Kotasyon Repo, Piyasa Yapıcı Repo | 08-04-2011 -> 17-12-2026
+  TP.APIFON1.KOT.B | A2b.TL Depo | 26-10-2011 -> 17-12-2026
+  TP.APIFON1.KOT.C | A2c.GLP Depo, GLP Repo | 31-03-2015 -> 17-12-2026
+  TP.APIFON2.TOP | B.Toplam Sterilizasyon (B1+B2+B3) | 03-01-2011 -> 17-12-2026
+  TP.APIFON2.IHA | B1.İhale Yoluyla Sterilizasyon | 08-01-2018 -> 17-12-2026
+  TP.APIFON2.KOT | B2.Kotasyon Yoluyla Sterilizasyon | 03-01-2011 -> 17-12-2026
+  TP.APIFON2.LIK | B3.Likidite Senedi Yoluyla Sterilizasyon | 14-03-2025 -> 17-12-2026
+  TP.APIFON3 | TCMB Net Fonlama (A-B) | 03-01-2011 -> 17-12-2026
+  TP.APIFON4 | TCMB Ağırlıklı Ortalama Fonlama Maliyeti | 03-01-2011 -> 17-12-2026
+
+--- bie_bisttlref (toplam 4 seri) ---
+  TP.BISTTLREF.ORAN | BIST TLREF -Türk Lirası Gecelik Referans Faiz Oranı (ISIN:TRIXIST00015) | 28-12-2018 -> 16-12-2026
+  TP.BISTTLREF.KAPANIS | BIST TLREF Endeksi - Kapanış Değeri (Endeks Kodu: BISTTLREF - TL) | 14-06-2019 -> 16-12-2026
+  TP.BISTTLREF.DUSUK | BIST TLREF Endeksi - En Düşük Değer (Endeks Kodu: BISTTLREF - TL) | 14-06-2019 -> 16-12-2026
+  TP.BISTTLREF.YUKSEK | BIST TLREF Endeksi - En Yüksek Değer (Endeks Kodu: BISTTLREF - TL) | 14-06-2019 -> 16-12-2026
+
+--- bie_mt100h (toplam 54 seri) ---
+  TP.EUR.MT01 | 1 Aya Kadar Vadeli (Euro Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.EUR.MT02 | 3 Aya Kadar Vadeli (Euro Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.EUR.MT03 | 6 Aya Kadar Vadeli (Euro Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.EUR.MT04 | 1 Yıla Kadar Vadeli (Euro Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.EUR.MT05 | 1 Yıl ve Daha Uzun Vadeli (Euro Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.EUR.MT06 | Toplam (Euro Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.TRY.MT01 | 1 Aya Kadar Vadeli (TL Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.TRY.MT02 | 3 Aya Kadar Vadeli (TL Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.TRY.MT03 | 6 Aya Kadar Vadeli (TL Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.TRY.MT04 | 1 Yıla Kadar Vadeli (TL Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.TRY.MT05 | 1 Yıl ve Daha Uzun Vadeli (TL Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.TRY.MT06 | Toplam (TL Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.USD.MT01 | 1 Aya Kadar Vadeli (ABD doları Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.USD.MT02 | 3 Aya Kadar Vadeli (ABD doları Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.USD.MT03 | 6 Aya Kadar Vadeli (ABD doları Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.USD.MT04 | 1 Yıla Kadar Vadeli (ABD doları Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.USD.MT05 | 1 Yıl ve Daha Uzun Vadeli (ABD doları Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.USD.MT06 | Toplam (ABD doları Mevduat, Akım, %) | 04-01-2002 -> 11-12-2026
+  TP.EURTAS.MT01 | 1 Aya Kadar Vadeli (Euro Tasarruf Mevduatı, Akım, %) | 06-07-2012 -> 11-12-2026
+  TP.EURTAS.MT02 | 3 Aya Kadar Vadeli (Euro Tasarruf Mevduatı, Akım, %) | 06-07-2012 -> 11-12-2026
+  TP.EURTAS.MT03 | 6 Aya Kadar Vadeli (Euro Tasarruf Mevduatı, Akım, %) | 06-07-2012 -> 11-12-2026
+  TP.EURTAS.MT04 | 1 Yıla Kadar Vadeli (Euro Tasarruf Mevduatı, Akım, %) | 06-07-2012 -> 11-12-2026
+  ... (32 seri daha target_series_full.csv icinde)
+
+--- bie_tukfiy2025 (toplam 349 seri) ---
+  TP.TUKFIY2025.01 | 01. Gıda Ve Alkolsüz İçecekler | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.011 | 011. Gıda | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.01185 | 01185. Çikolata, Kakao, Kakao Bazlı Gıda Ürünleri | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.0119 | 0119. Yemeye Hazır Gıdalar Ve Başka Yerde Sınıflandırılmamış Diğer Gıda Ürünleri | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.01191 | 01191. Yemeye Hazır Gıdalar Hazır Pizza, Börek, Çorba Vb. | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.01199 | 01199. Başka Yerde Sınıflandırılmamış Diğer Gıda Ürünleri | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.0314 | 0314. Giyim Eşyalarının Temizlenmesi, Onarımı, Tadilatı, Dikimi Ve Kiralanması | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.03142 | 03142. Giyim Eşyalarının Onarımı, Tadilatı, Dikimi Ve Kiralanması | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.0322 | 0322. Ayakkabıların Temizlenmesi, Tamiri Ve Kiralanması | 01-01-2005 -> 01-12-2025
+  TP.TUKFIY2025.03220 | 03220. Ayakkabıların Temizlenmesi, Tamiri Ve Kiralanması | 01-01-2005 -> 01-12-2025
+  TP.TUKFIY2025.041 | 041. Konut İçin Yapılan Gerçek Kira Ödemeleri | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.0411 | 0411. Ana İkametgah İçin Kiracılar Tarafından Ödenen Gerçek Kiralar | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.04110 | 04110. Kiracılar Tarafından Ödenen Gerçek Kira | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.0432 | 0432. Konutun Bakım, Onarım Ve Güvenlik Hizmetleri | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.04320 | 04320. Konutun Bakım, Onarım Ve Güvenlik Hizmetleri | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.044 | 044. Konutla İlgili Su Temini Ve Çeşitli Hizmetler | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.0533 | 0533. Ev Aletlerinin Onarımı, Kurulumu Ve Kiralanması | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.05330 | 05330. Ev Aletlerinin Onarımı, Kurulumu Ve Kiralanması | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.056 | 056. Rutin Ev Bakımı İçin Mal Ve Hizmetler | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.0562 | 0562. Ev İçi Hizmetler Ve Hanehalkı Hizmetleri | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.05629 | 05629. Diğer Hanehalkı Hizmetleri | 01-01-2005 -> 01-11-2026
+  TP.TUKFIY2025.062 | 062. Ayaktan Tedavi Hizmetleri | 01-01-2005 -> 01-11-2026
+  ... (327 seri daha target_series_full.csv icinde)
+
+--- bie_tukfiyarnd (toplam 25 seri) ---
+  TP.TUKFIYARND.OKTG01 | Tüketici Fiyat Endeksi - Genel (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG03 | B. İşlenmemiş gıda ürünleri, enerji, alkollü içkiler ve tütün ile altın hariç TÜFE (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG04 | C. Enerji, gıda ve alkolsüz içecekler, alkollü içkiler ile tütün ürünleri ve altın hariç TÜFE (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG09 | Enerji (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG10 | Gıda ve Alkolsüz İçecekler (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG11 | İşlenmemiş gıda (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG13 | Diğer işlenmemiş gıda (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG14 | İşlenmiş gıda (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG16 | Diğer işlenmiş gıda (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG17 | Enerji ve gıda dışı mallar (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG20 | Dayanıklı Mallar (altın hariç) (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG23 | Hizmet (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG26 | Ulaştırma hizmetleri (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG27 | Haberleşme hizmetleri (MA) | 01-01-2005 -> 01-11-2026
+  TP.TUKFIYARND.OKTG28 | Diğer hizmetler (MA) | 01-01-2005 -> 01-11-2026
+  ... (10 seri daha target_series_full.csv icinde)
+
+--- bie_oktug2025 (toplam 27 seri) ---
+  TP.FE25.OKTG02 | A. Mevsimlik ürünler hariç TÜFE | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG03 | B. İşlenmemiş gıda ürünleri, enerji, alkollü içkiler ve tütün ile altın hariç TÜFE | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG04 | C. Enerji, gıda ve alkolsüz içecekler, alkollü içkiler ile tütün ürünleri ve altın hariç TÜFE | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG05 | D. İşlenmemiş gıda, alkollü içecekler ve tütün ürünleri hariç TÜFE | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG06 | E. Alkollü içecekler ve tütün hariç TÜFE | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG07 | F. Yönetilen yönlendirilen fiyatlar hariç TÜFE | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG09 | 2.1.Enerji | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG10 | 2.2.Gıda ve Alkolsüz İçecekler | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG11 | 2.2.1.İşlenmemiş gıda | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG13 | 2.2.1.2.Diğer işlenmemiş gıda | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG14 | 2.2.2.İşlenmiş gıda | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG16 | 2.2.2.2.Diğer işlenmiş gıda | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG17 | 2.3.Enerji ve gıda dışı mallar | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG20 | 2.3.1.2.Dayanıklı Mallar (altın hariç) | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG23 | 3.Hizmet | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG26 | 3.3.Ulaştırma hizmetleri | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG27 | 3.4.Haberleşme hizmetleri | 01-01-2005 -> 01-11-2026
+  TP.FE25.OKTG28 | 3.5.Diğer hizmetler | 01-01-2005 -> 01-11-2026
+  ... (9 seri daha target_series_full.csv icinde)
+
+--- bie_enfbek (toplam 5 seri) ---
+  TP.ENFBEK.PKA12ENF | Piyasa katılımcılarının 12 ay sonrası yıllık enflasyon beklentileri (%) | 01-01-2015 -> 01-11-2026
+  TP.ENFBEK.IYA12ENF | Reel sektörün 12 ay sonrası yıllık enflasyon beklentileri (%) | 01-01-2015 -> 01-11-2026
+  TP.ENFBEK.HBA12ENF | Hanehalkının 12 ay sonrası yıllık enflasyon beklentileri (%) | 01-01-2015 -> 01-11-2026
+  TP.ENFBEK.HBA1ENF | Enflasyon oranının düşeceğini bekleyen hanehalkı oranı (%) | 01-01-2026 -> 01-11-2026
+  TP.ENFBEK.HBA3ENF | Enflasyon oranının artacağını bekleyen hanehalkı oranı (%) | 01-01-2026 -> 01-11-2026
+
+--- bie_hpbitablo4 (toplam 19 seri) ---
+  TP.HPBITABLO4.1 | 1.TOPLAM YP MEVDUAT | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.2 | 1.1.Yurt İçi Yerleşikler | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.3 | 1.1.1.Gerçek Kişiler | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.4 | 1.1.1.a.ABD Doları | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.5 | 1.1.1.b.Euro - ABD Doları Karşılığı | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.6 | 1.1.1.c.Diğer - ABD Doları Karşılığı | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.7 | 1.1.1.d.Kıymetli Maden Depo Hesapları - ABD Doları Karşılığı | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.8 | 1.1.2.Tüzel Kişiler | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.9 | 1.1.2.a.ABD Doları | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.10 | 1.1.2.b.Euro - ABD Doları Karşılığı | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.11 | 1.1.2.c.Diğer - ABD Doları Karşılığı | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.12 | 1.1.2.d.Kıymetli Maden Depo Hesapları - ABD Doları Karşılığı | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.13 | 1.2.Yurt İçi Yerleşik Bankalar | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.16 | 1.3.Yurt Dışı Yerleşikler | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.17 | 1.3.1.ABD Doları | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.18 | 1.3.2.Euro - ABD Doları Karşılığı | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.19 | 1.3.3.Diğer - ABD Doları Karşılığı | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.20 | 1.3.4.Kıymetli Maden Depo Hesapları - ABD Doları Karşılığı | 28-06-2024 -> 11-12-2026
+  TP.HPBITABLO4.21 | 1.4.Yurt Dışı Yerleşik Bankalar | 28-06-2024 -> 11-12-2026
+
+--- bie_hpbitablo5 (toplam 22 seri) ---
+  TP.HPBITABLO5.1 | 1.Parite Etkisinden Arındırılmış Değişim (Yurt İçi Yerleşikler) | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.2 | 1.1.Gerçek Kişiler | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.3 | 1.1.1.ABD Doları Cinsi Mevduat | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.4 | 1.1.2.Euro Cinsi Mevduat | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.5 | 1.1.3.Diğer Para Cinsi Mevduat | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.6 | 1.1.4.Kıymetli Maden Depo Hesapları | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.7 | 1.2.Tüzel Kişiler | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.8 | 1.2.1.ABD Doları Cinsi Mevduat | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.9 | 1.2.2.Euro Cinsi Mevduat | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.10 | 1.2.3.Diğer Para Cinsi Mevduat | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.11 | 1.2.4.Kıymetli Maden Depo Hesapları | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.12 | 2.Parite Etkisi (Yurt İçi Yerleşikler) | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.13 | 2.1.Gerçek Kişiler | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.14 | 2.1.1.ABD Doları Cinsi Mevduat | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.15 | 2.1.2.Euro Cinsi Mevduat | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.16 | 2.1.3.Diğer Para Cinsi Mevduat | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.17 | 2.1.4.Kıymetli Maden Depo Hesapları | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.18 | 2.2.Tüzel Kişiler | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.19 | 2.2.1.ABD Doları Cinsi Mevduat | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.20 | 2.2.2.Euro Cinsi Mevduat | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.21 | 2.2.3.Diğer Para Cinsi Mevduat | 28-02-2014 -> 11-12-2026
+  TP.HPBITABLO5.22 | 2.2.4.Kıymetli Maden Depo Hesapları | 28-02-2014 -> 11-12-2026
+
+--- bie_kkm (toplam 4 seri) ---
+  TP.KKM.K1 | 1. DDKKM – Toplam (milyar ABD doları) | 01-12-2021 -> 01-07-2026
+  TP.KKM.K2 | 1.1. DDKKM – Gerçek Kişiler (milyar ABD doları) | 01-12-2021 -> 01-07-2026
+  TP.KKM.K3 | 1.2. DDKKM – Tüzel Kişiler (milyar ABD doları) | 01-12-2021 -> 01-07-2026
+  TP.KKM.K4 | 2. TL KKM – Toplam (milyar TL) | 01-12-2021 -> 01-07-2026
+
+--- bie_rktufey (toplam 3 seri) ---
+  TP.RK.T1.Y | TÜFE Bazlı Reel Efektif Döviz Kuru (2025=100) | 01-01-1994 -> 01-11-2026
+  TP.RK.T2.Y | TÜFE Gelişmekte Olan Ülkeler Bazlı Reel Efektif Döviz Kuru (2025=100) | 01-01-1994 -> 01-11-2026
+  TP.RK.T3.Y | TÜFE Gelişmiş Ülkeler Bazlı Reel Efektif Döviz Kuru (2025=100) | 01-01-1994 -> 01-11-2026
+
+--- bie_rkufey (toplam 1 seri) ---
+  TP.RK.U01.Y | Yİ-ÜFE Bazlı Reel Efektif Döviz Kuru (2025=100) | 01-01-1994 -> 01-11-2026
+
+--- bie_hariccariacik (toplam 10 seri) ---
+  TP.HARICCARIACIK.K1 | 1.Cari İşlemler Hesabı | 01-01-1996 -> 01-10-2026
+  TP.HARICCARIACIK.K2 | 2.Parasal Olmayan Altın İhracat | 01-01-1996 -> 01-10-2026
+  TP.HARICCARIACIK.K3 | 3.Parasal Olmayan Altın İthalat | 01-01-1996 -> 01-10-2026
+  TP.HARICCARIACIK.K4 | 4.Parasal Olmayan Altın Net | 01-01-1996 -> 01-10-2026
+  TP.HARICCARIACIK.K5 | 5.Enerji (27.Fasıl) İhracat | 01-01-1996 -> 01-10-2026
+  TP.HARICCARIACIK.K6 | 6.Enerji (27.Fasıl) İthalat | 01-01-1996 -> 01-10-2026
+  TP.HARICCARIACIK.K7 | 7.Enerji (27.Fasıl) Net | 01-01-1996 -> 01-10-2026
+  TP.HARICCARIACIK.K8 | 8.Altın Hariç Cari İşlemler Hesabı | 01-01-1996 -> 01-10-2026
+  TP.HARICCARIACIK.K9 | 9.Enerji Hariç Cari İşlemler Hesabı | 01-01-1996 -> 01-10-2026
+  TP.HARICCARIACIK.K10 | 10.Altın ve Enerji Hariç Cari İşlemler Hesabı | 01-01-1996 -> 01-10-2026
+
+--- bie_odana6 (toplam 38 seri) ---
+  TP.ODANA6.Q01 | 1.Cari İşlemler Hesabı | 01-12-1975 -> 01-10-2026
+  TP.ODANA6.Q04 | 1.a.Mal Dengesi | 01-12-1975 -> 01-10-2026
+  TP.ODANA6.Q05 | 1.3.Hizmet Gelirleri | 01-12-1975 -> 01-10-2026
+  TP.ODANA6.Q06 | 1.4.Hizmet Giderleri | 01-12-1975 -> 01-10-2026
+  TP.ODANA6.Q07 | 1.b.Mal ve Hizmet Dengesi | 01-12-1975 -> 01-10-2026
+  TP.ODANA6.Q10 | 1.c.Mal, Hizmet ve Birincil Gelir Dengesi | 01-12-1975 -> 01-10-2026
+  TP.ODANA6.Q13 | 3.Finans Hesabı | 01-12-1975 -> 01-10-2026
+  TP.ODANA6.Q14 | 3.1.Doğrudan Yatırımlar: Net Varlık Edinimi | 01-12-1975 -> 01-10-2026
+  TP.ODANA6.Q15 | 3.2.Doğrudan Yatırımlar: Net Yükümlülük Oluşumu | 01-12-1975 -> 01-10-2026
+  TP.ODANA6.Q16 | 3.3.Portföy Yatırımları: Net Varlık Edinimi | 01-12-1975 -> 01-10-2026
+  TP.ODANA6.Q17 | 3.4.Portföy Yatırımları: Net Yukumluluk Oluşumu | 01-12-1975 -> 01-10-2026
+  TP.ODANA6.Q37 | 3.5.Finansal Türevler: Net Varlık Edinimi | 01-01-2014 -> 01-10-2026
+  TP.ODANA6.Q38 | 3.6.Finansal Türevler: Net Yükümlülük Oluşumu | 01-01-2014 -> 01-10-2026
+  TP.ODANA6.Q30 | Cari, Sermaye ve Finans Hesapları | 01-12-1975 -> 01-10-2026
+  TP.ODANA6.Q31 | 4.Net Hata ve Noksan | 01-12-1975 -> 01-10-2026
+  TP.ODANA6.Q33 | 5.Rezerv Varlıklar | 01-12-1975 -> 01-10-2026
+  TP.ODANA6.Q34 | 5.1.Resmi Rezervler | 01-12-1975 -> 01-10-2026
+  TP.ODANA6.Q36 | 5.3.Ödemeler Dengesi Finansmanı | 01-12-1975 -> 01-10-2026
+  ... (20 seri daha target_series_full.csv icinde)
+
+--- bie_kkoisma (toplam 1 seri) ---
+  TP.KKO.MA | İmalat Sanayi Kapasite Kullanım Oranı_Mevsimsellikten Arındırılmış | 01-01-2007 -> 01-11-2026
+
+--- bie_rkgema (toplam 9 seri) ---
+  TP.GY1.N2.MA | 1.Reel Kesim Güven Endeksi-MA | 01-01-2007 -> 01-11-2026
+  TP.GY2.N2.MA | 1.1. Toplam Sipariş-MA (Mevcut Durum) | 01-01-2007 -> 01-11-2026
+  TP.GY3.N2.MA | 1.2. Mamul Mal Stoku-MA (Mevcut Durum) | 01-01-2007 -> 01-11-2026
+  TP.GY4.N2.MA | 1.3. Üretim Hacmi-MA (Gelecek 3 Ay) | 01-01-2007 -> 01-11-2026
+  TP.GY5.N2.MA | 1.4. Toplam İstihdam-MA (Gelecek 3 Ay) | 01-01-2007 -> 01-11-2026
+  TP.GY6.N2.MA | 1.5. Toplam Sipariş-MA (Son 3 Ay) | 01-01-2007 -> 01-11-2026
+  TP.GY7.N2.MA | 1.6. İhracat Sipariş-MA (Gelecek 3 Ay) | 01-01-2007 -> 01-11-2026
+  TP.GY8.N2.MA | 1.7. Sabit Sermaye Yatırım Harcaması-MA | 01-01-2007 -> 01-11-2026
+  TP.GY9.N2.MA | 1.8. Genel Gidişat-MA | 01-01-2007 -> 01-11-2026
+
+--- bie_kkhartut (toplam 29 seri) ---
+  TP.KKHARTUT.KT1 | TOPLAM (*) | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT2 | Araba Kiralama | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT3 | Araç Kiralama-Satış/Servis/Yedek Parça | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT4 | Benzin ve Yakıt İstasyonları | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT5 | Çeşitli Gıda | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT6 | Doğrudan Pazarlama | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT7 | Eğitim / Kırtasiye / Ofis Malzemeleri | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT8 | Elektrik-Elektronik Eşya, Bilgisayar | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT9 | Giyim ve Aksesuar | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT10 | Havayolları | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT11 | Hizmet Sektörleri | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT12 | Konaklama | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT13 | Kulüp / Dernek /Sosyal Hizmetler | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT14 | Kumarhane /İçkili Yerler | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT15 | Kuyumcular | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT16 | Market ve Alışveriş Merkezleri | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT17 | Mobilya ve Dekorasyon | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT18 | Müteahhit İşleri | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT19 | Sağlık/Sağlık Ürünleri/Kozmetik | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT20 | Seyahat Acenteleri/Taşımacılık | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT21 | Sigorta | 07-03-2014 -> 11-12-2026
+  TP.KKHARTUT.KT22 | Telekomünikasyon | 07-03-2014 -> 11-12-2026
+  ... (7 seri daha target_series_full.csv icinde)
+
+--- bie_gsyhhrccar (toplam 8 seri) ---
+  TP.GSYIH20.BY.B1GQ | Gayrisafi Yurt İçi Hasıla (Harcama Yöntemiyle, Cari Fiyatlarla) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH20.BY.P311 | Yerleşik Hanehalklarının Tüketimi (Harcama Yöntemiyle, Cari Fiyatlarla) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH20.BY.P312 | Hanehalkına Hizmet Eden Kar Amacı Olmayan Kuruluşların Tüketimi (Harcama Yöntemiyle, Cari Fiyatlarla) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH20.BY.P32 | Devletin Nihai Tüketim Harcamaları (Harcama Yöntemiyle, Cari Fiyatlarla) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH20.BY.P51G | Gayrisafi Sabit Sermaye Oluşumu (Harcama Yöntemiyle, Cari Fiyatlarla) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH20.BY.P52 | Stoktaki Değişiklikler (Harcama Yöntemiyle, Cari Fiyatlarla) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH20.BY.P6 | Mal ve Hizmet İhracatı (Harcama Yöntemiyle, Cari Fiyatlarla) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH20.BY.P7 | (Eksi) Mal ve Hizmet İthalatı (Harcama Yöntemiyle, Cari Fiyatlarla) | 01-01-1995 -> 01-07-2026
+
+--- bie_gsyhhrczinc (toplam 7 seri) ---
+  TP.GSYIH20.CY.B1GQ | Gayrisafi Yurt İçi Hasıla (Harcama Yöntemiyle, Zincirlenmiş Hacim) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH20.CY.P311 | Yerleşik Hanehalklarının Tüketimi (Harcama Yöntemiyle, Zincirlenmiş Hacim) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH20.CY.P312 | Hanehalkına Hizmet Eden Kar Amacı Olmayan Kuruluşların Tüketimi (Harcama Yöntemiyle, Zincirlenmiş Hacim) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH20.CY.P32 | Devletin Nihai Tüketim Harcamaları (Harcama Yöntemiyle, Zincirlenmiş Hacim) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH20.CY.P51G | Gayrisafi Sabit Sermaye Oluşumu (Harcama Yöntemiyle, Zincirlenmiş Hacim) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH20.CY.P6 | Mal ve Hizmet İhracatı (Harcama Yöntemiyle, Zincirlenmiş Hacim) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH20.CY.P7 | (Eksi) Mal ve Hizmet İthalatı (Harcama Yöntemiyle, Zincirlenmiş Hacim) | 01-01-1995 -> 01-07-2026
+
+--- bie_gsyhendex (toplam 8 seri) ---
+  TP.GSYIH50.HY.B1GQ | Gayrisafi Yurt İçi Hasıla (Harcama Yöntemiyle, Zincirlenmiş Endeks) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH50.HY.P311 | Yerleşik Hanehalklarının Tüketimi (Harcama Yöntemiyle, Zincirlenmiş Endeks) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH50.HY.P312 | Hanehalklarına Hizmet Veren Kar Amacı Olmayan Kurumların Nihai Tüketimi (Harcama Yöntemiyle, Zincirlenmiş Endeks) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH50.HY.P32 | Devletin Nihai Tüketim Harcamaları (Harcama Yöntemiyle, Zincirlenmiş Endeks) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH50.HY.P51G | Gayrisafi Sabit Sermaye Oluşumu (Harcama Yöntemiyle, Zincirlenmiş Endeks) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH50.HY.P52 | Stoktaki Değişiklikler (Harcama Yöntemiyle, Zincirlenmiş Endeks) | - -> -
+  TP.GSYIH50.HY.P6 | Mal ve Hizmet İhracatı (Harcama Yöntemiyle, Zincirlenmiş Endeks) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH50.HY.P7 | (Eksi) Mal ve Hizmet İthalatı (Harcama Yöntemiyle, Zincirlenmiş Endeks) | 01-01-1995 -> 01-07-2026
+
+--- bie_gsyzhend (toplam 8 seri) ---
+  TP.GSYIH30.HY.B1GQ | Gayrisafi Yurt İçi Hasıla (Harcama Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH30.HY.P311 | Yerleşik Hanehalklarının Tüketimi (Harcama Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH30.HY.P312 | Hanehalklarına Hizmet Veren Kar Amacı Olmayan Kurumların Nihai Tüketimi (Harcama Yöntemiyle Mevsim ve Takvim Etkisinden Arındırılmış, Zincirlenmiş Hacim Endeksi) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH30.HY.P32 | Devletin Nihai Tüketim Harcamaları (Harcama Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH30.HY.P51G | Gayrisafi Sabit Sermaye Oluşumu (Harcama Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH30.HY.P6 | Mal ve Hizmet İhracatı (Harcama Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH30.HY.P7 | (Eksi) Mal ve Hizmet İthalatı (Harcama Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi) | 01-01-1995 -> 01-07-2026
+  TP.GSYIH30.HY.P52 | Stoktaki Değişiklikler (Harcama Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi) | - -> -
+

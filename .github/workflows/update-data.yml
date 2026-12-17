@@ -1,0 +1,50 @@
+name: Update EVDS3 Data
+
+on:
+  schedule:
+    - cron: "0 16 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup R
+        uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+
+      - name: Install required R packages
+        run: |
+          Rscript -e 'install.packages(c("httr2","jsonlite","yaml","dplyr","readr","stringr","tibble","purrr"), repos="https://packagemanager.posit.co/cran/__linux__/noble/latest")'
+
+      - name: Run ETL pipeline
+        env:
+          EVDS_API_KEY: ${{ secrets.EVDS_API_KEY }}
+          EVDS_BASE_URL: https://evds3.tcmb.gov.tr/igmevdsms-dis
+        run: |
+          Rscript pipeline/01_fetch_evds.R
+          Rscript pipeline/02_transform.R
+          Rscript pipeline/03_export_json.R
+          mkdir -p web/public/data
+          cp data/latest/*.json web/public/data/
+
+      - name: Commit updated JSON outputs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest data/vintages web/public/data
+          if git diff --staged --quiet; then
+            echo "Verilerde degisiklik yok, commit atlandi."
+          else
+            git commit -m "data: update EVDS3 snapshot ($(date -u +%Y-%m-%d))"
+            git push
+          fi

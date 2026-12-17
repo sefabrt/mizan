@@ -1,0 +1,197 @@
+group_code,name_tr,name_en,freq_hint,start_date,end_date
+bie_imfgdpusdn,"IMF - GSYH, Nominal (Milyar ABD doları)","IMF - GDP, Nominal (Billions of U.S. dollars)",YILLIK,01-01-2010,01-01-2025
+bie_odana6,Ödemeler Dengesi-Analitik Sunum,Balance of Payments Developments-Analytic Presentation,AYLIK,01-12-1975,01-10-2026
+bie_tarimufe,Tarım Ürünleri Üretici Fiyat Endeksi,Agricultural Products Producer Price Index,AYLIK,01-01-2020,01-11-2026
+bie_pyrepo,Açık Piyasa Repo ve Ters Repo İşlemleri,Open Market Repo and Reverse Repo Transactions,AYLIK,01-03-1987,01-11-2026
+bie_mt210as,Bankalarca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları,Effective Maximum Interest Rates on Deposits of Banks,AYLIK,01-12-2011,01-10-2026
+bie_mt210ak,Kamu Bankalarınca Mevduatlara Fiilen Uygulanan Azami Faiz Oranları,Effective Maximum Interest Rates on Deposits of State Banks,AYLIK,01-12-2000,01-10-2026
+bie_tevdsuv,Uzun Vadeli Kredi Kullanımları-Borçluya Göre,Long Term Credit Disbursements by Borrower,AYLIK,01-12-1984,01-10-2026
+bie_rkgey2,Reel Kesim Güven Endeksi,Real Sector Confidence Index,AYLIK,01-01-2007,01-11-2026
+bie_pyintbnk,Bankalararası Para Piyasası İşlem Özetleri,Interbank Money Market Transactions Summary,İŞ GÜNÜ,02-01-1990,17-12-2026
+bie_oskvbg,Sektörlere Göre Kısa Vadeli Krediler (Arşiv),Short Term Loans-By Sector (Archive),AYLIK,01-01-2010,01-12-2025
+bie_ufeyd,Yurt Dışı Üretici Fiyat Endeksi,Foreign Producer Price Index,AYLIK,01-01-2010,01-10-2026
+bie_kmmbkre,Krediler - Mevduat Bankaları,Loans - Deposit Money Banks,AYLIK,01-01-1986,01-10-2026
+bie_dfe,Dükkan Fiyat Endeksi,Retail Property Price Index,ÜÇ AYLIK,01-04-2015,01-07-2026
+bie_rktufey,Reel Efektif Döviz Kuru - TÜFE Bazlı,CPI Based Real Effective Exchange Rate,AYLIK,01-01-1994,01-11-2026
+bie_oskvag,Kısa Vadeli Krediler - Alacaklıya Göre (Arşiv),Short Term Loans-By Creditor (Archive),AYLIK,01-01-2010,01-12-2025
+bie_pyamevd,Yurt Dışı Yerleşik Kişilerin Mevduat Hesapları,Non-Residents' Deposit Accounts in Türkiye,ÜÇ AYLIK,01-10-1984,01-07-2026
+bie_kmmbkmv,Mevduat (Kurumsal Sektörlere Göre) - Mevduat Bankaları,Deposits (Sectoral Breakdown) - Deposit Money Banks,AYLIK,01-01-1986,01-10-2026
+bie_imfgdpusdpc,"IMF - GSYH, Nominal, Kişi Başı (ABD doları)","IMF - GDP, Nominal, Per Capita (USD)",YILLIK,01-01-2010,01-01-2025
+bie_kmmbtmv,Mevduat (Türlerine Göre) - Mevduat Bankaları,Deposits (Deposit Types) - Deposit Money Banks,AYLIK,01-01-1986,01-10-2026
+bie_kfe,Konut Fiyat Endeksi,Residential Property Price Index,AYLIK,01-01-2010,01-11-2026
+bie_tarimgfe,Tarımsal Girdi Fiyat Endeksi,Agricultural Input Price Index,AYLIK,01-01-2015,01-09-2026
+bie_finhestnks122,"S.122 Mevduat Kabul Eden Kuruluşlar (Konsolide Olmayan, Stok)","S.122 Deposit Taking Corporations (Non-Consolidated, Stock)",ÜÇ AYLIK,01-10-2010,01-04-2026
+bie_fs101a,Finansman Şirketleri Kredi Faiz Oranları (Stok),Financing Companies Interest  Rates on Loans (Stock Data),AYLIK,01-12-2013,01-10-2026
+bie_imfcpind,IMF - Tüketici Fiyat Endeksi (2010=100),IMF - Consumer Price Index (2010=100),AYLIK,01-01-2010,01-11-2026
+bie_rkdrk,Reeskont Kredilerinin Döviz Rezervlerine Katkısı,Rediscount Credits' Contribution To FX Reserves (CBRT),AYLIK,01-01-2009,01-11-2026
+bie_itotefe,Toptan Eşya Fiyat Endeksi,Wholesale Goods Price Index,AYLIK,01-01-1968,01-11-2026
+bie_tufe1yi,Yurt İçi Üretici Fiyat Endeksi,Domestic Producer Price Index,AYLIK,01-01-1982,01-11-2026
+bie_kbkmkre,Krediler - Katılım Bankaları,Loans - Participation Banks,AYLIK,01-12-2005,01-10-2026
+bie_mbgven2,Tüketici Güven Endeksi ve Tüketici Eğilim Endeksleri,Consumer Confidence Index and Consumer Tendency Indices,AYLIK,01-01-2012,01-11-2026
+bie_kt200h,Kredi Kâr Oranları (Akım),Profit Rates on Loans (Flow  Data),HAFTALIK(CUMA),05-01-2018,11-12-2026
+bie_hariccariacik,"Cari İşlemler Hesabı, Parasal Olmayan Altın ve Enerji Dış Ticareti","Current Account, Non-Monetary Gold and Energy Foreign Trade",AYLIK,01-01-1996,01-10-2026
+bie_kkhartut,Banka Kartı ve Kredi Kartı Harcama Tutarı (Akım),Debit Card and Credit Card Total Expenditure Amount (Flow),HAFTALIK(CUMA),07-03-2014,11-12-2026
+bie_kmkykre,Krediler - Kalkınma ve Yatırım Bankaları,Loans - Investment and Development Banks,AYLIK,01-01-1986,01-10-2026
+bie_enfbek,Sektörel Enflasyon Beklentileri,Sectoral Inflation Expectations,AYLIK,01-01-2015,01-11-2026
+bie_tukfiy4,Tüketici Fiyat Endeksi (2003=100) (Arşiv) (Arşiv),Consumer Price Index (2003=100) (Archive) (Archive) (Archive),AYLIK,01-01-2003,01-01-2026
+bie_mt100h,Mevduat Faiz Oranları (Akım),Interest Rates on Deposits (Flow Data),HAFTALIK(CUMA),04-01-2002,11-12-2026
+bie_rkufey,Reel Efektif Döviz Kuru - Yİ - ÜFE Bazlı,Domestic - PPI Based Real Effective Exchange Rate,AYLIK,01-01-1994,01-11-2026
+bie_biskredigsyih,Finans Dışı Özel Sektörün Toplam Kredi Kullanımı (Kredi/GSYH Oranı),Total Credit Utilization of the Non-Financial Private Sector (Credit/GDP Ratio),ÜÇ AYLIK,01-10-1947,01-04-2026
+bie_mbdvdy,Dış Varlık Yükümlülükler - Mevduat Bankaları,Foreign Assets and Liabilities - Deposit Money Banks,AYLIK,01-01-1986,01-10-2026
+bie_rkgema,Reel Kesim Güven Endeksi Mevsimsellikten Arındırılmış,Real Sector Confidence Index Seasonally Adjusted,AYLIK,01-01-2007,01-11-2026
+bie_sekbilatga,Sektör Riski - Tasfiye Olunacak Kredi,Credits To The Sector - Bad Debts,YILLIK,01-01-2023,01-01-2025
+bie_sekbilab13a,Finansal Yapı Oranları - Kısa Vad. Banka Kredileri /Kısa Vad. Yabancı Kaynakl.Oranı,Ratios of Financial Position - Short - Term Bank Loans / Short - Term Liabilities,YILLIK,01-01-2023,01-01-2025
+bie_bkea,Banka Kredileri Eğilim Anketi,Bank Loans Tendency Survey,ÜÇ AYLIK,01-10-2005,01-07-2026
+bie_hpbitablo3,Bankacılık Sektörü Türk Lirası Mevduatı (Yurt İçi Şubeler),Banking Sector Turkish Lira Deposits (Domestic Branches),HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo4,Bankacılık Sektörü Yabancı Para Mevduatı (Yurt İçi Şubeler),Banking Sector Foreign Exchange Deposits (Domestic Branches),HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo5,Yabancı Para Mevduatta Haftalık Değişim ve Parite Etkisi (Yurt İçi Şubeler),Weekly Change in Foreign Exchange Deposits and Parity Effect (Domestic Branches),HAFTALIK(CUMA),28-02-2014,11-12-2026
+bie_hpbitablo6,Bankacılık Sektörü Seçilmiş Kredi Büyüklükleri (Yurt İçi Şubeler),Banking Sector Selected Loans (Domestic Branches),HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_hpbitablo7,Finansman Şirketleri Seçilmiş Kredi Büyüklükleri,Financing Companies' Selected Loans,HAFTALIK(CUMA),28-06-2024,11-12-2026
+bie_onrepofbap,Borsa İstanbul Gecelik Repo Faiz Oranları,Borsa Istanbul Overnight Repo Rates,İŞ GÜNÜ,27-12-2018,16-12-2026
+bie_sekbiltga,Sektör Riski - Tasfiye Olunacak Kredi.,Credits To The Sector - Bad Debts.,YILLIK,01-01-2009,01-01-2023
+bie_kkm,Kur Korumalı Mevduat ve Katılma Hesapları (Stok),Foreign Exchange Protected Deposit and Participation Accounts (Outstanding),AYLIK,01-12-2021,01-07-2026
+bie_hufe,Hizmet Üretici Fiyat Endeksi,Service Producer Price Index,AYLIK,01-01-2017,01-10-2026
+bie_krehacbs,Krediler - Bankacılık Sektörü,Loans - Banking Sector,AYLIK,01-10-2007,01-10-2026
+bie_rtrnr,Repo ve Ters Repo İşlemleri,Repo and Reverse Repo Operations,İŞ GÜNÜ,05-10-1999,11-12-2026
+bie_imfgdpr,"IMF - GSYH, Reel (Ulusal Para Birimi)","IMF - GDP, Real (Domestic Currency)",ÜÇ AYLIK,01-01-2010,01-07-2026
+bie_kt210aks,Kredi Kâr Oranları (Stok),Profit Rates on Loans (Stock Data),AYLIK,01-01-2018,01-10-2026
+bie_mt210ags,Mevduat Faiz Oranları (Stok),Interest Rates on Deposits (Stock Data),AYLIK,01-06-2000,01-10-2026
+bie_kkislade,Banka Kartı ve Kredi Kartı İşlem Adedi (Akım),"Weekly, Debit Card and Credit Card Number of Transactions (Flow)",HAFTALIK(CUMA),07-03-2014,11-12-2026
+bie_kt100h,Kredi Faiz Oranları (Akım),Interest Rates on Loans (Flow Data),HAFTALIK(CUMA),04-01-2002,11-12-2026
+bie_imfca,IMF - Cari İşlemler Dengesi Net (ABD doları),IMF - Current Account Balance Net (USD),ÜÇ AYLIK,01-01-2010,01-07-2026
+bie_redkurigm,Reel Efektif Döviz Kuru-Birim İş Gücü Maliyeti Bazlı,Unit Labor Cost Based Real Effective Exchange Rate,YILLIK,01-01-2003,01-01-2025
+bie_imfgdpn,"IMF - GSYH, Nominal (Ulusal Para Birimi)","IMF - GDP, Nominal (Domestic Currency)",ÜÇ AYLIK,01-01-2010,01-07-2026
+bie_tgfe,Ticari Gayrimenkul Fiyat Endeksi,Commercial Property Price Index,ÜÇ AYLIK,01-04-2015,01-07-2026
+bie_ppibsm,Bankalar Serbest Mevduatı ve Gün Başı Toplam Likidite,Free Deposits of Banks and Total Liquidity (Beginning of The Day),İŞ GÜNÜ,04-01-2007,17-12-2026
+bie_kt210a,Kredi Faiz Oranları (Stok),Interest Rates on Loans (Stock Data),AYLIK,01-07-2012,01-10-2026
+bie_osuvbg,Uzun Vadeli Krediler - Sektörlere Göre (Arşiv) ,Long Term Loans-By Sector (Archive),AYLIK,01-01-2002,01-12-2025
+bie_yokfend,Yeni Olmayan Konutlar Fiyat Endeksi,Residential Property Price Index for Existing Dwellings,AYLIK,01-01-2010,01-11-2026
+bie_bekodtufeyeni,Tüketici Enflasyonu Beklentilerinin Olasılık Dağılımları,Probability Distributions of Consumer Inflation Expectations,AYLIK,01-01-2022,01-12-2026
+bie_apifon,TCMB Net Fonlaması ve TCMB Ağırlıklı Ortalama Fonlama Maliyeti,CBRT Net Funding and Weighted Average Funding Cost,İŞ GÜNÜ,03-01-2011,17-12-2026
+bie_ykfe,Yeni Konutlar Fiyat Endeksi,Residential Property Price Index for New Dwellings,AYLIK,01-01-2010,01-11-2026
+bie_kmmbgmv,Mevduat (Vade Gruplarına Göre) - Mevduat Bankaları,Deposits (Maturity Breakdown) - Deposit Money Banks,AYLIK,01-01-1986,01-10-2026
+bie_tldthvade,Zorunlu Karşılığa Tabi Türk Lirası Mevduat ve DTH'larının Vadelerine Göre Dağılımı,Breakdown of Turkish Lira and Foreign Exchange Deposits Subject To Reserve Requirements by Maturity,HAFTALIK(CUMA),30-12-2005,04-12-2026
+bie_fhge,Finansal Hizmetler Güven Endeksi,Financial Services Confidence Index,AYLIK,01-05-2012,01-11-2026
+bie_ofe,Ofis Fiyat Endeksi,Office Price Index,ÜÇ AYLIK,01-04-2015,01-07-2026
+bie_osuvag,Uzun Vadeli Krediler - Alacaklıya Göre (Arşiv),Long Term Loans-By Creditor (Archive),AYLIK,01-01-2002,01-12-2025
+bie_pbtablo2,Mevduat Bankaları Bilançosu,Deposit Money Banks Balance Sheet,AYLIK,01-01-1986,01-10-2026
+bie_feoktg,Özel Kapsamlı TÜFE Göstergeleri (2003=100) (Arşiv),Indicators For The CPIs Having Specified Coverage (2003=100) (Archive) (Archive),AYLIK,01-01-2003,01-12-2025
+bie_kmmbkcz,Menkul Değerler (Kurumsal Sektörlere Göre) - Mevduat Bankaları,Securities (Sectoral Breakdown) - Deposit Money Banks,AYLIK,01-01-1986,01-10-2026
+bie_pbtablo5,Mevduat Bankaları Sektörel Bilançosu,Deposit Money Banks Sectoral Balance Sheet,AYLIK,01-01-1986,01-10-2026
+bie_kt210aisl,Bankalarca İşletme Kredilerine Fiilen Uygulanan Azami Faiz Oranları,Banks Effective Maximum Interest Rate on Business Loans,AYLIK,01-07-2012,01-10-2026
+bie_kko2,İmalat Sanayi Kapasite Kullanım Oranı,Capacity Utilization Rate of Manufacturing Industry,AYLIK,01-01-2007,01-11-2026
+bie_sekbilab14a,Finansal Yapı Oranları - Banka Kredileri / Yabancı Kaynaklar Toplamı Oranı,Ratios of Financial Position - Bank Loans / Total Loans,YILLIK,01-01-2023,01-01-2025
+bie_sekbilb14a,Finansal Yapı Oranları - Banka Kredileri / Yabancı Kaynaklar Toplamı Oranı.,Ratios of Financial Position - Bank Loans / Total Loans.,YILLIK,01-01-2009,01-01-2023
+bie_todedfaiz,Kredi Geri Ödemeleri - Faiz,Loan Repayment - Interest,AYLIK,01-12-1998,01-10-2026
+bie_kkoisma,İmalat Sanayi Kapasite Kullanım Oranı - Mevsimsellikten Arındırılmış,Capacity Utilization Rate of Manufacturing Industry - Seasonally Adjusted,AYLIK,01-01-2007,01-11-2026
+bie_bistopkredi,Finans Dışı Sektörün Toplam Kredi Kullanımı,Total Credit Utilization in the Non-Financial Sector,ÜÇ AYLIK,01-10-1947,01-04-2026
+bie_sekbilb13a,Finansal Yapı Oranları - Kısa Vad. Banka Kredileri /Kısa Vad. Yabancı Kaynakl.Oranı.,Ratios of Financial Position - Short - Term Bank Loans / Short - Term Liabilities.,YILLIK,01-01-2009,01-01-2023
+bie_odeayrsunum6,Ödemeler Dengesi-Ayrıntılı Sunum,Balance of Payments Developments-Detailed Presentation,AYLIK,30-11-1984,01-10-2026
+bie_todeapara,Kredi Geri Ödemeleri - Anapara,Loan Repayment - Principal,AYLIK,01-12-1998,01-10-2026
+bie_yssk,Uzun Vadeli Krediler-Finansal Olmayan Kuruluşların Vade Dağılımı (Arşiv),Long Term Loans-Maturity Composition of Non-Financial Institutions (Archive),AYLIK,01-01-2002,01-12-2025
+bie_itouge2023,İstanbul Tüketici Fiyat Endeksi,Istanbul Consumer Price Index,AYLIK,01-01-2024,01-11-2026
+bie_refkure,Kurlar-Reel Efektif Döviz Kuru Endeksleri (1995=100) (Arşiv),Effective Exchange Rate Index (Real) (1995=100) (Archive),AYLIK,01-01-1980,01-05-2010
+bie_odeayrsunumarsv,Ödemeler Dengesi Ayrıntılı Sunum (6. El Kitabı) (Arşiv),Balance Of Payments Detailed Presentation (Bpm6) (Archive),AYLIK,01-12-1984,01-06-2021
+bie_urgsmhc,GSMH ve GSYİH-Cari Fiyatlarla (Arşiv),GNP and GDP at Current Prices (Archive),ÜÇ AYLIK,01-10-1923,01-07-2007
+bie_kmmenk,Mevduat Bankaları ve Kalkınma ve Yatırım Bankalarının Vadeye Kadar Elde Tutulacak Menkul Değerleri-Menkul Kıymet Türlerine Göre (Arşiv),Deposit Money Banks' and Investment and Development Banks' Investment Securities To Be Held Till Maturity_By Type Of Securities (Archive),HAFTALIK(CUMA),28-01-2000,18-01-2013
+bie_tuksehir2,Fiyat Endeksi (Tüketici) (İstatistiki Bölgelere Göre) (2003=100) (Arşiv),Consumer Price Index and Indices By Regions (2003=100) (Archive),AYLIK,01-01-2003,01-01-2023
+bie_bekodtufe,Piyasa Katılımcıları Anketi Tüketici Enflasyonu Beklentilerinin Olasılık Dağılımları (Arşiv),Survey of Market Participants Probability Distributions of Consumer Inflation Expectations (Archive),AYLIK,01-06-2013,01-11-2023
+bie_rkbigmy,Kurlar-Reel Efektif Döviz Kuru-Gelişmiş Ülkeler Birim İş Gücü Maliyeti Bazlı (2003=100) (Arşiv),Exchange Rates_Unit Labor Cost_Developed Countries Based Real Effective Exchange Rate (2003=100) (Archive),ÜÇ AYLIK,01-01-2003,01-04-2017
+bie_odod3,Ödemeler Dengesi Ayrıntılı Sunum (Arşiv),Balance Of Payments Detailed Presentation (Archive),AYLIK,01-12-1984,01-08-2014
+bie_mbgven,Tüketici Güven Endeksi ve Tüketici Eğilim Anketi Sorularına İlişkin Endeksler (Arşiv),Consumer Confidence Index and Indices of Consumer Tendency Survey Questions (Archive),AYLIK,01-12-2003,01-12-2012
+bie_gsyihhy,GSYİH-Harcamalar Yöntemiyle (Cari ve Sabit (1998) Fiyatlarla) (Yeni Seri) (Arşiv),GDP_Expenditure Based (At Current and Fixed (1998) Prices) (New Series) (Archive),ÜÇ AYLIK,01-01-1998,01-04-2016
+bie_bftukkre,Krediler - Bankalar ve Finansman Şirketleri (Arşiv),Loans - Banks and Finance Companies (Archive),HAFTALIK(CUMA),30-12-2005,31-01-2025
+bie_tuufe,Tarım Ürünleri Üretici Fiyat Endeksi (2010=100) (Arşiv),Producer Price Index Of Agriculture Products (2010=100) (Archive),AYLIK,01-01-1982,01-01-2018
+bie_yokfe,Yeni Olmayan Konutlar Fiyat Endeksi (YOKFE) (2010=100) (Arşiv),Residential Property Price Index For Existing Dwellings (ERPPI) (2010=100) (Archive),AYLIK,01-01-2010,01-01-2019
+bie_toktg,Fiyat Endeksi-Özel Kapsamlı TÜFE Göstergeleri (2003=100) (Arşiv),Price Index_Indicators For The CPI's Having Specified Coverages (2003=100) (Archive),AYLIK,01-01-2003,01-12-2016
+bie_tykfe,Yeni Konutlar Fiyat Endeksi (YKFE) (2010=100) (Arşiv),Residential Property Price Index For New Dwellings (NRPPI) (2010=100) (Archive),AYLIK,01-01-2010,01-01-2019
+bie_kmmbmev,Mevduat Bankalarındaki Mevduat (Arşiv),Deposits With Deposit Money Banks (Archive),HAFTALIK(CUMA),05-07-1996,18-01-2013
+bie_fgtukfiy3,Fiyat Endeksi (Tüketici) (1994=100) (Arşiv),Consumer Price Index (1994=100) (Archive),AYLIK,01-01-1994,01-12-2004
+bie_fgtukfiy2,Fiyat Endeksi (Tüketici) (1987=100) (Arşiv),Consumer Price Index (1987=100) (Archive),AYLIK,01-01-1987,01-12-2004
+bie_kmyikrhc,"Bankacılık Sektörü,Yurt İçi Kredi Hacmi (Arşiv)","Domestic Loans, Banking Sector (Archive)",AYLIK,01-01-1986,01-10-2021
+bie_ypmevd,Yabancı Para Mevduatları - Bankacılık Sektörü (Arşiv),Foreign Exchange Deposits - Banking Sector (Archive),HAFTALIK(CUMA),14-12-2012,31-01-2025
+bie_kmmbtcz,"Mevduat Bankaları, Menkul Değerler (Türlerine Göre) (Arşiv)","Securities (Security Types), Deposit Money Banks (Archive)",AYLIK,01-01-1986,01-10-2021
+bie_tkfe,Konut Fiyat Endeksi (KFE) (2010=100) (Arşiv),Residential Property Price Index (RPPI) (2010=100) (Archive),AYLIK,01-01-2010,01-01-2019
+bie_mbbmdc,Mevduat Bankalarının Vadeye Kadar Elde Tutulacak Menkul Değerleri-Banka Grupları ve Menkul Kıymet Türlerine Göre (Arşiv),Deposit Money Banks Investment Securities To Be Held Till Maturity_By Bank Groups and Type Of Securities (Archive),HAFTALIK(CUMA),28-01-2000,18-01-2013
+bie_bmcuzb,Mevduat Bankalarının Gerçeğe uygun Değ.Farkı Kar/Zarara Yan.ve Sat.Hazır Menkul Değerler (Banka Grupları ve Menk. Kıym. Türlerine Göre (Arşiv),Deposit Money Banks' Sec. At Fair Value Thr. Profit Or Loss and Securities Available For Sale (By Bank Groups and Type Of Securities) (Archive),HAFTALIK(CUMA),05-07-1996,18-01-2013
+bie_kybtkov,Kalkınma ve Yatırım Bankaları Tüketici Kredileri (Orijinal Vadeye Göre) (TL+YP) (Arşiv),Investment and Development Banks Consumer Loans (By Original Maturity) (TRY+FX) (Archive),HAFTALIK(CUMA),15-01-2010,18-01-2013
+bie_vdkre,Mevduat Bankaları Tüketici Kredileri (Orijinal Vadeye Göre) (TL+YP) (Arşiv),Deposit Money Banks Consumer Loans (By Originial Maturity) (TRY+Fx) (In TRY) (Archive),HAFTALIK(CUMA),03-03-2006,18-01-2013
+bie_urbeka,Piyasa Katılımcıları Anketi Tanımsal İstatistikleri (15/8/2001 - 31/12/2012 Tarihleri Arası 15 Günlük Veriler (Arşiv),Survey of Market Participants Descriptive Statistics (15 Days Data from 15/8/2001 to 31/12/2012 (Archive),AYDA İKİ KEZ,15-08-2001,31-12-2012
+bie_dtithfyp,Dış Ticaret İthalat Fiyat Endeksi-Planlama Sınıflamasına Göre (1994=100) (Arşiv),Foreign Trade Import Price Index By Classification Of Planning (1994=100) (Archive),AYLIK,01-01-1982,01-12-2004
+bie_dtithfyb,Dış Ticaret İthalat Fiyat Endeksi-BEC Sınıflamasına Göre (1994=100) (Arşiv),Foreign Trade Import Price Index By Classification Of BEC (1994=100) (Archive),AYLIK,01-01-1994,01-12-2004
+bie_tuksehir,Fiyat Endeksi (Tüketici) (Bölge ve İllere Göre) (1994=100) (Arşiv),Consumer Price Index By Region and Province (1994=100) (Archive),AYLIK,01-01-1995,01-12-2004
+bie_kmkart,"Mevduat Bankaları Tüketici Kredileri, Taksitli Ticari Krediler ve Kredi Kartları (Arşiv)","Deposit Money Banks Consumer Loans, Commercial Installment Loans and Credit Cards (Archive)",HAFTALIK(CUMA),02-06-2000,18-01-2013
+bie_gsyihtf,GSYİH-Iktisadi Faaliyet Kollarına Gore Temel Fiyatlarla (Cari ve Sabit (1998) Fiyatlarla) (Yeni Seri) (Arşiv),GDP_By Kind Of Economic Activity in Basic Prices (At Current and Fixed (1998) Prices) (New Series) (Archive),ÜÇ AYLIK,01-01-1998,01-04-2016
+bie_tukfiy1,Fiyat Endeksi (Tüketici) (1978-1979=100) (Arşiv),Consumer Price Index (1978_1979=100) (Archive),AYLIK,01-01-1982,01-12-2004
+bie_fadth,"Bankalarca Uygulanabilecek Azami Faiz Oranları, Yabancı Para Mevduat (Arşiv)",Weighted Average Of Maximum Interest Rates Applicable To Fx Deposits (Archive),AYLIK,01-03-1990,01-05-2014
+bie_kredi,Krediler - Bankacılık Sektörü (Arşiv),Loans - Banking Sector (Archive),HAFTALIK(CUMA),30-12-2005,31-01-2025
+bie_kmbmcz,Mevduat Bankaları ve Kalkınma ve Yatırım Bankalarının Gerçeğe Uygun Değ.Farkı Kar/Zarara Yan.ve Sat.Hazır Menkul Değerler (Menkul Kıymet Türlerine Göre) (Arşiv),Deposit Money Banks' and Investment and Development Banks' Sec. At Fair Value Thr. Profit Or Loss and Securities Available For Sale (By Type Of Securities) (Archive),HAFTALIK(CUMA),05-07-1996,18-01-2013
+bie_dtihrfyp,Dış Ticaret İhracat Fiyat Endeksi-Planlama Sınıflamasına Göre (1994=100) (Arşiv),Foreign Trade Export Price Index By Classification Of Planning (1994=100) (Archive),AYLIK,01-01-1982,01-12-2004
+bie_mvbdp,Mevduat Bankalar ve Katılım Bankaları Nezdindeki Yurt İçi Yerleşiklere Ait Döviz Mevduat Hesaplarının Döviz Kompozisyonu  (Arşiv),Currency Composition Of Foreign Exchange Deposits Of Residents With Deposit Money Banks and Participation Banks (Archive),HAFTALIK(CUMA),12-09-2003,18-01-2013
+bie_dtihrfyb,Dış Ticaret İhracat Fiyat Endeksi-BEC Sınıflamasına Göre (1994=100) (Arşiv),Foreign Trade Export Price Index By Classification Of BEC (1994=100) (Archive),AYLIK,01-01-1994,01-12-2004
+bie_dtihrfiy,Dış Ticaret İhracat Fiyat Endeksi-ISIC Rev.3 Sınıflamasına Göre (1994=100) (Arşiv),Foreign Trade Export Price Index By Isic Rev.3 Classification (1994=100) (Archive),AYLIK,01-01-1994,01-12-2004
+bie_finkre,Finansman Şirketleri Kredi Hacmi (Arşiv) ,Finance Companies Credit Volume (Archive) ,HAFTALIK(CUMA),26-12-2003,18-01-2013
+bie_thedonikykfe,Yeni Konutlar Fiyat Endeksi (YKFE) (2017=100) (Arşiv),Residential Property Price Index For New Dwellings (NRPPI) (2017=100) (Archive),AYLIK,01-01-2010,01-05-2024
+bie_urhkisi,GSMH ve GSYİH-Kişi Başına (Arşiv),GNP and GDP Per Capita (Archive),YILLIK,01-01-1968,01-01-2006
+bie_mbrkgey,Güven Endeksi-Reel Kesim (MBRKGE) Ağırlıklı-NACE REV.1.1 (Arşiv),Confidence Index_Real Sector (RSCI) Weighted_Nace Rev.1.1 (Archive),AYLIK,01-01-2007,01-12-2010
+bie_dtithfiy,Dış Ticaret İthalat Fiyat Endeksi-ISIC REV.3 Sınıflamasına Göre (1994=100) (Arşiv),Foreign Trade Import Price Index By Isic Rev.3 Classification (1994=100) (Archive),AYLIK,01-01-1994,01-12-2004
+bie_kmkhac,"Bankacılık Sektörü Kredi Hacmi,Katılım Bankaları Hariç (Arşiv)",Banking Sector Credit Volume_Excluding Participation Banks (Archive),HAFTALIK(CUMA),05-07-1996,18-01-2013
+bie_onrepof,Bankalararası Gecelik Repo Faizleri (Arşiv),Over/Night Interbank Interest Rates (Archive),İŞ GÜNÜ,07-01-2011,08-02-2019
+bie_iskko,Kapasite Kullanım Oranı-İmalat Sanayi (Ağırlıklı-NACE REV.1.1) (Arşiv),Capacity Utilization Rate Of Manufacturing Industry (Weighted_Nace Rev.1.1) _ Central Bank (Archive),AYLIK,01-01-2007,01-12-2010
+bie_mbrkge,Güven Endeksi-Reel Kesim (MBRKGE) (Arşiv),Confidence Index_Real Sector (Archive),AYLIK,01-12-1987,01-12-2006
+bie_tuufey,Tarım Ürünleri Üretici Fiyat Endeksi (2015=100) (Arşiv),Producer Price Index of Agriculture Products (2015=100) (Archive),AYLIK,01-01-2016,01-12-2023
+bie_mevduat,Mevduatlar - Bankacılık Sektörü (Arşiv),Deposits - Banking Sector (Archive),HAFTALIK(CUMA),14-12-2012,31-01-2025
+bie_odayr5,Ödemeler Dengesi Ayrıntılı Sunum (5.El Kitabı) (Arşiv),Balance Of Payments Detailed Presentation (Bpm5) (Archive),AYLIK,01-12-1984,01-02-2015
+bie_rkbigm,Kurlar- (Eski) Reel Efektif Döviz Kuru-Birim İş Gücü Maliyeti Bazlı (2003=100) (Arşiv),Exchange Rates_ (Previous) Unit Labor Cost Based Real Effective Exchange Rate (2003=100) (Archive),ÜÇ AYLIK,01-01-2003,01-01-2012
+bie_urimkap,Kapasite Kullanım Oranı-İmalat Sanayi-Üretim Değeri Ağırlıklı ISIC REV.3 (Arşiv),Capacity Utilization Rates In The Manufacturing Industry_Weighted By Production Value Isic Rev.3 (Archive),AYLIK,01-02-1991,01-12-2009
+bie_ulgrkur,Kurlar-Ülke Gruplarına Göre Reel Efektif Döviz Kuru-TÜFE Bazlı (2003=100) (Arşiv),Exchange Rates_ Cpi Based Real Effective Exchange Rate By Country Groups (2003=100) (Archive),AYLIK,01-01-2003,01-02-2015
+bie_tufe1,Fiyat Endeksi (Üretici Fiyatları) (2003=100) (Arşiv),Producer Price Index (2003=100) (Archive),AYLIK,01-01-2003,01-12-2013
+bie_pfvpbi08,"Bankacılık Sektörü,Yurt Dışı Kredi Hacmi (Arşiv)","Loans Abroad, Banking Sector (Archive)",AYLIK,01-01-2012,01-10-2021
+bie_thedonikyokfe,Yeni Olmayan Konutlar Fiyat Endeksi (YOKFE) (2017=100) (Arşiv),Residential Property Price Index For Existing Dwellings (ERPPI) (2017=100) (Archive),AYLIK,01-01-2010,01-05-2024
+bie_fafaiz,"Bankalarca Uygulanabilecek Azami Faiz Oranları, TL Mevduat  (Arşiv)",Weighted Average Of Maximum Interest Rates Applicable To Turkish Lira Deposits (Archive),AYLIK,01-04-1984,01-05-2014
+bie_hkfe,Konut Fiyat Endeksi (KFE) (2017=100) (Arşiv),Residential Property Price Index (RPPI) (2017=100) (Archive),AYLIK,01-01-2010,01-05-2024
+bie_kbtukkre,Katılım Bankaları Tüketici Kredileri (Orijinal Vadeye Göre) (TL+YP) (Arşiv),Participation Banks' Consumer Loans (By Original Maturity) (TRY+FX) (Archive),HAFTALIK(CUMA),03-03-2006,18-01-2013
+bie_urgsmhq,GSMH ve GSYİH-Sabit (1987) Fiyatlarla (Arşiv),GNP and GDP at Fixed (1987) Prices (Archive),ÜÇ AYLIK,01-10-1923,01-07-2007
+bie_pfvpbi10,"Mevduat Bankaları, Kar-Zarar Hesabı (Arşiv)","Aggregated Profit_Loss Accounts, Deposit Money Banks (Archive)",AYLIK,01-01-2012,01-08-2022
+bie_pfvpbi13,"Merkez Bankası, Kredi Mektuplu Döviz Tevdiat Hesapları (Arşiv)",Foreign Exchange Deposits By Citizens Abroad (Archive),AYLIK,01-01-2012,01-10-2021
+bie_kybtkttk,Kalkınma ve Yatırım Bankaları Tüketici Kredileri ve Taksitli Ticari Krediler (Arşiv),Investment and Development Banks Consumer Loans and Commercial Installment Loans (Archive),HAFTALIK(CUMA),15-01-2010,18-01-2013
+bie_odoz3,Ödemeler Dengesi Analitik Sunum (5.El Kitabı) (Arşiv),Balance Of Payments Analytic Presentation (Bpm5) (Archive),AYLIK,01-12-1984,01-02-2015
+bie_pfvpbi02,"Merkez Bankası, Krediler (Arşiv)","Loans, Central Bank (Archive)",AYLIK,01-01-2012,01-10-2021
+bie_pfvpbi03,"Merkez Bankası, Mevduat (Kurumsal Sektörlere Göre) (Arşiv)","Deposits (Sectoral Breakdown), Central Bank (Archive)",AYLIK,01-01-2012,01-11-2020
+bie_pfvpbi04,"Merkez Bankası, Mevduat (Türlerine Göre) (Arşiv)","Deposits (Deposit Types), Central Bank (Archive)",AYLIK,01-01-2012,01-11-2020
+bie_pfvpbi05,"Mevduat Bankaları, İştirakler (Arşiv)","Participations and Subsidiaries, Deposit Money Banks (Archive)",AYLIK,01-11-2017,01-10-2021
+bie_tukkre,Tüketici Kredileri (Orijinal Vadeye Göre) - Bankacılık Sektörü (Arşiv),Consumer Loans (By Original Maturity) - Banking Sector (Archive),HAFTALIK(CUMA),14-12-2012,31-01-2025
+bie_oktug2025,Özel Kapsamlı TÜFE Göstergeleri (2025=100),Indicators For The CPIs Having Specified Coverage (2025=100),AYLIK,01-01-2005,01-11-2026
+bie_tukfiy2025,Tüketici Fiyat Endeksi (2025=100),Consumer Price Index (2025=100),AYLIK,01-01-2005,01-11-2026
+bie_tukfiy2003,Tüketici Fiyat Endeksi (Genel) (2003=100),Consumer Price Index (General) (2003=100),AYLIK,01-01-2003,01-11-2026
+bie_hanebek,Hanehalkı Beklenti İstatistikleri,Household Expectations Statistics,AYLIK,01-01-2026,01-11-2026
+bie_hanebekdag,Hanehalkı Enflasyon Beklentilerinin Dağılımları,Distributions of Households’ Inflation Expectations,AYLIK,01-01-2026,01-11-2026
+bie_senfbek,Sektörel Enflasyon Beklentileri (Arşiv),Sectoral Inflation Expectations (Archive),AYLIK,01-01-2015,01-01-2026
+bie_brutdborcozel,Özel Sektörün Yurt Dışından Sağladığı Kredi ve Borç Senetleri Yükümlülükleri - Borçlu Dağılımı,Outstanding Loans and Debt Securities Received from Abroad by Private Sector - By borrower,ÜÇ AYLIK,01-01-2002,01-07-2026
+bie_bistopvgdp,Merkez Bankaları Toplam Varlıkları / GSYİH,Central Banks' Total Assets / GDP,ÜÇ AYLIK,01-10-1947,01-07-2026
+bie_bispolfaiz,Merkez Bankaları Politika Faiz Oranı,Central Banks' Policy Interest Rate,AYLIK,01-01-1945,01-11-2026
+bie_gsyhmevset,"Gayrisafi Yurt İçi Hasıla - Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi (2009=100)","Gross Domestic Product - Expenditure Approach, Seasonally Adjusted Chained Volume Index (2009=100)",ÜÇ AYLIK,01-01-1995,01-07-2026
+bie_gsyhgelrcar,"Gayrisafi Yurt İçi Hasıla - Gelir Yöntemiyle, Cari Fiyatlarla","Gross Domestic Product - Income Approach, Current Prices",ÜÇ AYLIK,01-01-1995,01-07-2026
+bie_gsyzhtaken,"Gayrisafi Yurt İçi Hasıla - Harcama Yöntemiyle, Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi (2009=100)","Gross Domestic Product - Expenditure Approach, Calendar Adjusted Chained Volume Index (2009=100)",ÜÇ AYLIK,01-01-1995,01-07-2026
+bie_gsyhuretzinc,"Gayrisafi Yurt İçi Hasıla - Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Zincirlenmiş Hacim","Gross Domestic Product - Production Approach, By Economic Activity (A10), Chained Volume",ÜÇ AYLIK,01-01-1995,01-07-2026
+bie_gsyhuretcar,"Gayrisafi Yurt İçi Hasıla - Üretim Yöntemiyle, İktisadi Faaliyet Kollarına (A10) Göre, Cari Fiyatlarla","Gross Domestic Product - Production Approach, By Economic Activity (A10), Current Prices",ÜÇ AYLIK,01-01-1995,01-07-2026
+bie_gsyhhrccar,"Gayrisafi Yurt İçi Hasıla - Harcama Yöntemiyle, Cari Fiyatlarla","Gross Domestic Product - Expenditure Approach, Current Prices",ÜÇ AYLIK,01-01-1995,01-07-2026
+bie_gsyzhend,"Gayrisafi Yurt İçi Hasıla - Harcama Yöntemiyle, Mevsim ve Takvim Etkisinden Arındırılmış Zincirlenmiş Hacim Endeksi (2009=100)","Gross Domestic Product - Expenditure Approach, Seasonally and Calendar Adjusted Chained Volume Index (2009=100)",ÜÇ AYLIK,01-01-1995,01-07-2026
+bie_gsyhcrarnd,"Gayrisafi Yurt İçi Hasıla - Harcama Yöntemiyle, Mevsim Etkisinden Arındırılmış, Cari Fiyatlarla","Gross Domestic Product - Expenditure Approach, Seasonally Adjusted, Current Prices",ÜÇ AYLIK,01-01-1995,01-07-2026
+bie_gsyhendex,"Gayrisafi Yurt İçi Hasıla - Harcama Yöntemiyle, Zincirlenmiş Endeks (2009=100)","Gross Domestic Product - Expenditure Approach, Chained Index (2009=100)",ÜÇ AYLIK,01-01-1995,01-07-2026
+bie_nihaitukh,"Gayrisafi Yurt İçi Hasıla - Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Dayanıklılık Türüne Göre, Cari Fiyatlarla","Gross Domestic Product - Expenditure Approach, Household Final Consumption Expenditures, By Durability, Current Prices",ÜÇ AYLIK,01-01-2009,01-07-2026
+bie_gsyhhrczinc,"Gayrisafi Yurt İçi Hasıla - Harcama Yöntemiyle, Zincirlenmiş Hacim","Gross Domestic Product - Expenditure Approach, Chained Volume",ÜÇ AYLIK,01-01-1995,01-07-2026
+bie_gsyhnihayil,"Gayrisafi Yurt İçi Hasıla - Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Zincirlenmiş Hacim Endeksi (2009=100)","Gross Domestic Product - Household Final Consumption, by Expenditure Category, Chained Volume Index (2009=100)",YILLIK,01-01-2009,01-01-2025
+bie_gsyhnihayilcr,"Gayrisafi Yurt İçi Hasıla - Harcama Yöntemine Göre, Hanehalkı Nihai Tüketim Harcamaları, Cari Fiyatlarla","Gross Domestic Product - Household Final Consumption, by Expenditure Category, Current Prices",YILLIK,01-01-2009,01-01-2025
+bie_finhestnks610122,S.122 Mevduat Kabul Eden Kuruluşlar (Konsolide Akım),"S.122 Deposit Taking Corporations (Consolidated, Flow)",ÜÇ AYLIK,01-10-2010,01-04-2026
+bie_finhestnks710122,S.122 Mevduat Kabul Eden Kuruluşlar (Konsolide Stok),"S.122 Deposit Taking Corporations (Consolidated, Stock)",ÜÇ AYLIK,01-10-2010,01-04-2026
+bie_finhestnks620122,"S.122 Mevduat Kabul Eden Kuruluşlar (Konsolide Olmayan, Akım)","S.122 Deposit Taking Corporations (Non-Consolidated, Flow)",ÜÇ AYLIK,01-10-2010,01-04-2026
+bie_tukfiyarnd,Tüketici Fiyat Endeksi - Mevsim Etkisinden Arındırılmış (2025=100),Consumer Price Index - Seasonal Adjusted (2025=100),AYLIK,01-01-2005,01-11-2026
+bie_tukfiyagrlk,Tüketici Fiyat Endeksi - Ana Grup Ağırlıkları (2025=100),Consumer Price Index - Weights by Main Expenditure Groups (2025=100),YILLIK,01-01-2016,01-01-2026
+bie_ekoguvend,Ekonomik Güven Endeksi,Economic Confidence Index,AYLIK,01-01-2007,01-11-2026
+bie_hizsektarnd,Hizmet Sektörü Güven Endeksi (Mevsim Etkisinden Arındırılmış),Services Confidence Index (Seasonally Adjusted),AYLIK,01-01-2011,01-11-2026
+bie_hizsektend,Hizmet Sektörü Güven Endeksi,Services Confidence Index,AYLIK,01-01-2011,01-11-2026
+bie_parkticend,Perakende Ticaret Sektörü Güven Endeksi,Retail Trade Confidence Index,AYLIK,01-01-2011,01-11-2026
+bie_insatsekguvarnd,İnşaat Sektörü Güven Endeksi (Mevsim Etkisinden Arındırılmış),Construction Confidence Index (Seasonally Adjusted),AYLIK,01-01-2011,01-11-2026
+bie_parkticendarnd,Perakende Ticaret Sektörü Güven Endeksi (Mevsim Etkisinden Arındırılmış),Retail Trade Confidence Index (Seasonally Adjusted),AYLIK,01-01-2011,01-11-2026
+bie_insatsekguv,İnşaat Sektörü Güven Endeksi,Construction Confidence Index,AYLIK,01-01-2011,01-11-2026
